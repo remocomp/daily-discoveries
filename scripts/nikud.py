@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = CONTENT / "nikud.json"
 sys.path.insert(0, str(ROOT / "scripts"))
-from build import hebrew_strings, strip_nikud  # noqa: E402
+from build import hebrew_strings, same_text  # noqa: E402
 
 
 def all_hebrew():
@@ -48,7 +48,7 @@ def main():
             for src, res in zip(batch, out):
                 res = res if isinstance(res, str) else str(res)
                 # keep only output that has points and is the same text underneath
-                if res != src and strip_nikud(res) == src:
+                if same_text(res, src):
                     have[src] = res
                 else:
                     bad += 1

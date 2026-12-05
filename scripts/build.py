@@ -76,6 +76,14 @@ def strip_nikud(s):
     return NIKUD_RE.sub("", s)
 
 
+def same_text(pointed, plain):
+    """True if the pointed text is the plain text with vowel points added.
+    Pointed Hebrew may drop the helper letters alef, vav and yod (full spelling
+    becomes the standard spelling used with nikud); nothing else may change."""
+    drop = str.maketrans("", "", "\u05D0\u05D5\u05D9")
+    return pointed != plain and strip_nikud(pointed).translate(drop) == plain.translate(drop)
+
+
 def hebrew_strings(obj):
     """Every Hebrew text in a structure: values under a 'he' key."""
     if isinstance(obj, dict):
@@ -293,7 +301,7 @@ def main():
         nikud_all = json.loads(nk.read_text(encoding="utf-8"))
     used_he = set(hebrew_strings({"ui": ui, "cards": bundle_cards}))
     # only accept pointed text that is exactly the original once the points are removed
-    nikud = {k: v for k, v in nikud_all.items() if k in used_he and v and v != k and strip_nikud(v) == k}
+    nikud = {k: v for k, v in nikud_all.items() if k in used_he and v and same_text(v, k)}
     bundle = {"schema": SCHEMA, "release": release, "ui": ui, "uiAudio": ui_audio, "nikud": nikud, "cards": bundle_cards}
 
     if SITE.exists():
