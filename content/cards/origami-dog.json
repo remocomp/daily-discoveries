@@ -1,0 +1,626 @@
+{
+  "id": "origami-dog",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "origami"
+  ],
+  "formats": [
+    "build"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FF8A65",
+  "priority": 6,
+  "label": "craft",
+  "hero": {
+    "t": "fold",
+    "params": {
+      "shape": [
+        [
+          50,
+          0
+        ],
+        [
+          100,
+          50
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "folds": [
+        {
+          "a": [
+            0,
+            50
+          ],
+          "b": [
+            100,
+            50
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            30,
+            50
+          ],
+          "b": [
+            15,
+            65
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            70,
+            50
+          ],
+          "b": [
+            85,
+            65
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            38,
+            88
+          ],
+          "b": [
+            62,
+            88
+          ],
+          "s": 1
+        }
+      ],
+      "color": "#FF8A65",
+      "still": true,
+      "face": [
+        [
+          40,
+          60
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          50,
+          72
+        ]
+      ]
+    }
+  },
+  "title": {
+    "en": "A paper dog in four folds",
+    "pt": "Um cão de papel em quatro dobras",
+    "he": "כלב מנייר בארבעה קיפולים"
+  },
+  "hook": {
+    "en": "Can a square of paper turn into a dog's face?",
+    "pt": "Será que um quadrado de papel se transforma na cara de um cão?",
+    "he": "האם ריבוע של נייר יכול להפוך לפנים של כלב?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A square of paper",
+        "pt": "Um quadrado de papel",
+        "he": "ריבוע של נייר"
+      }
+    },
+    {
+      "icon": "marker",
+      "name": {
+        "en": "A dark pen",
+        "pt": "Uma caneta escura",
+        "he": "עט או טוש כהה"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": -1
+            }
+          ],
+          "color": "#FF8A65"
+        }
+      },
+      "say": {
+        "en": "Turn the square so a corner points up, like a diamond. Fold the top corner down to the bottom corner.",
+        "pt": "Roda o quadrado para ficar com um bico para cima, como um losango. Dobra o bico de cima até ao bico de baixo.",
+        "he": "סובבו את הריבוע כך שפינה אחת תצביע למעלה, כמו יהלום. קפלו את הפינה העליונה למטה עד הפינה התחתונה."
+      },
+      "hint": {
+        "en": "A sticky note works well as a square.",
+        "pt": "Um papel autocolante quadrado funciona bem.",
+        "he": "פתק דביק מרובע עובד טוב."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                30,
+                50
+              ],
+              "b": [
+                15,
+                65
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                70,
+                50
+              ],
+              "b": [
+                85,
+                65
+              ],
+              "s": -1
+            }
+          ],
+          "color": "#FF8A65",
+          "animate": 2
+        }
+      },
+      "say": {
+        "en": "Now you have a triangle pointing down. Fold the left and right corners down, so they hang like floppy ears.",
+        "pt": "Agora tens um triângulo a apontar para baixo. Dobra os bicos da esquerda e da direita para baixo, para ficarem pendurados como orelhas.",
+        "he": "עכשיו יש לכם משולש שמצביע למטה. קפלו את הפינה השמאלית ואת הימנית למטה, כך שיהיו תלויות כמו אוזניים."
+      },
+      "hint": {
+        "en": "The ears don't need to be the same. Funny ears make a funny dog!",
+        "pt": "As orelhas não precisam de ser iguais. Orelhas engraçadas fazem um cão engraçado!",
+        "he": "האוזניים לא חייבות להיות זהות. אוזניים מצחיקות עושות כלב מצחיק!"
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                30,
+                50
+              ],
+              "b": [
+                15,
+                65
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                70,
+                50
+              ],
+              "b": [
+                85,
+                65
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                38,
+                88
+              ],
+              "b": [
+                62,
+                88
+              ],
+              "s": 1
+            }
+          ],
+          "color": "#FF8A65"
+        }
+      },
+      "say": {
+        "en": "Fold the bottom point up a little, to make the dog's chin.",
+        "pt": "Dobra um bocadinho o bico de baixo para cima, para fazer o queixo do cão.",
+        "he": "קפלו את הקצה התחתון קצת למעלה, כדי לעשות סנטר לכלב."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                30,
+                50
+              ],
+              "b": [
+                15,
+                65
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                70,
+                50
+              ],
+              "b": [
+                85,
+                65
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                38,
+                88
+              ],
+              "b": [
+                62,
+                88
+              ],
+              "s": 1
+            }
+          ],
+          "color": "#FF8A65",
+          "still": true,
+          "face": [
+            [
+              40,
+              60
+            ],
+            [
+              60,
+              60
+            ],
+            [
+              50,
+              72
+            ]
+          ]
+        }
+      },
+      "say": {
+        "en": "Draw two eyes, a nose and a mouth. Woof!",
+        "pt": "Desenha dois olhos, um nariz e uma boca. Ão ão!",
+        "he": "ציירו שתי עיניים, אף ופה. הב הב!"
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "fold",
+    "params": {
+      "shape": [
+        [
+          50,
+          0
+        ],
+        [
+          100,
+          50
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "folds": [
+        {
+          "a": [
+            0,
+            50
+          ],
+          "b": [
+            100,
+            50
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            30,
+            50
+          ],
+          "b": [
+            15,
+            65
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            70,
+            50
+          ],
+          "b": [
+            85,
+            65
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            38,
+            88
+          ],
+          "b": [
+            62,
+            88
+          ],
+          "s": 1
+        }
+      ],
+      "color": "#FF8A65",
+      "still": true,
+      "face": [
+        [
+          40,
+          60
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          50,
+          72
+        ]
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "fold",
+      "params": {
+        "shape": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            50
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "folds": [
+          {
+            "a": [
+              0,
+              50
+            ],
+            "b": [
+              100,
+              50
+            ],
+            "s": -1
+          },
+          {
+            "a": [
+              30,
+              50
+            ],
+            "b": [
+              15,
+              65
+            ],
+            "s": 1
+          },
+          {
+            "a": [
+              70,
+              50
+            ],
+            "b": [
+              85,
+              65
+            ],
+            "s": -1
+          },
+          {
+            "a": [
+              38,
+              88
+            ],
+            "b": [
+              62,
+              88
+            ],
+            "s": 1
+          }
+        ],
+        "color": "#FF8A65",
+        "still": true,
+        "face": [
+          [
+            40,
+            60
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            50,
+            72
+          ]
+        ],
+        "items": [
+          {
+            "e": "🐶",
+            "x": 330,
+            "y": 60,
+            "s": 50,
+            "a": "bob"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "You made a dog with just four folds! Origami means folding paper in Japanese. With a square and a few folds, paper can become animals and boxes. Engineers even use folding to pack huge telescope mirrors and solar panels into rockets, so they can unfold them in space.",
+      "pt": "Fizeste um cão só com quatro dobras! Origami quer dizer dobrar papel em japonês. Com um quadrado e algumas dobras, o papel pode virar animais e caixas. Os engenheiros até usam dobras para meter espelhos de telescópios enormes e painéis solares dentro de foguetões, para depois os abrirem no espaço.",
+      "he": "הכנתם כלב בארבעה קיפולים בלבד! אוריגמי פירושו קיפול נייר ביפנית. עם ריבוע וכמה קיפולים, נייר יכול להפוך לחיות ולקופסאות. מהנדסים אפילו משתמשים בקיפולים כדי להכניס מראות ענקיות של טלסקופים ולוחות סולאריים לתוך טילים, ולפתוח אותם בחלל."
+    }
+  },
+  "share": {
+    "en": "Make a whole family of dogs with different ears, and give one to someone.",
+    "pt": "Faz uma família inteira de cães com orelhas diferentes e oferece um a alguém.",
+    "he": "הכינו משפחה שלמה של כלבים עם אוזניים שונות, ותנו אחד למישהו."
+  },
+  "related": [
+    "origami-cup",
+    "paper-bridge"
+  ],
+  "source": {
+    "title": "Stanford DREME Family Math: Origami Dog",
+    "url": "https://familymath.stanford.edu/activity/origami-dog/",
+    "note": "Fold a square in half into a triangle, fold the top corners down as ears, and fold the bottom corner up for the nose."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

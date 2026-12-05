@@ -1,0 +1,174 @@
+{
+  "id": "football-pentagons",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "football",
+    "mathematics"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#212121",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "⚽",
+          "x": 200,
+          "y": 130,
+          "s": 150,
+          "a": "spin"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The secret shapes of a football",
+    "pt": "As formas secretas de uma bola",
+    "he": "הצורות הסודיות של כדורגל"
+  },
+  "hook": {
+    "en": "A classic football is made of black and white patches. How many black ones are there?",
+    "pt": "Uma bola clássica é feita de peças pretas e brancas. Quantas pretas tem?",
+    "he": "כדורגל קלאסי עשוי מחתיכות שחורות ולבנות. כמה שחורות יש בו?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "",
+              "label": {
+                "en": "Six",
+                "pt": "Seis",
+                "he": "שש"
+              },
+              "txt": "6"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Twelve",
+                "pt": "Doze",
+                "he": "שתים עשרה"
+              },
+              "txt": "12"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Twenty",
+                "pt": "Vinte",
+                "he": "עשרים"
+              },
+              "txt": "20"
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "A classic black and white football has black patches with 5 sides and white patches with 6 sides. How many black patches are there: 6, 12 or 20?",
+        "pt": "Uma bola clássica preta e branca tem peças pretas com 5 lados e peças brancas com 6 lados. Quantas peças pretas tem: 6, 12 ou 20?",
+        "he": "בכדורגל קלאסי בשחור ולבן יש חתיכות שחורות עם 5 צלעות וחתיכות לבנות עם 6 צלעות. כמה חתיכות שחורות יש: 6, 12 או 20?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "⚽",
+          "x": 200,
+          "y": 130,
+          "s": 150,
+          "a": "spin"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "⚽",
+            "x": 120,
+            "y": 130,
+            "s": 120,
+            "a": "spin"
+          }
+        ],
+        "shapes": [
+          {
+            "k": "path",
+            "d": "M270 70 L300 92 L289 127 L251 127 L240 92 Z",
+            "f": "#212121",
+            "s": "#212121",
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 160,
+            "t": "× 12",
+            "size": 34,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "path",
+            "d": "M330 170 L352 183 L352 208 L330 221 L308 208 L308 183 Z",
+            "f": "#FFFFFF",
+            "s": "#212121",
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 245,
+            "t": "× 20",
+            "size": 30,
+            "f": "#1D1B2F"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "There are 12 black pentagons and 20 white hexagons, 32 patches in all! Twelve is a magic number: with exactly 12 five-sided patches, the six-sided ones can curve all the way around into a ball. With only six-sided patches, they would lie flat, like a honeycomb.",
+      "pt": "Há 12 pentágonos pretos e 20 hexágonos brancos, 32 peças ao todo! O 12 é um número mágico: com exatamente 12 peças de cinco lados, as de seis lados conseguem curvar-se até fazer uma bola. Só com peças de seis lados, ficariam planas, como um favo de mel.",
+      "he": "יש 12 מחומשים שחורים ו-20 משושים לבנים, 32 חתיכות בסך הכול! 12 הוא מספר קסם: עם בדיוק 12 חתיכות בעלות חמש צלעות, החתיכות בעלות שש הצלעות יכולות להתעגל עד שנוצר כדור. עם חתיכות של שש צלעות בלבד, הן היו נשארות שטוחות, כמו חלת דבש."
+    }
+  },
+  "share": {
+    "en": "Find a football and count the patches with someone. Do you get 12 and 20?",
+    "pt": "Procura uma bola e conta as peças com alguém. Dá 12 e 20?",
+    "he": "מצאו כדורגל וספרו את החתיכות עם מישהו. יוצא לכם 12 ו-20?"
+  },
+  "related": [
+    "goal-angle",
+    "pizza-cuts"
+  ],
+  "source": {
+    "title": "Wikipedia: Truncated icosahedron",
+    "url": "https://en.wikipedia.org/wiki/Truncated_icosahedron",
+    "note": "The classic football pattern has 12 pentagons and 20 hexagons."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

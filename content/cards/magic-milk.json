@@ -1,0 +1,409 @@
+{
+  "id": "magic-milk",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "cooking",
+    "magic"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#AB47BC",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 135,
+          "r": 105,
+          "f": "#FFFFFF",
+          "s": "#E0E0E0",
+          "sw": 6
+        },
+        {
+          "k": "circle",
+          "x": 180,
+          "y": 120,
+          "r": 16,
+          "f": "#E53935",
+          "a": "grow"
+        },
+        {
+          "k": "circle",
+          "x": 220,
+          "y": 118,
+          "r": 16,
+          "f": "#1E88E5",
+          "a": "grow",
+          "d": 0.4
+        },
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 155,
+          "r": 16,
+          "f": "#FDD835",
+          "a": "grow",
+          "d": 0.8
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 160,
+          "r": 14,
+          "f": "#43A047",
+          "a": "grow",
+          "d": 1.2
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Magic milk",
+    "pt": "O leite mágico",
+    "he": "החלב הקסום"
+  },
+  "hook": {
+    "en": "What happens when one drop of soap touches milk with colors in it?",
+    "pt": "O que acontece quando uma gota de detergente toca em leite com cores?",
+    "he": "מה קורה כשטיפה אחת של סבון נוגעת בחלב עם צבעים?"
+  },
+  "materials": [
+    {
+      "icon": "plate",
+      "name": {
+        "en": "A plate",
+        "pt": "Um prato",
+        "he": "צלחת"
+      }
+    },
+    {
+      "icon": "milk",
+      "name": {
+        "en": "Milk, whole milk works best",
+        "pt": "Leite, de preferência gordo",
+        "he": "חלב, הכי טוב מלא"
+      }
+    },
+    {
+      "icon": "colors",
+      "name": {
+        "en": "Food coloring",
+        "pt": "Corante alimentar",
+        "he": "צבע מאכל"
+      }
+    },
+    {
+      "icon": "soap",
+      "name": {
+        "en": "Dish soap",
+        "pt": "Detergente da loiça",
+        "he": "סבון כלים"
+      }
+    },
+    {
+      "icon": "stick",
+      "name": {
+        "en": "A cotton bud",
+        "pt": "Um cotonete",
+        "he": "מקל אוזניים"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 135,
+              "r": 105,
+              "f": "#FFFFFF",
+              "s": "#E0E0E0",
+              "sw": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Pour milk into the plate until the bottom is covered.",
+        "pt": "Deita leite no prato até cobrir o fundo.",
+        "he": "שפכו חלב לצלחת עד שהתחתית מכוסה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 135,
+              "r": 105,
+              "f": "#FFFFFF",
+              "s": "#E0E0E0",
+              "sw": 6
+            },
+            {
+              "k": "circle",
+              "x": 185,
+              "y": 125,
+              "r": 9,
+              "f": "#E53935",
+              "a": "drop"
+            },
+            {
+              "k": "circle",
+              "x": 215,
+              "y": 125,
+              "r": 9,
+              "f": "#1E88E5",
+              "a": "drop",
+              "d": 0.4
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 150,
+              "r": 9,
+              "f": "#FDD835",
+              "a": "drop",
+              "d": 0.8
+            },
+            {
+              "k": "circle",
+              "x": 185,
+              "y": 150,
+              "r": 9,
+              "f": "#43A047",
+              "a": "drop",
+              "d": 1.2
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Add a few drops of food coloring in the middle, different colors close together.",
+        "pt": "Junta algumas gotas de corante no meio, de cores diferentes, perto umas das outras.",
+        "he": "הוסיפו כמה טיפות של צבע מאכל באמצע, צבעים שונים קרובים זה לזה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥢",
+              "x": 230,
+              "y": 70,
+              "s": 70,
+              "a": "slideD"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 135,
+              "r": 105,
+              "f": "#FFFFFF",
+              "s": "#E0E0E0",
+              "sw": 6
+            },
+            {
+              "k": "circle",
+              "x": 185,
+              "y": 125,
+              "r": 9,
+              "f": "#E53935"
+            },
+            {
+              "k": "circle",
+              "x": 215,
+              "y": 125,
+              "r": 9,
+              "f": "#1E88E5"
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 150,
+              "r": 9,
+              "f": "#FDD835"
+            },
+            {
+              "k": "circle",
+              "x": 185,
+              "y": 150,
+              "r": 9,
+              "f": "#43A047"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Dip a cotton bud in dish soap. Touch the middle of the milk with it and hold it still. Watch!",
+        "pt": "Molha um cotonete no detergente. Toca no meio do leite e deixa-o quieto. Observa!",
+        "he": "טבלו מקל אוזניים בסבון כלים. געו בו באמצע החלב והחזיקו אותו בלי לזוז. תסתכלו!"
+      },
+      "hint": {
+        "en": "Try touching a new spot after a while for a second explosion.",
+        "pt": "Passado um bocado, toca noutro sítio para uma segunda explosão.",
+        "he": "אחרי כמה זמן געו במקום חדש לפיצוץ שני."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 135,
+          "r": 105,
+          "f": "#FFFFFF",
+          "s": "#E0E0E0",
+          "sw": 6
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 110,
+          "r": 30,
+          "f": "#E53935",
+          "a": "grow",
+          "o": 0.7
+        },
+        {
+          "k": "circle",
+          "x": 235,
+          "y": 115,
+          "r": 30,
+          "f": "#1E88E5",
+          "a": "grow",
+          "d": 0.3,
+          "o": 0.7
+        },
+        {
+          "k": "circle",
+          "x": 210,
+          "y": 170,
+          "r": 30,
+          "f": "#FDD835",
+          "a": "grow",
+          "d": 0.6,
+          "o": 0.7
+        },
+        {
+          "k": "circle",
+          "x": 160,
+          "y": 165,
+          "r": 26,
+          "f": "#43A047",
+          "a": "grow",
+          "d": 0.9,
+          "o": 0.7
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 200,
+            "y": 135,
+            "r": 105,
+            "f": "#FFFFFF",
+            "s": "#E0E0E0",
+            "sw": 6
+          },
+          {
+            "k": "circle",
+            "x": 170,
+            "y": 110,
+            "r": 30,
+            "f": "#E53935",
+            "a": "grow",
+            "o": 0.7
+          },
+          {
+            "k": "circle",
+            "x": 235,
+            "y": 115,
+            "r": 30,
+            "f": "#1E88E5",
+            "a": "grow",
+            "d": 0.3,
+            "o": 0.7
+          },
+          {
+            "k": "circle",
+            "x": 210,
+            "y": 170,
+            "r": 30,
+            "f": "#FDD835",
+            "a": "grow",
+            "d": 0.6,
+            "o": 0.7
+          },
+          {
+            "k": "circle",
+            "x": 160,
+            "y": 165,
+            "r": 26,
+            "f": "#43A047",
+            "a": "grow",
+            "d": 0.9,
+            "o": 0.7
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The colors burst and swirled! Milk has tiny drops of fat floating in it. Soap grabs onto fat and also breaks the stretchy skin on top of the milk. As the soap rushes around chasing the fat, it pushes the colors in every direction. When the soap has spread everywhere, the show slows down.",
+      "pt": "As cores explodiram e rodopiaram! O leite tem gotinhas de gordura a flutuar. O detergente agarra-se à gordura e também rompe a pele elástica que está por cima do leite. Enquanto o detergente corre atrás da gordura, empurra as cores para todos os lados. Quando o detergente já se espalhou por todo o lado, o espetáculo abranda.",
+      "he": "הצבעים התפוצצו והסתחררו! בחלב צפות טיפות קטנטנות של שומן. הסבון נתפס לשומן וגם קורע את העור הגמיש שעל פני החלב. בזמן שהסבון רץ אחרי השומן, הוא דוחף את הצבעים לכל הכיוונים. כשהסבון כבר התפזר בכל מקום, ההופעה נרגעת."
+    }
+  },
+  "share": {
+    "en": "Do it as a show for your family. Ask them to guess what will happen before you touch the milk.",
+    "pt": "Faz isto como um espetáculo para a família. Pede-lhes para adivinharem o que vai acontecer antes de tocares no leite.",
+    "he": "עשו את זה כהופעה למשפחה. בקשו מהם לנחש מה יקרה לפני שאתם נוגעים בחלב."
+  },
+  "related": [
+    "pepper-run",
+    "floating-egg"
+  ],
+  "source": {
+    "title": "Science Buddies: Make a Milk Rainbow",
+    "url": "https://www.sciencebuddies.org/stem-activities/milk-rainbow",
+    "note": "Dish soap lowers surface tension and interacts with milk fat, making food coloring swirl until the soap is evenly mixed."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

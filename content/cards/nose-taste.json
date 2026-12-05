@@ -1,0 +1,233 @@
+{
+  "id": "nose-taste",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body",
+    "cooking"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#C2185B",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👃",
+          "x": 200,
+          "y": 110,
+          "s": 110
+        },
+        {
+          "e": "🍎",
+          "x": 110,
+          "y": 200,
+          "s": 60,
+          "a": "bob"
+        },
+        {
+          "e": "🍐",
+          "x": 290,
+          "y": 200,
+          "s": 60,
+          "a": "bob",
+          "d": 0.6
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Taste with your nose",
+    "pt": "Prova com o nariz",
+    "he": "לטעום עם האף"
+  },
+  "hook": {
+    "en": "Can you tell an apple from a pear with your nose closed?",
+    "pt": "Consegues distinguir uma maçã de uma pera com o nariz tapado?",
+    "he": "אפשר להבדיל בין תפוח לאגס כשהאף סגור?"
+  },
+  "materials": [
+    {
+      "icon": "fruit",
+      "name": {
+        "en": "Small pieces of apple and pear",
+        "pt": "Pedacinhos de maçã e de pera",
+        "he": "חתיכות קטנות של תפוח ואגס"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🍎",
+              "x": 140,
+              "y": 130,
+              "s": 90
+            },
+            {
+              "e": "🍐",
+              "x": 260,
+              "y": 130,
+              "s": 90
+            },
+            {
+              "e": "🙈",
+              "x": 200,
+              "y": 220,
+              "s": 50
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Ask for small pieces of apple and pear, cut the same size. Close your eyes and mix them up on a plate.",
+        "pt": "Pede pedacinhos de maçã e de pera, cortados do mesmo tamanho. Fecha os olhos e mistura-os num prato.",
+        "he": "בקשו חתיכות קטנות של תפוח ואגס, חתוכות באותו גודל. עצמו את העיניים וערבבו אותן בצלחת."
+      },
+      "hint": {
+        "en": "Without peel, they look and feel almost the same.",
+        "pt": "Sem casca, parecem quase iguais.",
+        "he": "בלי קליפה הן נראות ומרגישות כמעט אותו דבר."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🤏",
+              "x": 200,
+              "y": 100,
+              "s": 90
+            },
+            {
+              "e": "👃",
+              "x": 200,
+              "y": 160,
+              "s": 80
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Pinch your nose shut. Keep your eyes closed, eat one piece slowly, and keep your nose closed. Can you tell which fruit it is?",
+        "pt": "Aperta o nariz. Com os olhos fechados, come um pedaço devagar, sempre com o nariz tapado. Consegues saber que fruta é?",
+        "he": "סגרו את האף עם האצבעות. בעיניים עצומות, אכלו חתיכה אחת לאט, והשאירו את האף סגור. אתם יודעים איזה פרי זה?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "👃",
+              "x": 200,
+              "y": 130,
+              "s": 100
+            },
+            {
+              "e": "💨",
+              "x": 290,
+              "y": 130,
+              "s": 60,
+              "a": "slideR"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now let go of your nose while the fruit is still in your mouth. What happens to the taste?",
+        "pt": "Agora larga o nariz enquanto a fruta ainda está na boca. O que acontece ao sabor?",
+        "he": "עכשיו שחררו את האף כשהפרי עדיין בפה. מה קורה לטעם?"
+      },
+      "hint": {
+        "en": "Chew slowly and notice the moment the flavor arrives.",
+        "pt": "Mastiga devagar e repara no momento em que o sabor chega.",
+        "he": "לעסו לאט ושימו לב לרגע שבו הטעם מגיע."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👃",
+          "x": 200,
+          "y": 110,
+          "s": 110,
+          "a": "pulse"
+        },
+        {
+          "e": "👅",
+          "x": 200,
+          "y": 200,
+          "s": 70
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👃",
+            "x": 200,
+            "y": 110,
+            "s": 110,
+            "a": "pulse"
+          },
+          {
+            "e": "👅",
+            "x": 200,
+            "y": 200,
+            "s": 70
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "With your nose closed, the fruit tasted almost the same! Your tongue only knows a few tastes, like sweet, sour and salty. Most of what we call flavor comes from smell. When you let go of your nose, the smell from the food in your mouth travels up to your nose from inside, and suddenly the flavor appears.",
+      "pt": "Com o nariz tapado, a fruta sabia quase igual! A língua só conhece alguns sabores, como doce, ácido e salgado. A maior parte do que chamamos sabor vem do cheiro. Quando largas o nariz, o cheiro da comida na boca sobe até ao nariz por dentro, e de repente o sabor aparece.",
+      "he": "כשהאף היה סגור, לפרי היה כמעט אותו טעם! הלשון מכירה רק כמה טעמים, כמו מתוק, חמוץ ומלוח. רוב מה שאנחנו קוראים לו טעם מגיע מהריח. כשמשחררים את האף, הריח של האוכל בפה עולה לאף מבפנים, ופתאום הטעם מופיע."
+    }
+  },
+  "share": {
+    "en": "Test someone in your family with their eyes closed and nose pinched. Can they guess?",
+    "pt": "Testa alguém da família com os olhos fechados e o nariz tapado. Consegue adivinhar?",
+    "he": "בדקו מישהו מהמשפחה בעיניים עצומות ואף סגור. הוא מצליח לנחש?"
+  },
+  "related": [
+    "magic-milk"
+  ],
+  "source": {
+    "title": "Wikipedia: Flavor",
+    "url": "https://en.wikipedia.org/wiki/Flavor",
+    "note": "Flavor combines taste with smell; much of what we perceive as flavor comes from the sense of smell."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

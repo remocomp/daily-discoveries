@@ -202,3 +202,57 @@ h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.08; font-weight: 900; }
 
 .merge { transform-box: view-box !important; transform-origin: 0 0 !important; animation: merge 5s ease-in-out infinite; }
 @keyframes merge { 0%, 15% { transform: translateX(0); } 45%, 85% { transform: translateX(-188px); } 100% { transform: translateX(0); } }
+
+/* ---------- scene animations ---------- */
+[class^="a-"], [class*=" a-"] { transform-box: fill-box; transform-origin: center; }
+.a-bob { animation: bob 2.4s ease-in-out infinite; }
+.a-pulse { animation: ring 1.8s ease-in-out infinite; }
+.a-spin { animation: spin 4s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.a-blink { animation: tease 2.6s ease-in-out infinite; }
+.a-blink-slow { animation: tease 3.6s ease-in-out infinite; }
+.a-wiggle { animation: wiggle 1.2s ease-in-out infinite; }
+@keyframes wiggle { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+.a-swing { animation: swing 3s ease-in-out infinite; }
+@keyframes swing { 50% { transform: rotate(14deg); } }
+.a-drop { animation: drop .6s cubic-bezier(.3, 1.4, .6, 1) both; }
+.a-grow { animation: grow 2.6s ease-in-out infinite; }
+@keyframes grow { 0%, 100% { transform: scale(.85); } 50% { transform: scale(1.12); } }
+.a-slideL { animation: slideL 3.5s ease-in-out infinite; }
+@keyframes slideL { 0%, 20% { transform: translateX(0); } 60%, 100% { transform: translateX(-60px); } }
+.a-slideR { animation: slideR 3.5s ease-in-out infinite; }
+@keyframes slideR { 0%, 20% { transform: translateX(0); } 60%, 100% { transform: translateX(60px); } }
+.a-slideU { animation: slideU 3.5s ease-in-out infinite; }
+@keyframes slideU { 0%, 20% { transform: translateY(0); } 60%, 100% { transform: translateY(-40px); } }
+.a-slideD { animation: slideD 3.5s ease-in-out infinite; }
+@keyframes slideD { 0%, 20% { transform: translateY(0); } 60%, 100% { transform: translateY(40px); } }
+.a-flip { animation: flipx 3s ease-in-out infinite; }
+@keyframes flipx { 0%, 30% { transform: scaleX(1); } 50%, 80% { transform: scaleX(-1); } 100% { transform: scaleX(1); } }
+.a-appear { animation: appear .5s ease-out both; }
+.a-fadeout { animation: fadeout 3.5s ease-in-out infinite; }
+@keyframes fadeout { 0%, 30% { opacity: 1; } 55%, 85% { opacity: 0; } 100% { opacity: 1; } }
+
+/* ---------- interactive visuals ---------- */
+.inter { flex-direction: column; gap: 10px; padding: 12px; }
+.inter svg, .inter canvas { width: 100%; height: auto; max-height: 46dvh; touch-action: none; }
+.ibar { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.ibtn { min-width: 64px; height: 60px; padding: 0 16px; border-radius: 30px; background: var(--card); border: 3px solid var(--line); font-size: 26px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.ibtn.sel { border-color: var(--ink); background: var(--yellow); }
+.ibtn.primary { background: var(--accent); color: #fff; border-color: transparent; }
+.big-num { font-size: clamp(44px, 9vw, 80px); font-weight: 900; line-height: 1; text-align: center; }
+.ich { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; width: 100%; }
+.opt { min-height: 130px; border-radius: 24px; background: var(--card); border: 4px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 10px; }
+.opt .oe { font-size: 52px; line-height: 1; }
+.opt .oe b { font-size: 46px; }
+.opt .ol { font-size: 18px; font-weight: 800; text-align: center; }
+.opt.sel { border-color: var(--ink); background: #FFF4CC; }
+.opt.right { border-color: #1FAA59; background: #E3F7EA; }
+.opt.right::after { content: '✓'; font-size: 26px; font-weight: 900; color: #1FAA59; }
+.pad { width: 100%; min-height: 40dvh; border-radius: 24px; display: grid; place-items: center; font-size: 64px; font-weight: 900; color: #fff; user-select: none; }
+.pad.idle { background: #5B6CFF; } .pad.wait { background: #E5484D; } .pad.go { background: #1FAA59; } .pad.done { background: #FFFFFF; color: var(--ink); border: 3px solid var(--line); }
+.spin-disc { animation: discspin .22s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes discspin { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(-1); } }
+html[lang="he"] .instr, html[lang="he"] .lead, html[lang="he"] .hintbox p, html[lang="he"] .share p, html[lang="he"] .note p { line-height: 1.7; }
+.ages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.ages button { min-height: 60px; border-radius: 18px; background: var(--card); border: 4px solid var(--line); font-weight: 900; font-size: 20px; }
+.ages button.sel { border-color: var(--ink); background: var(--yellow); }

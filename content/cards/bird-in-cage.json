@@ -1,0 +1,421 @@
+{
+  "id": "bird-in-cage",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic"
+  ],
+  "formats": [
+    "illusion",
+    "build"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#F4B400",
+  "priority": 6,
+  "label": "illusion",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐦",
+          "x": 200,
+          "y": 130,
+          "s": 80,
+          "a": "blink"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 150,
+          "y": 70,
+          "w": 100,
+          "h": 120,
+          "f": "none",
+          "rx": 0,
+          "s": "#5B3A24",
+          "sw": 5
+        },
+        {
+          "k": "line",
+          "x1": 170,
+          "y1": 70,
+          "x2": 170,
+          "y2": 190,
+          "s": "#5B3A24",
+          "w": 4
+        },
+        {
+          "k": "line",
+          "x1": 190,
+          "y1": 70,
+          "x2": 190,
+          "y2": 190,
+          "s": "#5B3A24",
+          "w": 4
+        },
+        {
+          "k": "line",
+          "x1": 210,
+          "y1": 70,
+          "x2": 210,
+          "y2": 190,
+          "s": "#5B3A24",
+          "w": 4
+        },
+        {
+          "k": "line",
+          "x1": 230,
+          "y1": 70,
+          "x2": 230,
+          "y2": 190,
+          "s": "#5B3A24",
+          "w": 4
+        },
+        {
+          "k": "path",
+          "d": "M150 70 Q200 40 250 70",
+          "f": "none",
+          "s": "#5B3A24",
+          "w": 5
+        },
+        {
+          "k": "text",
+          "x": 320,
+          "y": 60,
+          "t": "?",
+          "size": 50,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The bird in the cage",
+    "pt": "O pássaro na gaiola",
+    "he": "הציפור בכלוב"
+  },
+  "hook": {
+    "en": "Can you put a bird into a cage that is drawn on the other side of the paper?",
+    "pt": "Consegues pôr um pássaro dentro de uma gaiola desenhada do outro lado do papel?",
+    "he": "אפשר להכניס ציפור לכלוב שמצויר בצד השני של הדף?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A small square of paper",
+        "pt": "Um quadrado pequeno de papel",
+        "he": "ריבוע קטן של נייר"
+      }
+    },
+    {
+      "icon": "marker",
+      "name": {
+        "en": "A dark pen",
+        "pt": "Uma caneta escura",
+        "he": "עט או טוש כהה"
+      }
+    },
+    {
+      "icon": "pencil",
+      "name": {
+        "en": "A pencil",
+        "pt": "Um lápis",
+        "he": "עיפרון"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "Sticky tape",
+        "pt": "Fita-cola",
+        "he": "נייר דבק"
+      }
+    }
+  ],
+  "alternative": "screen",
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🐦",
+              "x": 200,
+              "y": 130,
+              "s": 90
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 40,
+              "w": 180,
+              "h": 180,
+              "f": "#FFFFFF",
+              "rx": 10,
+              "s": "#D9CFC0"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Take a small square of paper, about as big as your hand. Draw a bird in the middle of one side.",
+        "pt": "Pega num quadrado pequeno de papel, mais ou menos do tamanho da tua mão. Desenha um pássaro no meio de um dos lados.",
+        "he": "קחו ריבוע קטן של נייר, בערך בגודל כף היד. ציירו ציפור באמצע של צד אחד."
+      },
+      "hint": {
+        "en": "A simple bird is fine: a circle body, a head, a beak and an eye.",
+        "pt": "Um pássaro simples chega: um corpo redondo, uma cabeça, um bico e um olho.",
+        "he": "מספיקה ציפור פשוטה: גוף עגול, ראש, מקור ועין."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 40,
+              "w": 180,
+              "h": 180,
+              "f": "#FFFFFF",
+              "rx": 10,
+              "s": "#D9CFC0"
+            },
+            {
+              "k": "rect",
+              "x": 150,
+              "y": 70,
+              "w": 100,
+              "h": 120,
+              "f": "none",
+              "rx": 0,
+              "s": "#5B3A24",
+              "sw": 5
+            },
+            {
+              "k": "line",
+              "x1": 170,
+              "y1": 70,
+              "x2": 170,
+              "y2": 190,
+              "s": "#5B3A24",
+              "w": 4
+            },
+            {
+              "k": "line",
+              "x1": 190,
+              "y1": 70,
+              "x2": 190,
+              "y2": 190,
+              "s": "#5B3A24",
+              "w": 4
+            },
+            {
+              "k": "line",
+              "x1": 210,
+              "y1": 70,
+              "x2": 210,
+              "y2": 190,
+              "s": "#5B3A24",
+              "w": 4
+            },
+            {
+              "k": "line",
+              "x1": 230,
+              "y1": 70,
+              "x2": 230,
+              "y2": 190,
+              "s": "#5B3A24",
+              "w": 4
+            },
+            {
+              "k": "path",
+              "d": "M150 70 Q200 40 250 70",
+              "f": "none",
+              "s": "#5B3A24",
+              "w": 5
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Turn the paper over, keeping the top at the top. Draw a big cage in the middle, with bars going up and down.",
+        "pt": "Vira o papel ao contrário, mantendo a parte de cima em cima. Desenha uma gaiola grande no meio, com barras de cima para baixo.",
+        "he": "הפכו את הדף לצד השני, כשהחלק העליון נשאר למעלה. ציירו באמצע כלוב גדול, עם סורגים מלמעלה למטה."
+      },
+      "hint": {
+        "en": "Hold the paper up to a window. The cage should go right around the bird.",
+        "pt": "Encosta o papel a uma janela. A gaiola deve ficar mesmo à volta do pássaro.",
+        "he": "הצמידו את הדף לחלון. הכלוב צריך להיות בדיוק מסביב לציפור."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🐦",
+              "x": 200,
+              "y": 100,
+              "s": 70,
+              "a": "flip"
+            },
+            {
+              "e": "🙌",
+              "x": 200,
+              "y": 215,
+              "s": 70,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 200,
+              "y1": 150,
+              "x2": 200,
+              "y2": 260,
+              "s": "#C99A1B",
+              "w": 10
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Tape the paper to the top of a pencil. Hold the pencil between your hands and rub your hands quickly back and forth, so the paper spins. Watch the bird!",
+        "pt": "Cola o papel com fita-cola na ponta de um lápis. Segura o lápis entre as mãos e esfrega as mãos depressa para a frente e para trás, para o papel girar. Repara no pássaro!",
+        "he": "הדביקו את הדף בנייר דבק לקצה של עיפרון. החזיקו את העיפרון בין כפות הידיים ושפשפו אותן מהר קדימה ואחורה, כדי שהדף יסתובב. שימו לב לציפור!"
+      },
+      "hint": {
+        "en": "Spin faster! The faster it spins, the better it works.",
+        "pt": "Gira mais depressa! Quanto mais depressa, melhor resulta.",
+        "he": "סובבו יותר מהר! ככל שזה מסתובב מהר יותר, זה עובד יותר טוב."
+      },
+      "try": true
+    }
+  ],
+  "screenSteps": [
+    {
+      "visual": {
+        "t": "i-thaumatrope"
+      },
+      "say": {
+        "en": "Tap the turn button to see each side of the disc. Then tap the spin button and watch the bird!",
+        "pt": "Toca no botão de virar para ver cada lado do disco. Depois toca no botão de girar e repara no pássaro!",
+        "he": "לחצו על כפתור ההיפוך כדי לראות כל צד של הדיסק. אחר כך לחצו על כפתור הסיבוב ושימו לב לציפור!"
+      },
+      "hint": {
+        "en": "You can make a real one later with paper and a pencil.",
+        "pt": "Mais tarde podes fazer um a sério com papel e um lápis.",
+        "he": "אחר כך אפשר להכין אחד אמיתי עם דף ועיפרון."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "i-thaumatrope"
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🐦",
+            "x": 200,
+            "y": 130,
+            "s": 80
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 150,
+            "y": 70,
+            "w": 100,
+            "h": 120,
+            "f": "none",
+            "rx": 0,
+            "s": "#5B3A24",
+            "sw": 5
+          },
+          {
+            "k": "line",
+            "x1": 170,
+            "y1": 70,
+            "x2": 170,
+            "y2": 190,
+            "s": "#5B3A24",
+            "w": 4
+          },
+          {
+            "k": "line",
+            "x1": 190,
+            "y1": 70,
+            "x2": 190,
+            "y2": 190,
+            "s": "#5B3A24",
+            "w": 4
+          },
+          {
+            "k": "line",
+            "x1": 210,
+            "y1": 70,
+            "x2": 210,
+            "y2": 190,
+            "s": "#5B3A24",
+            "w": 4
+          },
+          {
+            "k": "line",
+            "x1": 230,
+            "y1": 70,
+            "x2": 230,
+            "y2": 190,
+            "s": "#5B3A24",
+            "w": 4
+          },
+          {
+            "k": "path",
+            "d": "M150 70 Q200 40 250 70",
+            "f": "none",
+            "s": "#5B3A24",
+            "w": 5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The bird is in the cage! Your eyes hold on to each picture for a tiny moment after it's gone. When the two sides swap very fast, the bird and the cage overlap in your brain and look like one picture. Cartoons and films work the same way: many still pictures shown very fast.",
+      "pt": "O pássaro está na gaiola! Os olhos guardam cada imagem por um instante depois de ela desaparecer. Quando os dois lados trocam muito depressa, o pássaro e a gaiola sobrepõem-se no cérebro e parecem uma só imagem. Os desenhos animados e os filmes funcionam assim: muitas imagens paradas mostradas muito depressa.",
+      "he": "הציפור בכלוב! העיניים שומרות כל תמונה לרגע קטנטן אחרי שהיא נעלמת. כשהצדדים מתחלפים מהר מאוד, הציפור והכלוב נפגשים במוח ונראים כמו תמונה אחת. סרטים מצוירים וסרטי קולנוע עובדים באותה דרך: הרבה תמונות שקטות שמוצגות מהר מאוד."
+    }
+  },
+  "share": {
+    "en": "Make another one: a fish and a bowl, or a face and a hat. Show someone and let them spin it.",
+    "pt": "Faz outro: um peixe e um aquário, ou uma cara e um chapéu. Mostra a alguém e deixa-o girar.",
+    "he": "הכינו עוד אחד: דג ואקווריום, או פנים וכובע. תראו למישהו ותנו לו לסובב."
+  },
+  "related": [
+    "flag-afterimage"
+  ],
+  "source": {
+    "title": "Wikipedia: Thaumatrope",
+    "url": "https://en.wikipedia.org/wiki/Thaumatrope",
+    "note": "A thaumatrope is a disc with a picture on each side; spun quickly, the two pictures appear to blend into one."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

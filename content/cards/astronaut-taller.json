@@ -1,0 +1,165 @@
+{
+  "id": "astronaut-taller",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space",
+    "human-body"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#5E35B1",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧑‍🚀",
+          "x": 200,
+          "y": 140,
+          "s": 120,
+          "a": "bob"
+        },
+        {
+          "e": "🚀",
+          "x": 330,
+          "y": 60,
+          "s": 50
+        },
+        {
+          "e": "⭐",
+          "x": 70,
+          "y": 60,
+          "s": 30,
+          "a": "blink"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Astronauts grow in space",
+    "pt": "Os astronautas crescem no espaço",
+    "he": "אסטרונאוטים גדלים בחלל"
+  },
+  "hook": {
+    "en": "What happens to an astronaut's height after months in space?",
+    "pt": "O que acontece à altura de um astronauta depois de meses no espaço?",
+    "he": "מה קורה לגובה של אסטרונאוט אחרי חודשים בחלל?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "⬆️",
+              "label": {
+                "en": "Taller",
+                "pt": "Mais alto",
+                "he": "גבוה יותר"
+              }
+            },
+            {
+              "e": "⬇️",
+              "label": {
+                "en": "Shorter",
+                "pt": "Mais baixo",
+                "he": "נמוך יותר"
+              }
+            },
+            {
+              "e": "🟰",
+              "label": {
+                "en": "The same",
+                "pt": "Igual",
+                "he": "אותו דבר"
+              }
+            }
+          ],
+          "answer": 0
+        }
+      },
+      "say": {
+        "en": "When astronauts live in space for months, do they get taller, shorter, or stay the same?",
+        "pt": "Quando os astronautas vivem meses no espaço, ficam mais altos, mais baixos, ou ficam iguais?",
+        "he": "כשאסטרונאוטים גרים בחלל כמה חודשים, הם נהיים גבוהים יותר, נמוכים יותר, או נשארים אותו דבר?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧑‍🚀",
+          "x": 160,
+          "y": 150,
+          "s": 110,
+          "a": "grow"
+        },
+        {
+          "e": "📏",
+          "x": 290,
+          "y": 150,
+          "s": 90
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🧑‍🚀",
+            "x": 160,
+            "y": 150,
+            "s": 110,
+            "a": "grow"
+          },
+          {
+            "e": "📏",
+            "x": 290,
+            "y": 150,
+            "s": 90
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "Astronauts get taller, by up to about 5 centimetres! On Earth, gravity squeezes the soft cushions between the bones of your back. In space there's almost no squeezing, so the spine stretches out. When astronauts come home, gravity squeezes them back to their normal size. The same thing happens to you every night: lying in bed, you stretch a little, so you are taller in the morning.",
+      "pt": "Os astronautas ficam mais altos, até cerca de 5 centímetros! Na Terra, a gravidade aperta as almofadinhas moles entre os ossos das costas. No espaço quase não há aperto, por isso a coluna estica. Quando voltam para casa, a gravidade aperta-os outra vez até ao tamanho normal. O mesmo acontece contigo todas as noites: deitado na cama, esticas um bocadinho, por isso de manhã és mais alto.",
+      "he": "אסטרונאוטים נהיים גבוהים יותר, עד בערך 5 סנטימטרים! על כדור הארץ, כוח המשיכה לוחץ על הכריות הרכות שבין העצמות של הגב. בחלל כמעט אין לחץ, אז עמוד השדרה נמתח. כשהאסטרונאוטים חוזרים הביתה, כוח המשיכה לוחץ אותם בחזרה לגובה הרגיל. אותו דבר קורה לכם כל לילה: כששוכבים במיטה נמתחים קצת, ולכן בבוקר אתם גבוהים יותר."
+    }
+  },
+  "share": {
+    "en": "Tonight, ask a grown-up to mark your height on a door. Measure again in the morning. Are you taller?",
+    "pt": "Hoje à noite, pede a um adulto para marcar a tua altura numa porta. Mede outra vez de manhã. Estás mais alto?",
+    "he": "הערב, בקשו ממבוגר לסמן את הגובה שלכם על דלת. מדדו שוב בבוקר. אתם גבוהים יותר?"
+  },
+  "related": [
+    "sun-football",
+    "moon-chair"
+  ],
+  "source": {
+    "title": "Scientific American: Astronauts Get Taller in Space",
+    "url": "https://scientificamerican.com/article/astronauts-get-taller-in-space",
+    "note": "Astronauts can grow up to 3 percent taller in microgravity as the spine lengthens, and return to normal height on Earth."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,241 @@
+{
+  "id": "boss-eye",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#00897B",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👁️",
+          "x": 140,
+          "y": 130,
+          "s": 90
+        },
+        {
+          "e": "👁️",
+          "x": 260,
+          "y": 130,
+          "s": 90
+        },
+        {
+          "e": "👑",
+          "x": 260,
+          "y": 60,
+          "s": 60,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Your boss eye",
+    "pt": "O olho chefe",
+    "he": "העין הבוסית"
+  },
+  "hook": {
+    "en": "One of your eyes is the boss. Which one?",
+    "pt": "Um dos teus olhos é o chefe. Qual será?",
+    "he": "אחת העיניים שלכם היא הבוס. איזו?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🙌",
+              "x": 200,
+              "y": 160,
+              "s": 120
+            }
+          ],
+          "shapes": [
+            {
+              "k": "path",
+              "d": "M150 110 L250 110 L200 60 Z",
+              "f": "none",
+              "s": "#00897B",
+              "w": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Stretch your arms out in front of you. Put your hands together to make a small triangle window between your thumbs and fingers.",
+        "pt": "Estica os braços à tua frente. Junta as mãos para fazer uma janelinha em triângulo entre os polegares e os dedos.",
+        "he": "מתחו את הידיים קדימה. חברו את כפות הידיים כך שייווצר חלון קטן בצורת משולש בין האגודלים לאצבעות."
+      },
+      "hint": {
+        "en": "Your thumbs cross at the bottom, your pointing fingers touch at the top.",
+        "pt": "Os polegares cruzam-se em baixo e os indicadores tocam-se em cima.",
+        "he": "האגודלים נפגשים למטה והאצבעות המורות נוגעות למעלה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🚪",
+              "x": 200,
+              "y": 120,
+              "s": 120
+            }
+          ],
+          "shapes": [
+            {
+              "k": "path",
+              "d": "M140 200 L260 200 L200 120 Z",
+              "f": "none",
+              "s": "#00897B",
+              "w": 6
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 160,
+              "r": 10,
+              "f": "#E5484D",
+              "a": "pulse"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Keep both eyes open. Look through the window at something far away, like a door handle, so that it sits right in the middle.",
+        "pt": "Mantém os dois olhos abertos. Olha pela janela para uma coisa longe, como o puxador de uma porta, para que fique mesmo no meio.",
+        "he": "השאירו את שתי העיניים פתוחות. הסתכלו דרך החלון על משהו רחוק, כמו ידית של דלת, כך שהוא יהיה בדיוק באמצע."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "😉",
+              "x": 140,
+              "y": 130,
+              "s": 100,
+              "a": "flip"
+            },
+            {
+              "e": "❓",
+              "x": 280,
+              "y": 130,
+              "s": 80,
+              "a": "pulse"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now close your left eye. Is the object still in the window? Open it, and close your right eye. Which eye keeps the object in the window?",
+        "pt": "Agora fecha o olho esquerdo. O objeto continua na janela? Abre-o e fecha o olho direito. Qual dos olhos mantém o objeto na janela?",
+        "he": "עכשיו עצמו את העין השמאלית. הדבר עדיין בחלון? פקחו אותה ועצמו את העין הימנית. איזו עין משאירה את הדבר בתוך החלון?"
+      },
+      "hint": {
+        "en": "Don't move your hands while you switch eyes.",
+        "pt": "Não mexas as mãos enquanto trocas de olho.",
+        "he": "אל תזיזו את הידיים כשאתם מחליפים עין."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👁️",
+          "x": 140,
+          "y": 130,
+          "s": 90
+        },
+        {
+          "e": "👁️",
+          "x": 260,
+          "y": 130,
+          "s": 90
+        },
+        {
+          "e": "👑",
+          "x": 260,
+          "y": 60,
+          "s": 60,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👁️",
+            "x": 140,
+            "y": 130,
+            "s": 90
+          },
+          {
+            "e": "👁️",
+            "x": 260,
+            "y": 130,
+            "s": 90
+          },
+          {
+            "e": "👑",
+            "x": 260,
+            "y": 60,
+            "s": 60,
+            "a": "bob"
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "The eye that kept the object in the window is your boss eye, also called the dominant eye. When you aim, your brain trusts that eye a little more. About two out of three people have a right boss eye, but plenty have a left one. Archers check which eye is their boss before they aim.",
+      "pt": "O olho que manteve o objeto na janela é o teu olho chefe, também chamado olho dominante. Quando fazes pontaria, o cérebro confia um pouco mais nesse olho. Cerca de duas em cada três pessoas têm o olho direito como chefe, mas muitas têm o esquerdo. Os arqueiros verificam qual é o seu olho chefe antes de fazer pontaria.",
+      "he": "העין שהשאירה את הדבר בתוך החלון היא העין הבוסית שלכם, שנקראת גם העין הדומיננטית. כשמכוונים, המוח סומך קצת יותר על העין הזאת. בערך לשניים מכל שלושה אנשים העין הימנית היא הבוס, אבל להרבה אנשים זו השמאלית. קשתים בודקים איזו עין היא הבוס לפני שהם מכוונים."
+    }
+  },
+  "share": {
+    "en": "Test everyone in your family. Are their boss eyes the same as yours?",
+    "pt": "Testa toda a família. O olho chefe deles é igual ao teu?",
+    "he": "בדקו את כל המשפחה. העין הבוסית שלהם כמו שלכם?"
+  },
+  "related": [
+    "finger-sausage",
+    "hole-in-hand"
+  ],
+  "source": {
+    "title": "Wikipedia: Ocular dominance",
+    "url": "https://en.wikipedia.org/wiki/Ocular_dominance",
+    "note": "Most people prefer input from one eye; roughly two thirds are right-eye dominant."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

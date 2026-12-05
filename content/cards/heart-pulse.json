@@ -1,0 +1,211 @@
+{
+  "id": "heart-pulse",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body",
+    "gymnastics"
+  ],
+  "formats": [
+    "experiment",
+    "tablet"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#E53935",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "❤️",
+          "x": 200,
+          "y": 130,
+          "s": 120,
+          "a": "pulse"
+        },
+        {
+          "e": "🦘",
+          "x": 330,
+          "y": 190,
+          "s": 60,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Listen to your heart",
+    "pt": "Ouve o teu coração",
+    "he": "תקשיבו ללב"
+  },
+  "hook": {
+    "en": "Can you feel your heart beating in your wrist? What happens after you jump?",
+    "pt": "Consegues sentir o coração a bater no pulso? O que acontece depois de saltares?",
+    "he": "אפשר להרגיש את הלב פועם בפרק כף היד? מה קורה אחרי שקופצים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✋",
+              "x": 200,
+              "y": 150,
+              "s": 140,
+              "r": -90
+            },
+            {
+              "e": "✌️",
+              "x": 150,
+              "y": 110,
+              "s": 70,
+              "a": "bob"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 230,
+              "y": 150,
+              "r": 14,
+              "f": "#E53935",
+              "a": "pulse"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Find your heartbeat: put two fingers on the inside of your wrist, just below your thumb. Press gently until you feel a small tap, tap, tap.",
+        "pt": "Encontra o teu coração: põe dois dedos na parte de dentro do pulso, logo abaixo do polegar. Carrega devagar até sentires um toque, toque, toque.",
+        "he": "מצאו את הדופק: שימו שתי אצבעות בצד הפנימי של פרק כף היד, ממש מתחת לאגודל. לחצו בעדינות עד שתרגישו טק, טק, טק."
+      },
+      "hint": {
+        "en": "You can also try the side of your neck, under your jaw. Use your fingers, not your thumb.",
+        "pt": "Também podes tentar no lado do pescoço, debaixo do queixo. Usa os dedos, não o polegar.",
+        "he": "אפשר לנסות גם בצד של הצוואר, מתחת ללסת. השתמשו באצבעות, לא באגודל."
+      }
+    },
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "s": 15
+        }
+      },
+      "say": {
+        "en": "Tap start and count the taps until the timer ends. Remember your number!",
+        "pt": "Toca em começar e conta os toques até o tempo acabar. Lembra-te do número!",
+        "he": "לחצו על התחלה וספרו את הפעימות עד שהטיימר נגמר. תזכרו את המספר!"
+      }
+    },
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "s": 15
+        }
+      },
+      "say": {
+        "en": "Now jump on the spot 20 times. Then find your heartbeat again, tap start and count. What changed?",
+        "pt": "Agora salta no mesmo sítio 20 vezes. Depois encontra outra vez o coração, toca em começar e conta. O que mudou?",
+        "he": "עכשיו קפצו במקום 20 פעם. אחר כך מצאו שוב את הדופק, לחצו על התחלה וספרו. מה השתנה?"
+      },
+      "hint": {
+        "en": "Jump on a soft floor, away from furniture.",
+        "pt": "Salta num chão macio, longe dos móveis.",
+        "he": "קפצו על רצפה רכה, רחוק מרהיטים."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "❤️",
+          "x": 200,
+          "y": 130,
+          "s": 140,
+          "a": "pulse"
+        },
+        {
+          "e": "🩸",
+          "x": 90,
+          "y": 200,
+          "s": 50,
+          "a": "slideR"
+        },
+        {
+          "e": "💪",
+          "x": 320,
+          "y": 200,
+          "s": 60,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "❤️",
+            "x": 200,
+            "y": 130,
+            "s": 140,
+            "a": "pulse"
+          },
+          {
+            "e": "🩸",
+            "x": 90,
+            "y": 200,
+            "s": 50,
+            "a": "slideR"
+          },
+          {
+            "e": "💪",
+            "x": 320,
+            "y": 200,
+            "s": 60,
+            "a": "wiggle"
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "After jumping, your heart beat faster! Your muscles need oxygen to work, and your blood carries it to them. When you move a lot, your heart pumps faster to send more blood. Each tap you felt was your heart pushing blood through your body. To know your beats in one minute, multiply your number by 4.",
+      "pt": "Depois de saltares, o coração bateu mais depressa! Os músculos precisam de oxigénio para trabalhar, e é o sangue que o leva até eles. Quando te mexes muito, o coração bombeia mais depressa para enviar mais sangue. Cada toque que sentiste foi o coração a empurrar o sangue pelo corpo. Para saberes quantas batidas dás num minuto, multiplica o teu número por 4.",
+      "he": "אחרי הקפיצות הלב פעם מהר יותר! השרירים צריכים חמצן כדי לעבוד, והדם מביא אותו אליהם. כשזזים הרבה, הלב שואב מהר יותר כדי לשלוח יותר דם. כל טק שהרגשתם היה הלב דוחף דם בגוף. כדי לדעת כמה פעמים הלב פועם בדקה, כפלו את המספר שלכם ב-4."
+    }
+  },
+  "share": {
+    "en": "Measure someone in your family. Whose heart beats faster, a child's or a grown-up's?",
+    "pt": "Mede alguém da tua família. O coração de quem bate mais depressa, o de uma criança ou o de um adulto?",
+    "he": "מדדו מישהו מהמשפחה. של מי הלב פועם מהר יותר, של ילד או של מבוגר?"
+  },
+  "related": [
+    "floating-arms",
+    "one-leg-balance"
+  ],
+  "source": {
+    "title": "Wikipedia: Pulse",
+    "url": "https://en.wikipedia.org/wiki/Pulse",
+    "note": "The pulse can be felt at the wrist and neck; it speeds up with exercise."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,235 @@
+{
+  "id": "floating-arms",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body",
+    "gymnastics"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#7CB342",
+  "priority": 7,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🚪",
+          "x": 200,
+          "y": 130,
+          "s": 150
+        },
+        {
+          "e": "🙆",
+          "x": 200,
+          "y": 150,
+          "s": 80,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Arms that float by themselves",
+    "pt": "Braços que flutuam sozinhos",
+    "he": "ידיים שמרחפות לבד"
+  },
+  "hook": {
+    "en": "Can your arms rise up all by themselves, without you lifting them?",
+    "pt": "Os teus braços conseguem subir sozinhos, sem seres tu a levantá-los?",
+    "he": "הידיים שלכם יכולות לעלות לבד, בלי שתרימו אותן?"
+  },
+  "materials": [
+    {
+      "icon": "door",
+      "name": {
+        "en": "An open doorway",
+        "pt": "Uma porta aberta",
+        "he": "פתח של דלת"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 200,
+              "y": 150,
+              "s": 140
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 20,
+              "w": 16,
+              "h": 230,
+              "f": "#8D6E63",
+              "rx": 0
+            },
+            {
+              "k": "rect",
+              "x": 274,
+              "y": 20,
+              "w": 16,
+              "h": 230,
+              "f": "#8D6E63",
+              "rx": 0
+            },
+            {
+              "k": "arrow",
+              "x1": 150,
+              "y1": 170,
+              "x2": 128,
+              "y2": 170,
+              "s": "#E5484D",
+              "w": 6,
+              "h": 12
+            },
+            {
+              "k": "arrow",
+              "x1": 250,
+              "y1": 170,
+              "x2": 272,
+              "y2": 170,
+              "s": "#E5484D",
+              "w": 6,
+              "h": 12
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Stand inside an open doorway. Let your arms hang down by your sides, with the backs of your hands touching the door frame.",
+        "pt": "Fica de pé no meio de uma porta aberta. Deixa os braços caídos ao lado do corpo, com as costas das mãos a tocar no aro da porta.",
+        "he": "עמדו בתוך פתח של דלת פתוחה. תנו לידיים להיות למטה לצד הגוף, כשגב כפות הידיים נוגע במשקוף."
+      },
+      "hint": {
+        "en": "If the doorway is too wide, do it with one arm against a wall.",
+        "pt": "Se a porta for muito larga, faz com um braço encostado à parede.",
+        "he": "אם הפתח רחב מדי, עשו את זה עם יד אחת נגד הקיר."
+      }
+    },
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "s": 30
+        }
+      },
+      "say": {
+        "en": "Tap start. Push the backs of your hands outward against the frame, as hard as you can, until the timer ends.",
+        "pt": "Toca em começar. Empurra as costas das mãos para fora contra o aro da porta, com toda a força, até o tempo acabar.",
+        "he": "לחצו על התחלה. דחפו את גב כפות הידיים החוצה נגד המשקוף, הכי חזק שאפשר, עד שהטיימר נגמר."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🙆",
+              "x": 200,
+              "y": 140,
+              "s": 140,
+              "a": "slideU"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now step forward out of the doorway, let your arms relax, and do nothing at all. What do your arms do?",
+        "pt": "Agora dá um passo em frente para sair da porta, relaxa os braços e não faças nada. O que fazem os teus braços?",
+        "he": "עכשיו צעדו קדימה אל מחוץ לפתח, הרפו את הידיים ואל תעשו כלום. מה הידיים שלכם עושות?"
+      },
+      "hint": {
+        "en": "Don't try to lift them. Just relax and wait a few seconds.",
+        "pt": "Não tentes levantá-los. Relaxa e espera uns segundos.",
+        "he": "אל תנסו להרים אותן. פשוט תרפו ותחכו כמה שניות."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🙆",
+          "x": 200,
+          "y": 140,
+          "s": 140,
+          "a": "slideU"
+        },
+        {
+          "e": "🧠",
+          "x": 320,
+          "y": 60,
+          "s": 60,
+          "a": "pulse"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🙆",
+            "x": 200,
+            "y": 140,
+            "s": 140,
+            "a": "slideU"
+          },
+          {
+            "e": "🧠",
+            "x": 320,
+            "y": 60,
+            "s": 60,
+            "a": "pulse"
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "Your arms floated up by themselves! While you pushed, your brain kept sending a strong lift message to your shoulder muscles. When you stopped pushing, the message kept going for a little while, so your arms rose without you trying. Scientists call it the Kohnstamm effect.",
+      "pt": "Os teus braços subiram sozinhos! Enquanto empurravas, o cérebro estava sempre a mandar uma mensagem forte de levantar aos músculos dos ombros. Quando paraste de empurrar, a mensagem continuou um bocadinho, por isso os braços subiram sem tu quereres. Os cientistas chamam-lhe o efeito de Kohnstamm.",
+      "he": "הידיים ריחפו למעלה לבד! בזמן שדחפתם, המוח שלח כל הזמן הודעה חזקה של הרמה לשרירי הכתפיים. כשהפסקתם לדחוף, ההודעה המשיכה עוד קצת, ולכן הידיים עלו בלי שניסיתם. מדענים קוראים לזה אפקט קונשטאם."
+    }
+  },
+  "share": {
+    "en": "Try it on someone in your family. Tell them you will make their arms float with magic!",
+    "pt": "Experimenta com alguém da família. Diz-lhe que vais pôr os braços dele a flutuar com magia!",
+    "he": "נסו את זה על מישהו מהמשפחה. תגידו לו שתגרמו לידיים שלו לרחף בקסם!"
+  },
+  "related": [
+    "heart-pulse",
+    "chair-stand"
+  ],
+  "source": {
+    "title": "Wikipedia: Kohnstamm phenomenon",
+    "url": "https://en.wikipedia.org/wiki/Kohnstamm_phenomenon",
+    "note": "After pushing an arm against a wall for some time, the arm rises involuntarily when relaxed."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

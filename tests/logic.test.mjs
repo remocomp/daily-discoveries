@@ -120,6 +120,15 @@ test('more like this puts related cards first', () => {
   assert.equal(moreLikeThis(p, card, CAT)[0].id, 'body1');
 });
 
+test('age setting keeps older-only cards out of the daily edition', () => {
+  const cat = [mk('easy', ['magic'], ['illusion'], { ages: [6, 9] }), mk('hard', ['space'], ['puzzle'], { ages: [9, 9] })];
+  const p = newProfile(12);
+  p.settings.age = 6;
+  assert.deepEqual(pickDaily(p, cat, '2026-12-05'), ['easy']);
+  p.settings.age = null;
+  assert.equal(pickDaily(p, cat, '2026-12-05').length, 2);
+});
+
 test('starting a new card from a topic takes a waiting slot', () => {
   const p = newProfile(11);
   ensureDaily(p, CAT, '2026-12-05');

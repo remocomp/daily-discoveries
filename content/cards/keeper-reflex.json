@@ -1,0 +1,186 @@
+{
+  "id": "keeper-reflex",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "football",
+    "human-body"
+  ],
+  "formats": [
+    "game",
+    "tablet"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#43A047",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧤",
+          "x": 140,
+          "y": 140,
+          "s": 100,
+          "a": "wiggle"
+        },
+        {
+          "e": "⚽",
+          "x": 290,
+          "y": 110,
+          "s": 70,
+          "a": "slideL"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Goalkeeper reflexes",
+    "pt": "Reflexos de guarda-redes",
+    "he": "רפלקסים של שוער"
+  },
+  "hook": {
+    "en": "How fast can you react, like a goalkeeper?",
+    "pt": "Consegues reagir tão depressa como um guarda-redes?",
+    "he": "כמה מהר אתם מגיבים, כמו שוער?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-reaction"
+      },
+      "say": {
+        "en": "Be a goalkeeper! Tap the blue square to start. Wait while it's red. When it turns green, tap as fast as you can. Don't tap too early!",
+        "pt": "Sê guarda-redes! Toca no quadrado azul para começar. Espera enquanto está vermelho. Quando ficar verde, toca o mais depressa que conseguires. Não toques antes do tempo!",
+        "he": "תהיו שוערים! לחצו על הריבוע הכחול כדי להתחיל. חכו כל עוד הוא אדום. כשהוא נהיה ירוק, לחצו הכי מהר שאתם יכולים. אל תלחצו מוקדם מדי!"
+      },
+      "hint": {
+        "en": "Try a few times. Your best time is saved next to the trophy.",
+        "pt": "Tenta várias vezes. O teu melhor tempo fica ao lado da taça.",
+        "he": "נסו כמה פעמים. הזמן הכי טוב שלכם נשמר ליד הגביע."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👁️",
+          "x": 70,
+          "y": 130,
+          "s": 60
+        },
+        {
+          "e": "🧠",
+          "x": 200,
+          "y": 130,
+          "s": 70,
+          "a": "pulse"
+        },
+        {
+          "e": "👆",
+          "x": 330,
+          "y": 130,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "arrow",
+          "x1": 110,
+          "y1": 130,
+          "x2": 155,
+          "y2": 130,
+          "s": "#43A047",
+          "w": 5
+        },
+        {
+          "k": "arrow",
+          "x1": 245,
+          "y1": 130,
+          "x2": 290,
+          "y2": 130,
+          "s": "#43A047",
+          "w": 5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👁️",
+            "x": 70,
+            "y": 130,
+            "s": 60
+          },
+          {
+            "e": "🧠",
+            "x": 200,
+            "y": 130,
+            "s": 70,
+            "a": "pulse"
+          },
+          {
+            "e": "👆",
+            "x": 330,
+            "y": 130,
+            "s": 60
+          }
+        ],
+        "shapes": [
+          {
+            "k": "arrow",
+            "x1": 110,
+            "y1": 130,
+            "x2": 155,
+            "y2": 130,
+            "s": "#43A047",
+            "w": 5
+          },
+          {
+            "k": "arrow",
+            "x1": 245,
+            "y1": 130,
+            "x2": 290,
+            "y2": 130,
+            "s": "#43A047",
+            "w": 5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Your time shows how long your body needs to react. Your eyes see the green, a message races to your brain, your brain decides, and another message races to your finger. All that takes only a fraction of a second! A hard penalty kick reaches the goal in less than half a second, so goalkeepers often have to guess and start diving early.",
+      "pt": "O teu tempo mostra quanto tempo o corpo precisa para reagir. Os olhos veem o verde, uma mensagem corre até ao cérebro, o cérebro decide e outra mensagem corre até ao dedo. Tudo isso leva só uma fração de segundo! Um penálti forte chega à baliza em menos de meio segundo, por isso os guarda-redes muitas vezes têm de adivinhar e começar a mergulhar antes.",
+      "he": "הזמן שלכם מראה כמה זמן הגוף צריך כדי להגיב. העיניים רואות את הירוק, הודעה רצה למוח, המוח מחליט, והודעה נוספת רצה לאצבע. כל זה לוקח רק חלק קטן משנייה! בעיטת פנדל חזקה מגיעה לשער בפחות מחצי שנייה, ולכן שוערים צריכים הרבה פעמים לנחש ולהתחיל לקפוץ מוקדם."
+    }
+  },
+  "share": {
+    "en": "Challenge someone in your family. Who has the fastest reflexes?",
+    "pt": "Desafia alguém da família. Quem tem os reflexos mais rápidos?",
+    "he": "אתגרו מישהו מהמשפחה. למי יש את הרפלקסים הכי מהירים?"
+  },
+  "related": [
+    "goal-angle",
+    "one-leg-balance"
+  ],
+  "source": {
+    "title": "Wikipedia: Mental chronometry",
+    "url": "https://en.wikipedia.org/wiki/Mental_chronometry",
+    "note": "Reaction time is the time between a signal and the response; simple visual reactions take a fraction of a second."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,733 @@
+{
+  "id": "pepper-run",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic",
+    "cooking"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#8E5A2B",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧂",
+          "x": 320,
+          "y": 70,
+          "s": 70,
+          "a": "wiggle"
+        },
+        {
+          "e": "👆",
+          "x": 120,
+          "y": 90,
+          "s": 70,
+          "a": "bob"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 170,
+          "r": 85,
+          "f": "#DDEFFF",
+          "s": "#BFD3E6",
+          "sw": 6
+        },
+        {
+          "k": "circle",
+          "x": 160,
+          "y": 150,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 190,
+          "y": 200,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 230,
+          "y": 135,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 250,
+          "y": 180,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 145,
+          "y": 195,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 210,
+          "y": 165,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 180,
+          "y": 125,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 240,
+          "y": 215,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 140,
+          "y": 165,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 220,
+          "y": 190,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 260,
+          "y": 145,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 225,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The scared pepper",
+    "pt": "A pimenta assustada",
+    "he": "הפלפל המפוחד"
+  },
+  "hook": {
+    "en": "Can one finger make pepper run away?",
+    "pt": "Será que um dedo consegue pôr a pimenta a fugir?",
+    "he": "האם אצבע אחת יכולה לגרום לפלפל לברוח?"
+  },
+  "materials": [
+    {
+      "icon": "plate",
+      "name": {
+        "en": "A plate",
+        "pt": "Um prato",
+        "he": "צלחת"
+      }
+    },
+    {
+      "icon": "water",
+      "name": {
+        "en": "Some water",
+        "pt": "Um pouco de água",
+        "he": "קצת מים"
+      }
+    },
+    {
+      "icon": "salt",
+      "name": {
+        "en": "Ground black pepper",
+        "pt": "Pimenta preta moída",
+        "he": "פלפל שחור טחון"
+      }
+    },
+    {
+      "icon": "soap",
+      "name": {
+        "en": "Dish soap",
+        "pt": "Detergente da loiça",
+        "he": "סבון כלים"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧂",
+              "x": 300,
+              "y": 60,
+              "s": 64,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 160,
+              "r": 90,
+              "f": "#DDEFFF",
+              "s": "#BFD3E6",
+              "sw": 6
+            },
+            {
+              "k": "circle",
+              "x": 160,
+              "y": 140,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.0
+            },
+            {
+              "k": "circle",
+              "x": 190,
+              "y": 190,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.15
+            },
+            {
+              "k": "circle",
+              "x": 230,
+              "y": 125,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.3
+            },
+            {
+              "k": "circle",
+              "x": 250,
+              "y": 170,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.44999999999999996
+            },
+            {
+              "k": "circle",
+              "x": 145,
+              "y": 185,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.6
+            },
+            {
+              "k": "circle",
+              "x": 210,
+              "y": 155,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.75
+            },
+            {
+              "k": "circle",
+              "x": 180,
+              "y": 115,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 0.8999999999999999
+            },
+            {
+              "k": "circle",
+              "x": 240,
+              "y": 205,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 1.05
+            },
+            {
+              "k": "circle",
+              "x": 140,
+              "y": 155,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 1.2
+            },
+            {
+              "k": "circle",
+              "x": 220,
+              "y": 180,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 1.3499999999999999
+            },
+            {
+              "k": "circle",
+              "x": 260,
+              "y": 135,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 1.5
+            },
+            {
+              "k": "circle",
+              "x": 170,
+              "y": 215,
+              "r": 3.5,
+              "f": "#2B2B2B",
+              "a": "appear",
+              "d": 1.65
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Pour a little water into a plate. Sprinkle pepper all over the water.",
+        "pt": "Deita um pouco de água num prato. Polvilha pimenta por cima da água toda.",
+        "he": "שפכו קצת מים לצלחת. פזרו פלפל שחור על כל המים."
+      },
+      "hint": {
+        "en": "Shake gently, and try not to sneeze!",
+        "pt": "Abana devagar e tenta não espirrar!",
+        "he": "נערו בעדינות, ונסו לא להתעטש!"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "👆",
+              "x": 200,
+              "y": 140,
+              "s": 120
+            },
+            {
+              "e": "🧴",
+              "x": 300,
+              "y": 80,
+              "s": 70
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 206,
+              "y": 82,
+              "r": 9,
+              "f": "#7FD1FF",
+              "a": "drop",
+              "d": 0.4
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put a tiny drop of dish soap on your fingertip.",
+        "pt": "Põe uma gotinha de detergente da loiça na ponta do dedo.",
+        "he": "שימו טיפה קטנה של סבון כלים על קצה האצבע."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "👇",
+              "x": 200,
+              "y": 60,
+              "s": 80,
+              "a": "slideD"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 170,
+              "r": 85,
+              "f": "#DDEFFF",
+              "s": "#BFD3E6",
+              "sw": 6
+            },
+            {
+              "k": "circle",
+              "x": 160,
+              "y": 150,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 190,
+              "y": 200,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 230,
+              "y": 135,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 250,
+              "y": 180,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 145,
+              "y": 195,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 210,
+              "y": 165,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 180,
+              "y": 125,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 240,
+              "y": 215,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 140,
+              "y": 165,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 220,
+              "y": 190,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 260,
+              "y": 145,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "circle",
+              "x": 170,
+              "y": 225,
+              "r": 3.5,
+              "f": "#2B2B2B"
+            },
+            {
+              "k": "text",
+              "x": 320,
+              "y": 70,
+              "t": "?",
+              "size": 50,
+              "f": "#1D1B2F"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now touch the middle of the water with your soapy finger. What does the pepper do?",
+        "pt": "Agora toca no meio da água com o dedo com detergente. O que faz a pimenta?",
+        "he": "עכשיו געו באמצע המים עם האצבע עם הסבון. מה הפלפל עושה?"
+      },
+      "hint": {
+        "en": "If nothing happens, rinse the plate, use fresh water and try again.",
+        "pt": "Se não acontecer nada, lava o prato, usa água limpa e tenta outra vez.",
+        "he": "אם לא קרה כלום, שטפו את הצלחת, שימו מים נקיים ונסו שוב."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👇",
+          "x": 200,
+          "y": 150,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 150,
+          "r": 100,
+          "f": "#DDEFFF",
+          "s": "#BFD3E6",
+          "sw": 6
+        },
+        {
+          "k": "circle",
+          "x": 115,
+          "y": 130,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 130,
+          "y": 200,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 260,
+          "y": 80,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 285,
+          "y": 170,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 120,
+          "y": 185,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 275,
+          "y": 110,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 62,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 240,
+          "y": 232,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 112,
+          "y": 150,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 220,
+          "y": 238,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 288,
+          "y": 140,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        },
+        {
+          "k": "circle",
+          "x": 150,
+          "y": 225,
+          "r": 3.5,
+          "f": "#2B2B2B"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👇",
+            "x": 200,
+            "y": 150,
+            "s": 60
+          }
+        ],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 200,
+            "y": 150,
+            "r": 100,
+            "f": "#DDEFFF",
+            "s": "#BFD3E6",
+            "sw": 6
+          },
+          {
+            "k": "circle",
+            "x": 115,
+            "y": 130,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 130,
+            "y": 200,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 260,
+            "y": 80,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 285,
+            "y": 170,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 120,
+            "y": 185,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 275,
+            "y": 110,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 170,
+            "y": 62,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 240,
+            "y": 232,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 112,
+            "y": 150,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 220,
+            "y": 238,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 288,
+            "y": 140,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          },
+          {
+            "k": "circle",
+            "x": 150,
+            "y": 225,
+            "r": 3.5,
+            "f": "#2B2B2B"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The pepper ran away to the edges! The top of water is like a thin stretchy skin, because water likes to hold on to itself. The pepper sits on that skin. Soap breaks the skin in the middle, and the water around it pulls away towards the edges, carrying the pepper with it.",
+      "pt": "A pimenta fugiu para as bordas! A superfície da água é como uma pele fininha e elástica, porque a água gosta de se agarrar a si própria. A pimenta fica em cima dessa pele. O detergente rompe a pele no meio, e a água à volta puxa para as bordas, levando a pimenta com ela.",
+      "he": "הפלפל ברח לקצוות! פני המים הם כמו עור דק וגמיש, כי המים אוהבים להיצמד לעצמם. הפלפל יושב על העור הזה. הסבון קורע את העור באמצע, והמים מסביב נמשכים לקצוות וסוחבים איתם את הפלפל."
+    }
+  },
+  "share": {
+    "en": "Do it as a magic trick: say your finger scares pepper, and keep the soap secret!",
+    "pt": "Faz isto como um truque de magia: diz que o teu dedo assusta a pimenta e guarda o segredo do detergente!",
+    "he": "עשו את זה כקסם: תגידו שהאצבע שלכם מפחידה פלפל, ושמרו את הסבון בסוד!"
+  },
+  "related": [
+    "magic-milk",
+    "floating-egg"
+  ],
+  "source": {
+    "title": "Science Buddies: Use Surface Tension to Make Your Pepper Dance",
+    "url": "https://www.sciencebuddies.org/stem-activities/dancing-spices-use-surface-tension-to-make-your-pepper-dance",
+    "note": "Soap lowers the surface tension of water, and the surface pulls away from it, carrying the pepper."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

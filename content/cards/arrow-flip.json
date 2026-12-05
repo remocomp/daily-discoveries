@@ -1,0 +1,304 @@
+{
+  "id": "arrow-flip",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic"
+  ],
+  "formats": [
+    "illusion",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#2E86DE",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 140,
+          "s": 120
+        }
+      ],
+      "shapes": [
+        {
+          "k": "arrow",
+          "x1": 60,
+          "y1": 60,
+          "x2": 30,
+          "y2": 60,
+          "s": "#1D1B2F",
+          "w": 7
+        },
+        {
+          "k": "arrow",
+          "x1": 340,
+          "y1": 60,
+          "x2": 370,
+          "y2": 60,
+          "s": "#E5484D",
+          "w": 7
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 40,
+          "t": "?",
+          "size": 44,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The arrow that turns around",
+    "pt": "A seta que dá a volta",
+    "he": "החץ שמתהפך"
+  },
+  "hook": {
+    "en": "Can a glass of water make an arrow point the other way?",
+    "pt": "Será que um copo de água consegue pôr uma seta a apontar para o outro lado?",
+    "he": "האם כוס מים יכולה להפוך חץ לכיוון השני?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    },
+    {
+      "icon": "marker",
+      "name": {
+        "en": "A dark pen",
+        "pt": "Uma caneta escura",
+        "he": "עט או טוש כהה"
+      }
+    },
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A clear glass of water",
+        "pt": "Um copo transparente com água",
+        "he": "כוס שקופה עם מים"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 70,
+              "y": 50,
+              "w": 260,
+              "h": 160,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#D9CFC0"
+            },
+            {
+              "k": "arrow",
+              "x1": 280,
+              "y1": 130,
+              "x2": 120,
+              "y2": 130,
+              "s": "#1D1B2F",
+              "w": 12,
+              "h": 40
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Draw a big arrow on the paper, pointing to the left.",
+        "pt": "Desenha uma seta grande na folha, a apontar para a esquerda.",
+        "he": "ציירו על הדף חץ גדול שמצביע שמאלה."
+      },
+      "hint": {
+        "en": "Make it thick and dark, so it's easy to see.",
+        "pt": "Faz a seta grossa e escura, para se ver bem.",
+        "he": "ציירו אותו עבה וכהה, כדי שיהיה קל לראות."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 140,
+              "s": 140
+            },
+            {
+              "e": "💧",
+              "x": 290,
+              "y": 70,
+              "s": 44,
+              "a": "drop"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Fill a clear glass with water, almost to the top.",
+        "pt": "Enche um copo transparente com água, quase até cima.",
+        "he": "מלאו כוס שקופה במים, כמעט עד למעלה."
+      },
+      "hint": {
+        "en": "A round glass with straight sides works best. A plastic one is fine too.",
+        "pt": "Um copo redondo de lados direitos funciona melhor. Também pode ser de plástico.",
+        "he": "כוס עגולה עם דפנות ישרות עובדת הכי טוב. אפשר גם כוס מפלסטיק."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 150,
+              "y": 140,
+              "s": 130
+            },
+            {
+              "e": "👀",
+              "x": 40,
+              "y": 140,
+              "s": 50
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 250,
+              "y": 70,
+              "w": 110,
+              "h": 140,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#D9CFC0",
+              "a": "slideR"
+            },
+            {
+              "k": "arrow",
+              "x1": 340,
+              "y1": 140,
+              "x2": 270,
+              "y2": 140,
+              "s": "#1D1B2F",
+              "w": 8,
+              "h": 22,
+              "a": "slideR"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Hold the paper right behind the glass and look through the water. Slowly move the paper back, away from the glass. Watch the arrow!",
+        "pt": "Segura a folha mesmo atrás do copo e olha através da água. Afasta a folha devagar para trás, longe do copo. Repara na seta!",
+        "he": "החזיקו את הדף ממש מאחורי הכוס והסתכלו דרך המים. הרחיקו את הדף לאט אחורה, הרחק מהכוס. שימו לב לחץ!"
+      },
+      "hint": {
+        "en": "Look straight through the middle of the glass, at the same height as the arrow.",
+        "pt": "Olha mesmo pelo meio do copo, à altura da seta.",
+        "he": "הסתכלו בדיוק דרך אמצע הכוס, בגובה של החץ."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 140,
+          "s": 150
+        }
+      ],
+      "shapes": [],
+      "over": [
+        {
+          "k": "arrow",
+          "x1": 165,
+          "y1": 150,
+          "x2": 235,
+          "y2": 150,
+          "s": "#E5484D",
+          "w": 9,
+          "h": 26,
+          "a": "flip"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥛",
+            "x": 200,
+            "y": 140,
+            "s": 150
+          }
+        ],
+        "shapes": [],
+        "over": [
+          {
+            "k": "arrow",
+            "x1": 165,
+            "y1": 150,
+            "x2": 235,
+            "y2": 150,
+            "s": "#E5484D",
+            "w": 9,
+            "h": 26,
+            "a": "flip"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The arrow turned around! Light bends when it goes from air into water and out again. A round glass of water works like a magnifying glass. When the paper is far enough back, the light from the two ends of the arrow crosses over inside the glass, so left becomes right. Bring the paper close again and the arrow turns back.",
+      "pt": "A seta deu a volta! A luz dobra quando passa do ar para a água e volta a sair. Um copo redondo com água funciona como uma lupa. Quando a folha está suficientemente longe, a luz das duas pontas da seta cruza-se dentro do copo, e a esquerda passa para a direita. Aproxima outra vez a folha e a seta volta ao normal.",
+      "he": "החץ התהפך! האור מתכופף כשהוא עובר מאוויר למים ובחזרה. כוס עגולה עם מים עובדת כמו זכוכית מגדלת. כשהדף רחוק מספיק, האור משני הקצוות של החץ מצטלב בתוך הכוס, ושמאל הופך לימין. קרבו שוב את הדף והחץ חוזר לכיוון הרגיל."
+    }
+  },
+  "share": {
+    "en": "Ask someone which way the arrow will point through the water. Then show them!",
+    "pt": "Pergunta a alguém para que lado a seta vai apontar através da água. Depois mostra!",
+    "he": "שאלו מישהו לאן החץ יצביע דרך המים. ואז תראו לו!"
+  },
+  "related": [
+    "vanishing-dot",
+    "pepper-run"
+  ],
+  "source": {
+    "title": "Let's Talk Science: Optical Inversion",
+    "url": "https://letstalkscience.ca/volunteer-hands-on-activities/optical-inversion",
+    "note": "Moving an arrow card back behind a glass of water makes it look reversed, because of refraction."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

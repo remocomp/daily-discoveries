@@ -1,0 +1,170 @@
+{
+  "id": "moon-chair",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space"
+  ],
+  "formats": [
+    "simulation",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#3949AB",
+  "priority": 8,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌍",
+          "x": 200,
+          "y": 130,
+          "s": 80
+        },
+        {
+          "e": "🌕",
+          "x": 320,
+          "y": 80,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 130,
+          "r": 120,
+          "f": "none",
+          "s": "#9FA8DA",
+          "sw": 3
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Why the Moon always shows the same face",
+    "pt": "Porque é que a Lua mostra sempre a mesma cara",
+    "he": "למה הירח תמיד מראה את אותו צד"
+  },
+  "hook": {
+    "en": "We always see the same side of the Moon. Can you become the Moon and find out why?",
+    "pt": "Vemos sempre o mesmo lado da Lua. Consegues ser a Lua e descobrir porquê?",
+    "he": "אנחנו תמיד רואים את אותו צד של הירח. אתם יכולים להיות הירח ולגלות למה?"
+  },
+  "materials": [
+    {
+      "icon": "chair",
+      "name": {
+        "en": "A chair",
+        "pt": "Uma cadeira",
+        "he": "כיסא"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪑",
+              "x": 200,
+              "y": 140,
+              "s": 90
+            },
+            {
+              "e": "🧍",
+              "x": 330,
+              "y": 150,
+              "s": 80
+            }
+          ],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 200,
+              "y": 60,
+              "t": "🌍",
+              "size": 40,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "arrow",
+              "x1": 300,
+              "y1": 150,
+              "x2": 250,
+              "y2": 150,
+              "s": "#FFC93C",
+              "w": 5
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put a chair in the middle of the room. The chair is the Earth, and you are the Moon. Stand a few steps away and face the chair.",
+        "pt": "Põe uma cadeira no meio da sala. A cadeira é a Terra e tu és a Lua. Fica a uns passos de distância, virado para a cadeira.",
+        "he": "שימו כיסא באמצע החדר. הכיסא הוא כדור הארץ, ואתם הירח. עמדו כמה צעדים ממנו, עם הפנים לכיסא."
+      }
+    },
+    {
+      "visual": {
+        "t": "i-orbit",
+        "params": {
+          "view": "top"
+        }
+      },
+      "say": {
+        "en": "Walk slowly all the way around the chair, always looking at it, like in the picture. Then tap the chair button to see what the chair sees.",
+        "pt": "Anda devagar à volta da cadeira, sempre a olhar para ela, como na imagem. Depois toca no botão da cadeira para veres o que a cadeira vê.",
+        "he": "הקיפו לאט את הכיסא, כל הזמן עם הפנים אליו, כמו בתמונה. אחר כך לחצו על כפתור הכיסא כדי לראות מה הכיסא רואה."
+      },
+      "hint": {
+        "en": "Keep your nose pointing at the chair. Take small sideways steps.",
+        "pt": "Mantém o nariz apontado para a cadeira. Dá passinhos de lado.",
+        "he": "השאירו את האף מכוון לכיסא. צעדו צעדים קטנים הצידה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "i-orbit",
+    "params": {
+      "view": "chair"
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-orbit",
+      "params": {
+        "view": "chair"
+      }
+    },
+    "say": {
+      "en": "The chair only ever saw your face, never the back of your head! The Moon does the same thing: it turns around exactly once each time it goes around the Earth, so we always see the same side. And you turned too: while you walked around, you faced every wall of the room once, as if you had spun around on the spot.",
+      "pt": "A cadeira só viu a tua cara, nunca a parte de trás da cabeça! A Lua faz o mesmo: dá exatamente uma volta sobre si própria de cada vez que dá a volta à Terra, por isso vemos sempre o mesmo lado. E tu também rodaste: enquanto andavas à volta, ficaste virado para todas as paredes da sala uma vez, como se tivesses dado uma volta no mesmo sítio.",
+      "he": "הכיסא ראה רק את הפנים שלכם, אף פעם לא את העורף! הירח עושה אותו דבר: הוא מסתובב סביב עצמו בדיוק פעם אחת בכל פעם שהוא מקיף את כדור הארץ, ולכן אנחנו תמיד רואים את אותו צד. וגם אתם הסתובבתם: בזמן שהלכתם מסביב, פניתם לכל קיר בחדר פעם אחת, כאילו הסתובבתם סביב עצמכם."
+    }
+  },
+  "share": {
+    "en": "Be the Earth now: sit on the chair and ask someone to be the Moon. Do you ever see the back of their head?",
+    "pt": "Agora sê tu a Terra: senta-te na cadeira e pede a alguém para ser a Lua. Alguma vez vês a parte de trás da cabeça?",
+    "he": "עכשיו תהיו אתם כדור הארץ: שבו על הכיסא ובקשו ממישהו להיות הירח. אתם רואים אי פעם את העורף שלו?"
+  },
+  "related": [
+    "sun-football",
+    "astronaut-taller"
+  ],
+  "source": {
+    "title": "Wikipedia: Tidal locking",
+    "url": "https://en.wikipedia.org/wiki/Tidal_locking",
+    "note": "The Moon rotates once per orbit, so the same side always faces Earth."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

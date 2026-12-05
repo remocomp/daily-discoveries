@@ -10,6 +10,10 @@ A private, tablet-first discovery app: three new hands-on mysteries a day, narra
 - `scripts/build.py`: checks every card, creates missing narration with edge-tts, and assembles the site. A card with missing Hebrew narration or any failed check is left out of the release (quarantined). If nothing passes, the build fails and the live version stays as it was.
 - `.github/workflows/deploy.yml`: on every push to `main`, runs the tests, builds, stores new narration in `audio/`, and publishes to GitHub Pages.
 
+## Nikud
+
+`scripts/nikud.py` adds vowel points to every Hebrew text with Dicta's open model (dicta-il/dictabert-large-char-menaked, CC BY 4.0) and stores the result in `content/nikud.json`. It runs in the build only for texts that don't have nikud yet. If it fails, the app shows Hebrew without nikud.
+
 ## Updates on the tablets
 
 Each release is cached as a whole. A new release downloads completely in the background and switches in only when the child is not in the middle of an activity. Ratings and favorites live in the browser's storage and survive updates. Clearing site data or changing tablet starts a fresh profile.

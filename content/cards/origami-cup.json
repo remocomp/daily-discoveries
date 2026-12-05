@@ -1,0 +1,658 @@
+{
+  "id": "origami-cup",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "origami",
+    "cooking"
+  ],
+  "formats": [
+    "build"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#29B6F6",
+  "priority": 5,
+  "label": "craft",
+  "hero": {
+    "t": "fold",
+    "params": {
+      "shape": [
+        [
+          50,
+          0
+        ],
+        [
+          100,
+          50
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "folds": [
+        {
+          "a": [
+            0,
+            50
+          ],
+          "b": [
+            100,
+            50
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            58.58,
+            50
+          ],
+          "b": [
+            70.71,
+            20.71
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            41.42,
+            50
+          ],
+          "b": [
+            29.29,
+            20.71
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            20,
+            20.71
+          ],
+          "b": [
+            80,
+            20.71
+          ],
+          "s": -1
+        }
+      ],
+      "color": "#29B6F6",
+      "still": true,
+      "items": [
+        {
+          "e": "💧",
+          "x": 200,
+          "y": 120,
+          "s": 50,
+          "a": "bob"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "A paper cup that holds water",
+    "pt": "Um copo de papel que segura água",
+    "he": "כוס נייר שמחזיקה מים"
+  },
+  "hook": {
+    "en": "Can you fold a cup out of paper that really holds water?",
+    "pt": "Consegues dobrar um copo de papel que segura mesmo água?",
+    "he": "אפשר לקפל מנייר כוס שבאמת מחזיקה מים?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A square of paper",
+        "pt": "Um quadrado de papel",
+        "he": "ריבוע של נייר"
+      }
+    },
+    {
+      "icon": "water",
+      "name": {
+        "en": "A little water, over a sink",
+        "pt": "Um pouco de água, por cima do lava-loiça",
+        "he": "קצת מים, מעל הכיור"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": 1
+            }
+          ],
+          "color": "#29B6F6"
+        }
+      },
+      "say": {
+        "en": "Turn the square so a corner points up. Fold the bottom corner up to the top corner, to make a triangle.",
+        "pt": "Roda o quadrado para ficar com um bico para cima. Dobra o bico de baixo até ao bico de cima, para fazer um triângulo.",
+        "he": "סובבו את הריבוע כך שפינה תצביע למעלה. קפלו את הפינה התחתונה למעלה עד הפינה העליונה, כדי לעשות משולש."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                58.58,
+                50
+              ],
+              "b": [
+                70.71,
+                20.71
+              ],
+              "s": 1
+            }
+          ],
+          "color": "#29B6F6"
+        }
+      },
+      "say": {
+        "en": "Fold the right corner across, so its tip touches the left edge. The top of the flap should be flat.",
+        "pt": "Dobra o bico da direita para o outro lado, até a ponta tocar na borda esquerda. A parte de cima da aba deve ficar direita.",
+        "he": "קפלו את הפינה הימנית לצד השני, עד שהקצה שלה נוגע בצלע השמאלית. החלק העליון של הדש צריך להיות ישר."
+      },
+      "hint": {
+        "en": "The top edge of the flap should be level, like a table.",
+        "pt": "A borda de cima da aba deve ficar direitinha, como uma mesa.",
+        "he": "הקצה העליון של הדש צריך להיות ישר, כמו שולחן."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                58.58,
+                50
+              ],
+              "b": [
+                70.71,
+                20.71
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                41.42,
+                50
+              ],
+              "b": [
+                29.29,
+                20.71
+              ],
+              "s": -1
+            }
+          ],
+          "color": "#29B6F6"
+        }
+      },
+      "say": {
+        "en": "Do the same with the left corner: fold it across, so its tip touches the right edge.",
+        "pt": "Faz o mesmo com o bico da esquerda: dobra-o para o outro lado, até a ponta tocar na borda direita.",
+        "he": "עשו אותו דבר עם הפינה השמאלית: קפלו אותה לצד השני, עד שהקצה נוגע בצלע הימנית."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                58.58,
+                50
+              ],
+              "b": [
+                70.71,
+                20.71
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                41.42,
+                50
+              ],
+              "b": [
+                29.29,
+                20.71
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                20,
+                20.71
+              ],
+              "b": [
+                80,
+                20.71
+              ],
+              "s": -1
+            }
+          ],
+          "color": "#29B6F6"
+        }
+      },
+      "say": {
+        "en": "At the top there are two flaps. Fold the front one down towards you. Turn the cup over and fold the other one down too.",
+        "pt": "Em cima há duas abas. Dobra a da frente para baixo, na tua direção. Vira o copo e dobra a outra para baixo também.",
+        "he": "למעלה יש שני דשים. קפלו את הקדמי למטה, לכיוונכם. הפכו את הכוס וקפלו גם את השני למטה."
+      }
+    },
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              50,
+              0
+            ],
+            [
+              100,
+              50
+            ],
+            [
+              50,
+              100
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                0,
+                50
+              ],
+              "b": [
+                100,
+                50
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                58.58,
+                50
+              ],
+              "b": [
+                70.71,
+                20.71
+              ],
+              "s": 1
+            },
+            {
+              "a": [
+                41.42,
+                50
+              ],
+              "b": [
+                29.29,
+                20.71
+              ],
+              "s": -1
+            },
+            {
+              "a": [
+                20,
+                20.71
+              ],
+              "b": [
+                80,
+                20.71
+              ],
+              "s": -1
+            }
+          ],
+          "color": "#29B6F6",
+          "still": true,
+          "items": [
+            {
+              "e": "💧",
+              "x": 200,
+              "y": 60,
+              "s": 50,
+              "a": "drop"
+            },
+            {
+              "e": "🚰",
+              "x": 330,
+              "y": 60,
+              "s": 50
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Gently open the top of your cup. Over a sink, pour in a little water. Does it hold?",
+        "pt": "Abre com cuidado a parte de cima do copo. Por cima do lava-loiça, deita um pouco de água. Segura?",
+        "he": "פתחו בעדינות את החלק העליון של הכוס. מעל הכיור, שפכו פנימה קצת מים. היא מחזיקה?"
+      },
+      "hint": {
+        "en": "Push the bottom corners in a little so the cup stands open.",
+        "pt": "Empurra um pouco os cantos de baixo para o copo ficar aberto.",
+        "he": "דחפו קצת פנימה את הפינות התחתונות כדי שהכוס תישאר פתוחה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "fold",
+    "params": {
+      "shape": [
+        [
+          50,
+          0
+        ],
+        [
+          100,
+          50
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "folds": [
+        {
+          "a": [
+            0,
+            50
+          ],
+          "b": [
+            100,
+            50
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            58.58,
+            50
+          ],
+          "b": [
+            70.71,
+            20.71
+          ],
+          "s": 1
+        },
+        {
+          "a": [
+            41.42,
+            50
+          ],
+          "b": [
+            29.29,
+            20.71
+          ],
+          "s": -1
+        },
+        {
+          "a": [
+            20,
+            20.71
+          ],
+          "b": [
+            80,
+            20.71
+          ],
+          "s": -1
+        }
+      ],
+      "color": "#29B6F6",
+      "still": true,
+      "items": [
+        {
+          "e": "💧",
+          "x": 200,
+          "y": 120,
+          "s": 50,
+          "a": "bob"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "fold",
+      "params": {
+        "shape": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            50
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "folds": [
+          {
+            "a": [
+              0,
+              50
+            ],
+            "b": [
+              100,
+              50
+            ],
+            "s": 1
+          },
+          {
+            "a": [
+              58.58,
+              50
+            ],
+            "b": [
+              70.71,
+              20.71
+            ],
+            "s": 1
+          },
+          {
+            "a": [
+              41.42,
+              50
+            ],
+            "b": [
+              29.29,
+              20.71
+            ],
+            "s": -1
+          },
+          {
+            "a": [
+              20,
+              20.71
+            ],
+            "b": [
+              80,
+              20.71
+            ],
+            "s": -1
+          }
+        ],
+        "color": "#29B6F6",
+        "still": true,
+        "items": [
+          {
+            "e": "💧",
+            "x": 200,
+            "y": 120,
+            "s": 50,
+            "a": "bob"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Your paper cup holds water, at least for a while! The folds make several layers of paper at the bottom, and the corners lock each other in place, so there are no holes for the water to escape. But water slowly soaks into paper, so drink quickly!",
+      "pt": "O teu copo de papel segura água, pelo menos durante algum tempo! As dobras fazem várias camadas de papel no fundo, e os bicos prendem-se uns aos outros, por isso não há buracos por onde a água possa fugir. Mas a água vai entrando devagar no papel, por isso bebe depressa!",
+      "he": "כוס הנייר שלכם מחזיקה מים, לפחות לזמן מה! הקיפולים יוצרים כמה שכבות של נייר בתחתית, והפינות נועלות זו את זו, כך שאין חורים שהמים יכולים לברוח דרכם. אבל המים נספגים לאט בנייר, אז שתו מהר!"
+    }
+  },
+  "share": {
+    "en": "Fold cups for everyone in your family and have a paper cup party.",
+    "pt": "Dobra copos para toda a família e faz uma festa dos copos de papel.",
+    "he": "קפלו כוסות לכל המשפחה ועשו מסיבת כוסות נייר."
+  },
+  "related": [
+    "origami-dog",
+    "paper-columns"
+  ],
+  "source": {
+    "title": "Origami.me: How to Make an Easy Origami Cup",
+    "url": "https://origami.me/cup/",
+    "note": "The traditional origami cup is folded from a square triangle, with the side corners folded across and the top flaps folded down."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

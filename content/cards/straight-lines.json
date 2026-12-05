@@ -1,0 +1,317 @@
+{
+  "id": "straight-lines",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic",
+    "mathematics"
+  ],
+  "formats": [
+    "illusion",
+    "tablet"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#555555",
+  "priority": 4,
+  "label": "illusion",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 40,
+          "y": 50,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 110,
+          "y": 50,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 180,
+          "y": 50,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 250,
+          "y": 50,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 320,
+          "y": 50,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 50,
+          "y": 92,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 120,
+          "y": 92,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 190,
+          "y": 92,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 260,
+          "y": 92,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 330,
+          "y": 92,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 40,
+          "y": 134,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 110,
+          "y": 134,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 180,
+          "y": 134,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 250,
+          "y": 134,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 320,
+          "y": 134,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 50,
+          "y": 176,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 120,
+          "y": 176,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 190,
+          "y": 176,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 260,
+          "y": 176,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 330,
+          "y": 176,
+          "w": 36,
+          "h": 36,
+          "f": "#111111",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 30,
+          "y": 47,
+          "w": 340,
+          "h": 3,
+          "f": "#8C8C8C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 30,
+          "y": 89,
+          "w": 340,
+          "h": 3,
+          "f": "#8C8C8C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 30,
+          "y": 131,
+          "w": 340,
+          "h": 3,
+          "f": "#8C8C8C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 30,
+          "y": 173,
+          "w": 340,
+          "h": 3,
+          "f": "#8C8C8C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 30,
+          "y": 215,
+          "w": 340,
+          "h": 3,
+          "f": "#8C8C8C",
+          "rx": 0
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Wonky lines",
+    "pt": "As linhas tortas",
+    "he": "הקווים העקומים"
+  },
+  "hook": {
+    "en": "Are these lines crooked, or are your eyes tricking you?",
+    "pt": "Estas linhas estão tortas, ou são os teus olhos a enganar-te?",
+    "he": "הקווים האלה עקומים, או שהעיניים עובדות עליכם?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-cafewall"
+      },
+      "say": {
+        "en": "Look at the grey lines between the rows of tiles. Are they straight, or do they slope? Decide, then tap the ruler.",
+        "pt": "Olha para as linhas cinzentas entre as filas de azulejos. São direitas ou estão inclinadas? Decide e depois toca na régua.",
+        "he": "הסתכלו על הקווים האפורים בין שורות המשבצות. הם ישרים או משופעים? תחליטו, ואז לחצו על הסרגל."
+      },
+      "hint": {
+        "en": "You can also hold the edge of a book against the screen.",
+        "pt": "Também podes encostar a borda de um livro ao ecrã.",
+        "he": "אפשר גם להצמיד את הקצה של ספר למסך."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "i-cafewall",
+    "params": {
+      "show": true
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-cafewall",
+      "params": {
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Every grey line is perfectly straight! The tiles in each row are shifted a little. Where dark and light tiles meet the thin grey line, your brain gets the edges slightly wrong, and the little mistakes add up into a slope. It is called the café wall illusion, after a café wall in Bristol, England, where people noticed it.",
+      "pt": "Todas as linhas cinzentas são perfeitamente direitas! Os azulejos de cada fila estão um pouco desviados. Onde os azulejos escuros e claros tocam na linha cinzenta, o cérebro engana-se um bocadinho nas bordas, e os pequenos enganos somam-se numa inclinação. Chama-se a ilusão da parede do café, por causa da parede de um café em Bristol, na Inglaterra, onde as pessoas repararam nela.",
+      "he": "כל הקווים האפורים ישרים לגמרי! המשבצות בכל שורה זזות קצת הצידה. במקום שבו משבצות כהות ובהירות פוגשות את הקו האפור הדק, המוח טועה קצת בקצוות, והטעויות הקטנות מצטברות לשיפוע. זה נקרא אשליית קיר בית הקפה, על שם קיר של בית קפה בבריסטול באנגליה, שם אנשים שמו לב לזה."
+    }
+  },
+  "share": {
+    "en": "Show someone and ask if the lines are straight. Then give them a ruler!",
+    "pt": "Mostra a alguém e pergunta se as linhas são direitas. Depois dá-lhe uma régua!",
+    "he": "תראו למישהו ושאלו אם הקווים ישרים. ואז תנו לו סרגל!"
+  },
+  "related": [
+    "longer-line",
+    "flag-afterimage"
+  ],
+  "source": {
+    "title": "Wikipedia: Café wall illusion",
+    "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_wall_illusion",
+    "note": "Rows of offset dark and light tiles separated by grey mortar make the parallel lines look sloped."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

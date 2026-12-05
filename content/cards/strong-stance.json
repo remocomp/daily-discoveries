@@ -1,0 +1,249 @@
+{
+  "id": "strong-stance",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "judo",
+    "gymnastics"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#1E88E5",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥋",
+          "x": 200,
+          "y": 120,
+          "s": 130,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 120,
+          "y": 220,
+          "w": 160,
+          "h": 10,
+          "f": "#1E88E5",
+          "rx": 5
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The strong judo stance",
+    "pt": "A posição forte do judo",
+    "he": "העמידה החזקה של ג'ודו"
+  },
+  "hook": {
+    "en": "How do judokas stay on their feet when someone pushes them?",
+    "pt": "Como é que os judocas se aguentam de pé quando alguém os empurra?",
+    "he": "איך ג'ודוקאים נשארים על הרגליים כשמישהו דוחף אותם?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 200,
+              "y": 130,
+              "s": 140,
+              "a": "swing"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 185,
+              "y": 225,
+              "w": 30,
+              "h": 8,
+              "f": "#E5484D",
+              "rx": 4
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Stand with your feet close together. Slowly lean forward, then backward. How far can you lean before you have to take a step?",
+        "pt": "Fica de pé com os pés juntos. Inclina-te devagar para a frente e depois para trás. Até onde consegues inclinar antes de teres de dar um passo?",
+        "he": "עמדו עם הרגליים צמודות. התכופפו לאט קדימה, ואחר כך אחורה. עד כמה אפשר להישען לפני שחייבים לעשות צעד?"
+      },
+      "hint": {
+        "en": "Do it on a soft floor, away from furniture.",
+        "pt": "Faz isto num chão macio, longe dos móveis.",
+        "he": "עשו את זה על רצפה רכה, רחוק מרהיטים."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 200,
+              "y": 140,
+              "s": 120,
+              "a": "swing"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 130,
+              "y": 225,
+              "w": 140,
+              "h": 8,
+              "f": "#1FAA59",
+              "rx": 4
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now stand with your feet wide apart, one a little in front of the other, and bend your knees. Lean forward and back again.",
+        "pt": "Agora fica com os pés bem afastados, um um pouco à frente do outro, e dobra os joelhos. Inclina-te outra vez para a frente e para trás.",
+        "he": "עכשיו עמדו עם רגליים רחוקות זו מזו, אחת קצת לפני השנייה, וכופפו את הברכיים. התכופפו שוב קדימה ואחורה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 140,
+              "y": 140,
+              "s": 110
+            },
+            {
+              "e": "🤲",
+              "x": 260,
+              "y": 120,
+              "s": 60,
+              "a": "slideL"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Which way was it easier to stay standing? If someone in your family wants to help, they can push very gently on your shoulder each way.",
+        "pt": "De que maneira foi mais fácil ficar de pé? Se alguém da família quiser ajudar, pode empurrar-te muito devagar no ombro das duas maneiras.",
+        "he": "באיזו דרך היה יותר קל להישאר לעמוד? אם מישהו מהמשפחה רוצה לעזור, הוא יכול לדחוף אתכם בעדינות רבה בכתף בשתי הדרכים."
+      },
+      "hint": {
+        "en": "Gentle pushes only, on the shoulder.",
+        "pt": "Só empurrões suaves, no ombro.",
+        "he": "רק דחיפות עדינות, בכתף."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥋",
+          "x": 200,
+          "y": 110,
+          "s": 120
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 110,
+          "y": 220,
+          "w": 180,
+          "h": 10,
+          "f": "#1FAA59",
+          "rx": 5
+        },
+        {
+          "k": "arrow",
+          "x1": 110,
+          "y1": 240,
+          "x2": 290,
+          "y2": 240,
+          "s": "#1FAA59",
+          "w": 3
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥋",
+            "x": 200,
+            "y": 110,
+            "s": 120
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 110,
+            "y": 220,
+            "w": 180,
+            "h": 10,
+            "f": "#1FAA59",
+            "rx": 5
+          },
+          {
+            "k": "arrow",
+            "x1": 110,
+            "y1": 240,
+            "x2": 290,
+            "y2": 240,
+            "s": "#1FAA59",
+            "w": 3
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "With your feet wide and your knees bent, you are much more stable! The space between your feet is your base. A bigger base lets you lean further without falling, and bent knees bring your body lower. In judo this is one of the first things you learn: keep your own balance strong, and gently take away your partner's. Judokas call taking away balance kuzushi.",
+      "pt": "Com os pés afastados e os joelhos dobrados, ficas muito mais estável! O espaço entre os pés é a tua base. Uma base maior deixa-te inclinar mais sem caíres, e os joelhos dobrados põem o corpo mais em baixo. No judo, esta é uma das primeiras coisas que se aprende: manter o teu equilíbrio forte e tirar com cuidado o equilíbrio ao parceiro. Os judocas chamam kuzushi a tirar o equilíbrio.",
+      "he": "כשהרגליים רחבות והברכיים כפופות, אתם הרבה יותר יציבים! הרווח בין הרגליים הוא הבסיס שלכם. בסיס גדול יותר מאפשר להישען יותר בלי ליפול, וברכיים כפופות מורידות את הגוף נמוך יותר. בג'ודו זה אחד הדברים הראשונים שלומדים: לשמור על שיווי משקל חזק, ולהוציא בעדינות את השותף משיווי משקל. ג'ודוקאים קוראים להוצאה משיווי משקל קוזושי."
+    }
+  },
+  "share": {
+    "en": "Show someone the weak stance and the strong stance, and let them feel the difference.",
+    "pt": "Mostra a alguém a posição fraca e a posição forte, e deixa-o sentir a diferença.",
+    "he": "תראו למישהו את העמידה החלשה ואת העמידה החזקה, ותנו לו להרגיש את ההבדל."
+  },
+  "related": [
+    "chair-stand",
+    "one-leg-balance"
+  ],
+  "source": {
+    "title": "Wikipedia: Kuzushi",
+    "url": "https://en.wikipedia.org/wiki/Kuzushi",
+    "note": "Kuzushi is the judo idea of unbalancing an opponent; a stable stance keeps the body's weight over a wide base."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

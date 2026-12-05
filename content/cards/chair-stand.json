@@ -1,0 +1,254 @@
+{
+  "id": "chair-stand",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "gymnastics",
+    "human-body"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FF7043",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🪑",
+          "x": 200,
+          "y": 150,
+          "s": 140
+        },
+        {
+          "e": "❓",
+          "x": 320,
+          "y": 70,
+          "s": 60,
+          "a": "pulse"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The chair you can't get up from",
+    "pt": "A cadeira de onde não te consegues levantar",
+    "he": "הכיסא שאי אפשר לקום ממנו"
+  },
+  "hook": {
+    "en": "Can you stand up from a chair without leaning forward?",
+    "pt": "Consegues levantar-te de uma cadeira sem te inclinares para a frente?",
+    "he": "אפשר לקום מכיסא בלי להתכופף קדימה?"
+  },
+  "materials": [
+    {
+      "icon": "chair",
+      "name": {
+        "en": "A chair with a straight back",
+        "pt": "Uma cadeira com encosto direito",
+        "he": "כיסא עם משענת ישרה"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪑",
+              "x": 200,
+              "y": 160,
+              "s": 140
+            },
+            {
+              "e": "🙅",
+              "x": 200,
+              "y": 70,
+              "s": 70
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Sit on a chair with your back straight against the chair back. Put your feet flat on the floor and fold your arms across your chest.",
+        "pt": "Senta-te numa cadeira com as costas direitas encostadas ao encosto. Põe os pés bem assentes no chão e cruza os braços no peito.",
+        "he": "שבו על כיסא כשהגב ישר וצמוד למשענת. שימו את כפות הרגליים שטוחות על הרצפה, ושלבו את הידיים על החזה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪑",
+              "x": 200,
+              "y": 160,
+              "s": 140
+            },
+            {
+              "e": "⬆️",
+              "x": 200,
+              "y": 60,
+              "s": 60,
+              "a": "bob"
+            },
+            {
+              "e": "❓",
+              "x": 300,
+              "y": 60,
+              "s": 50
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now try to stand up, without leaning forward and without moving your feet. Can you do it?",
+        "pt": "Agora tenta levantar-te, sem te inclinares para a frente e sem mexer os pés. Consegues?",
+        "he": "עכשיו נסו לקום, בלי להתכופף קדימה ובלי להזיז את הרגליים. אתם מצליחים?"
+      },
+      "hint": {
+        "en": "Keep your back touching the chair until you're up!",
+        "pt": "Mantém as costas encostadas à cadeira até estares de pé!",
+        "he": "השאירו את הגב צמוד לכיסא עד שאתם עומדים!"
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🪑",
+          "x": 170,
+          "y": 170,
+          "s": 120
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 185,
+          "y": 110,
+          "r": 12,
+          "f": "#E5484D",
+          "a": "pulse"
+        },
+        {
+          "k": "line",
+          "x1": 185,
+          "y1": 122,
+          "x2": 185,
+          "y2": 240,
+          "s": "#E5484D",
+          "w": 3,
+          "dash": true
+        },
+        {
+          "k": "rect",
+          "x": 230,
+          "y": 232,
+          "w": 60,
+          "h": 12,
+          "f": "#1D1B2F",
+          "rx": 4
+        },
+        {
+          "k": "arrow",
+          "x1": 200,
+          "y1": 110,
+          "x2": 255,
+          "y2": 110,
+          "s": "#1FAA59",
+          "w": 5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🪑",
+            "x": 170,
+            "y": 170,
+            "s": 120
+          }
+        ],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 185,
+            "y": 110,
+            "r": 12,
+            "f": "#E5484D",
+            "a": "pulse"
+          },
+          {
+            "k": "line",
+            "x1": 185,
+            "y1": 122,
+            "x2": 185,
+            "y2": 240,
+            "s": "#E5484D",
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "rect",
+            "x": 230,
+            "y": 232,
+            "w": 60,
+            "h": 12,
+            "f": "#1D1B2F",
+            "rx": 4
+          },
+          {
+            "k": "arrow",
+            "x1": 200,
+            "y1": 110,
+            "x2": 255,
+            "y2": 110,
+            "s": "#1FAA59",
+            "w": 5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "It's impossible! To stand up, the balance point of your body has to be right above your feet. Sitting straight, that point is above the chair, behind your feet. Leaning forward moves it over your feet, and then standing is easy. Gymnasts and judo players think about their balance point all the time.",
+      "pt": "É impossível! Para te levantares, o ponto de equilíbrio do corpo tem de estar mesmo por cima dos pés. Sentado direito, esse ponto está por cima da cadeira, atrás dos pés. Ao inclinares para a frente, ele passa para cima dos pés, e aí levantar é fácil. As ginastas e os judocas estão sempre a pensar no seu ponto de equilíbrio.",
+      "he": "זה בלתי אפשרי! כדי לקום, נקודת שיווי המשקל של הגוף צריכה להיות בדיוק מעל כפות הרגליים. כשיושבים ישר, הנקודה הזאת נמצאת מעל הכיסא, מאחורי הרגליים. כשמתכופפים קדימה היא עוברת מעל הרגליים, ואז קל לקום. מתעמלים וג'ודוקאים חושבים על נקודת שיווי המשקל שלהם כל הזמן."
+    }
+  },
+  "share": {
+    "en": "Challenge a grown-up to stand up this way. Can anyone do it?",
+    "pt": "Desafia um adulto a levantar-se assim. Alguém consegue?",
+    "he": "אתגרו מבוגר לקום ככה. מישהו מצליח?"
+  },
+  "related": [
+    "strong-stance",
+    "one-leg-balance"
+  ],
+  "source": {
+    "title": "Wikipedia: Center of mass",
+    "url": "https://en.wikipedia.org/wiki/Center_of_mass",
+    "note": "A body stays balanced when its center of mass is above its base of support."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

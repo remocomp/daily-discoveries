@@ -1,0 +1,298 @@
+{
+  "id": "floating-egg",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "cooking"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#90A4AE",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 150,
+          "s": 150
+        },
+        {
+          "e": "🥚",
+          "x": 200,
+          "y": 120,
+          "s": 60,
+          "a": "bob"
+        },
+        {
+          "e": "🧂",
+          "x": 330,
+          "y": 70,
+          "s": 60,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The floating egg",
+    "pt": "O ovo que flutua",
+    "he": "הביצה שצפה"
+  },
+  "hook": {
+    "en": "An egg sinks in water. Can you make it float?",
+    "pt": "Um ovo vai ao fundo na água. Consegues pô-lo a flutuar?",
+    "he": "ביצה שוקעת במים. אפשר לגרום לה לצוף?"
+  },
+  "materials": [
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A tall glass of water",
+        "pt": "Um copo alto com água",
+        "he": "כוס גבוהה עם מים"
+      }
+    },
+    {
+      "icon": "egg",
+      "name": {
+        "en": "A raw egg",
+        "pt": "Um ovo cru",
+        "he": "ביצה לא מבושלת"
+      }
+    },
+    {
+      "icon": "salt",
+      "name": {
+        "en": "Salt",
+        "pt": "Sal",
+        "he": "מלח"
+      }
+    },
+    {
+      "icon": "spoon",
+      "name": {
+        "en": "A spoon",
+        "pt": "Uma colher",
+        "he": "כפית"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 150,
+              "s": 150
+            },
+            {
+              "e": "🥚",
+              "x": 200,
+              "y": 200,
+              "s": 50,
+              "a": "drop"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Fill a glass with water. Gently lower a raw egg in with a spoon. Does it float or sink?",
+        "pt": "Enche um copo com água. Põe devagar um ovo cru lá dentro com uma colher. Flutua ou vai ao fundo?",
+        "he": "מלאו כוס במים. הכניסו בעדינות ביצה לא מבושלת בעזרת כפית. היא צפה או שוקעת?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 150,
+              "s": 150
+            },
+            {
+              "e": "🥄",
+              "x": 290,
+              "y": 60,
+              "s": 60,
+              "a": "wiggle"
+            },
+            {
+              "e": "🧂",
+              "x": 110,
+              "y": 60,
+              "s": 60
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Take the egg out. Stir in one big spoonful of salt until it disappears.",
+        "pt": "Tira o ovo. Mexe uma colher grande de sal na água até desaparecer.",
+        "he": "הוציאו את הביצה. ערבבו במים כף גדולה של מלח עד שהוא נעלם."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 150,
+              "s": 150
+            },
+            {
+              "e": "🥚",
+              "x": 200,
+              "y": 110,
+              "s": 50,
+              "a": "bob"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 330,
+              "y": 70,
+              "t": "?",
+              "size": 50,
+              "f": "#1D1B2F"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put the egg back in. Keep adding salt, a spoonful at a time, stirring well. How much salt does it take to make the egg float?",
+        "pt": "Volta a pôr o ovo. Continua a juntar sal, uma colher de cada vez, mexendo bem. Quanto sal é preciso para o ovo flutuar?",
+        "he": "החזירו את הביצה. המשיכו להוסיף מלח, כף בכל פעם, ולערבב טוב. כמה מלח צריך כדי שהביצה תצוף?"
+      },
+      "hint": {
+        "en": "It may need several big spoons. Wash your hands after touching the raw egg.",
+        "pt": "Pode precisar de várias colheres grandes. Lava as mãos depois de mexer no ovo cru.",
+        "he": "אולי יהיה צריך כמה כפות גדולות. שטפו ידיים אחרי שנגעתם בביצה הלא מבושלת."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 130,
+          "y": 150,
+          "s": 130
+        },
+        {
+          "e": "🥚",
+          "x": 130,
+          "y": 200,
+          "s": 44
+        },
+        {
+          "e": "🥛",
+          "x": 280,
+          "y": 150,
+          "s": 130
+        },
+        {
+          "e": "🥚",
+          "x": 280,
+          "y": 100,
+          "s": 44,
+          "a": "bob"
+        },
+        {
+          "e": "🧂",
+          "x": 280,
+          "y": 40,
+          "s": 40
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥛",
+            "x": 130,
+            "y": 150,
+            "s": 130
+          },
+          {
+            "e": "🥚",
+            "x": 130,
+            "y": 200,
+            "s": 44
+          },
+          {
+            "e": "🥛",
+            "x": 280,
+            "y": 150,
+            "s": 130
+          },
+          {
+            "e": "🥚",
+            "x": 280,
+            "y": 100,
+            "s": 44,
+            "a": "bob"
+          },
+          {
+            "e": "🧂",
+            "x": 280,
+            "y": 40,
+            "s": 40
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "The egg floated! Salty water is heavier than plain water of the same amount, so it pushes up harder. The egg is a little heavier than plain water, so it sinks, but lighter than very salty water, so it floats. That's why it's easier to float in the sea than in a pool, and in the Dead Sea in Israel people float like corks!",
+      "pt": "O ovo flutuou! A água salgada é mais pesada do que a mesma quantidade de água normal, por isso empurra para cima com mais força. O ovo é um bocadinho mais pesado do que a água normal, por isso vai ao fundo, mas mais leve do que água muito salgada, por isso flutua. É por isso que é mais fácil flutuar no mar do que numa piscina, e no Mar Morto, em Israel, as pessoas flutuam como rolhas!",
+      "he": "הביצה צפה! מים מלוחים כבדים יותר מאותה כמות של מים רגילים, ולכן הם דוחפים למעלה חזק יותר. הביצה קצת יותר כבדה ממים רגילים, אז היא שוקעת, אבל קלה יותר ממים מאוד מלוחים, אז היא צפה. בגלל זה יותר קל לצוף בים מאשר בבריכה, ובים המלח בישראל אנשים צפים כמו פקקים!"
+    }
+  },
+  "share": {
+    "en": "Show someone two glasses, one plain and one salty, and let them guess which egg will float.",
+    "pt": "Mostra a alguém dois copos, um com água normal e outro com água salgada, e deixa-o adivinhar qual dos ovos vai flutuar.",
+    "he": "תראו למישהו שתי כוסות, אחת עם מים רגילים ואחת עם מים מלוחים, ותנו לו לנחש איזו ביצה תצוף."
+  },
+  "related": [
+    "pepper-run",
+    "shake-butter"
+  ],
+  "source": {
+    "title": "Science Buddies: Salty Science, Floating Eggs in Water",
+    "url": "https://www.sciencebuddies.org/stem-activities/salty-science-floating-eggs-in-water",
+    "note": "Adding enough salt makes water denser than an egg, so the egg floats."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

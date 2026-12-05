@@ -1,0 +1,253 @@
+{
+  "id": "fingerprint",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body"
+  ],
+  "formats": [
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#546E7A",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🔍",
+          "x": 250,
+          "y": 120,
+          "s": 120,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "path",
+          "d": "M110 120 Q110 70 150 70 Q190 70 190 120 M122 120 Q122 84 150 84 Q178 84 178 120 M134 120 Q134 98 150 98 Q166 98 166 120",
+          "f": "none",
+          "s": "#546E7A",
+          "w": 5
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Your secret code",
+    "pt": "O teu código secreto",
+    "he": "הקוד הסודי שלכם"
+  },
+  "hook": {
+    "en": "There's a pattern on your finger that nobody else in the world has. Want to see it?",
+    "pt": "Tens um desenho no dedo que mais ninguém no mundo tem. Queres vê-lo?",
+    "he": "יש לכם על האצבע דוגמה שאין לאף אחד אחר בעולם. רוצים לראות אותה?"
+  },
+  "materials": [
+    {
+      "icon": "pencil",
+      "name": {
+        "en": "A pencil",
+        "pt": "Um lápis",
+        "he": "עיפרון"
+      }
+    },
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "Clear sticky tape",
+        "pt": "Fita-cola transparente",
+        "he": "נייר דבק שקוף"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✏️",
+              "x": 260,
+              "y": 90,
+              "s": 80,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 100,
+              "y": 120,
+              "w": 150,
+              "h": 90,
+              "f": "#555555",
+              "rx": 10,
+              "a": "appear"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Scribble hard with a pencil on paper until you have a dark grey patch.",
+        "pt": "Rabisca com força com um lápis num papel até teres uma mancha cinzenta escura.",
+        "he": "קשקשו חזק בעיפרון על דף עד שיהיה כתם אפור כהה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "👆",
+              "x": 200,
+              "y": 110,
+              "s": 100,
+              "a": "slideD"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 130,
+              "y": 180,
+              "w": 140,
+              "h": 50,
+              "f": "#555555",
+              "rx": 10
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Rub your fingertip on the dark patch until it's grey. Then press a piece of sticky tape firmly on your fingertip and peel it off.",
+        "pt": "Esfrega a ponta do dedo na mancha escura até ficar cinzenta. Depois carrega bem um pedaço de fita-cola na ponta do dedo e descola-o.",
+        "he": "שפשפו את קצה האצבע על הכתם הכהה עד שהיא אפורה. אחר כך הדביקו חזק חתיכת נייר דבק על קצה האצבע וקלפו אותה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🔍",
+              "x": 280,
+              "y": 110,
+              "s": 100
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 80,
+              "y": 60,
+              "w": 160,
+              "h": 150,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#D9CFC0"
+            },
+            {
+              "k": "path",
+              "d": "M120 150 Q120 100 160 100 Q200 100 200 150 M132 150 Q132 114 160 114 Q188 114 188 150 M144 150 Q144 128 160 128 Q176 128 176 150",
+              "f": "none",
+              "s": "#555555",
+              "w": 4
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Stick the tape onto white paper. Look closely, with a magnifying glass if you have one. What shapes do your lines make?",
+        "pt": "Cola a fita num papel branco. Olha com atenção, com uma lupa se tiveres. Que formas fazem as tuas linhas?",
+        "he": "הדביקו את הנייר דבק על דף לבן. הסתכלו מקרוב, עם זכוכית מגדלת אם יש לכם. איזה צורות הקווים שלכם עושים?"
+      },
+      "hint": {
+        "en": "Loops look like a hill, whorls like a target, and arches like a wave.",
+        "pt": "Os laços parecem uma colina, os remoinhos parecem um alvo e os arcos parecem uma onda.",
+        "he": "לולאות נראות כמו גבעה, מערבולות כמו מטרה, וקשתות כמו גל."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👆",
+          "x": 200,
+          "y": 130,
+          "s": 130
+        },
+        {
+          "e": "🔍",
+          "x": 310,
+          "y": 80,
+          "s": 70,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👆",
+            "x": 200,
+            "y": 130,
+            "s": 130
+          },
+          {
+            "e": "🔍",
+            "x": 310,
+            "y": 80,
+            "s": 70,
+            "a": "wiggle"
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "You made a copy of your fingerprint! The tiny ridges on your fingertips help you grip things. Their pattern formed before you were born, and nobody in the world has the same one, not even a twin. The most common pattern is the loop.",
+      "pt": "Fizeste uma cópia da tua impressão digital! Os risquinhos na ponta dos dedos ajudam-te a agarrar as coisas. O desenho formou-se antes de nasceres, e ninguém no mundo tem um igual, nem sequer um gémeo. O desenho mais comum é o laço.",
+      "he": "הכנתם העתק של טביעת האצבע שלכם! הקווים הקטנטנים על קצות האצבעות עוזרים לכם לאחוז בדברים. הדוגמה שלהם נוצרה עוד לפני שנולדתם, ולאף אחד בעולם אין אחת כמוה, אפילו לא לתאום. הדוגמה הנפוצה ביותר היא הלולאה."
+    }
+  },
+  "share": {
+    "en": "Collect the fingerprints of your whole family. Are they loops, whorls or arches?",
+    "pt": "Recolhe as impressões digitais da família toda. São laços, remoinhos ou arcos?",
+    "he": "אספו את טביעות האצבע של כל המשפחה. הן לולאות, מערבולות או קשתות?"
+  },
+  "related": [
+    "boss-eye"
+  ],
+  "source": {
+    "title": "Wikipedia: Fingerprint",
+    "url": "https://en.wikipedia.org/wiki/Fingerprint",
+    "note": "Fingerprint patterns are loops, whorls and arches; loops are the most common, and identical twins have different prints."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

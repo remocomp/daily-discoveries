@@ -1,0 +1,236 @@
+{
+  "id": "one-leg-balance",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "gymnastics",
+    "human-body"
+  ],
+  "formats": [
+    "experiment",
+    "tablet"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#EC407A",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧘",
+          "x": 200,
+          "y": 130,
+          "s": 130,
+          "a": "wiggle"
+        },
+        {
+          "e": "🙈",
+          "x": 320,
+          "y": 70,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Balance in the dark",
+    "pt": "Equilíbrio às escuras",
+    "he": "שיווי משקל בחושך"
+  },
+  "hook": {
+    "en": "Is it harder to stand on one foot with your eyes closed?",
+    "pt": "É mais difícil ficar num pé só de olhos fechados?",
+    "he": "יותר קשה לעמוד על רגל אחת בעיניים עצומות?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "up": true
+        }
+      },
+      "say": {
+        "en": "Stand on one foot next to a sofa or a wall, in case you wobble. Tap start, and tap again when your other foot touches the floor.",
+        "pt": "Fica num pé só ao lado de um sofá ou de uma parede, para o caso de te desequilibrares. Toca em começar e toca outra vez quando o outro pé tocar no chão.",
+        "he": "עמדו על רגל אחת ליד ספה או קיר, למקרה שתתנדנדו. לחצו על התחלה, ולחצו שוב כשהרגל השנייה נוגעת ברצפה."
+      },
+      "hint": {
+        "en": "Arms out to the side can help!",
+        "pt": "Abrir os braços para os lados ajuda!",
+        "he": "ידיים פתוחות לצדדים עוזרות!"
+      }
+    },
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "up": true
+        }
+      },
+      "say": {
+        "en": "Now do it again with your eyes closed. Stay next to the sofa! Ask someone to tap the buttons for you if you like. What happens?",
+        "pt": "Agora faz outra vez de olhos fechados. Fica ao pé do sofá! Se quiseres, pede a alguém para tocar nos botões por ti. O que acontece?",
+        "he": "עכשיו עשו את זה שוב בעיניים עצומות. תישארו ליד הספה! אם תרצו, בקשו ממישהו ללחוץ בשבילכם על הכפתורים. מה קורה?"
+      },
+      "hint": {
+        "en": "Open your eyes as soon as you start to fall.",
+        "pt": "Abre os olhos assim que começares a cair.",
+        "he": "פקחו את העיניים ברגע שאתם מתחילים ליפול."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👁️",
+          "x": 90,
+          "y": 130,
+          "s": 60
+        },
+        {
+          "e": "👂",
+          "x": 200,
+          "y": 130,
+          "s": 60
+        },
+        {
+          "e": "🦶",
+          "x": 310,
+          "y": 130,
+          "s": 60
+        },
+        {
+          "e": "🧠",
+          "x": 200,
+          "y": 40,
+          "s": 50,
+          "a": "pulse"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "arrow",
+          "x1": 110,
+          "y1": 105,
+          "x2": 175,
+          "y2": 60,
+          "s": "#EC407A",
+          "w": 4
+        },
+        {
+          "k": "arrow",
+          "x1": 200,
+          "y1": 100,
+          "x2": 200,
+          "y2": 70,
+          "s": "#EC407A",
+          "w": 4
+        },
+        {
+          "k": "arrow",
+          "x1": 290,
+          "y1": 105,
+          "x2": 225,
+          "y2": 60,
+          "s": "#EC407A",
+          "w": 4
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👁️",
+            "x": 90,
+            "y": 130,
+            "s": 60
+          },
+          {
+            "e": "👂",
+            "x": 200,
+            "y": 130,
+            "s": 60
+          },
+          {
+            "e": "🦶",
+            "x": 310,
+            "y": 130,
+            "s": 60
+          },
+          {
+            "e": "🧠",
+            "x": 200,
+            "y": 40,
+            "s": 50,
+            "a": "pulse"
+          }
+        ],
+        "shapes": [
+          {
+            "k": "arrow",
+            "x1": 110,
+            "y1": 105,
+            "x2": 175,
+            "y2": 60,
+            "s": "#EC407A",
+            "w": 4
+          },
+          {
+            "k": "arrow",
+            "x1": 200,
+            "y1": 100,
+            "x2": 200,
+            "y2": 70,
+            "s": "#EC407A",
+            "w": 4
+          },
+          {
+            "k": "arrow",
+            "x1": 290,
+            "y1": 105,
+            "x2": 225,
+            "y2": 60,
+            "s": "#EC407A",
+            "w": 4
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "With your eyes closed, it gets much harder! To stay balanced, your brain mixes information from your eyes, from a tiny balance organ deep inside each ear, and from your feet and muscles. Take away your eyes and your brain has less to go on, so you wobble more. Gymnasts on the beam train all three to work together.",
+      "pt": "De olhos fechados, fica muito mais difícil! Para te manteres em equilíbrio, o cérebro junta informação dos olhos, de um órgão pequenino de equilíbrio dentro de cada ouvido, e dos pés e dos músculos. Sem os olhos, o cérebro tem menos informação, por isso abanas mais. As ginastas na trave treinam as três coisas para trabalharem juntas.",
+      "he": "בעיניים עצומות זה הרבה יותר קשה! כדי לשמור על שיווי משקל, המוח מערבב מידע מהעיניים, מאיבר שיווי משקל קטנטן עמוק בתוך כל אוזן, ומכפות הרגליים והשרירים. בלי העיניים יש למוח פחות מידע, ולכן מתנדנדים יותר. מתעמלות על קורת שיווי משקל מאמנות את שלושתם לעבוד ביחד."
+    }
+  },
+  "share": {
+    "en": "Have a balance contest with your family: eyes open, then eyes closed. Who wins?",
+    "pt": "Faz um concurso de equilíbrio com a família: de olhos abertos e depois fechados. Quem ganha?",
+    "he": "עשו תחרות שיווי משקל עם המשפחה: בעיניים פקוחות ואחר כך עצומות. מי מנצח?"
+  },
+  "related": [
+    "chair-stand",
+    "strong-stance"
+  ],
+  "source": {
+    "title": "Wikipedia: Balance (ability)",
+    "url": "https://en.wikipedia.org/wiki/Balance_(ability)",
+    "note": "Balance relies on the visual system, the vestibular system of the inner ear, and body position sense."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

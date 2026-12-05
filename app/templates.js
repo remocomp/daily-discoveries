@@ -253,6 +253,149 @@ T['hand-result'] = () => svg(`
   <g class="merge">${scene(318, 145, 30)}</g>
   ${eye(130, 236, 0.8)}${eye(318, 236, 0.8)}`);
 
+
+// ---------- Generic scene: shapes and emoji placed by validated parameters ----------
+// items: [{e, x, y, s, a, d, r}]  shapes: [{k:'rect'|'circle'|'line'|'arrow'|'text'|'path', ...}]
+const ANIMS = new Set(['bob', 'pulse', 'spin', 'blink', 'wiggle', 'drop', 'grow', 'slideL', 'slideR', 'slideU', 'slideD', 'flip', 'appear', 'fadeout', 'swing']);
+const num = (v, d = 0) => (Number.isFinite(+v) ? +v : d);
+const col = (v, d) => (typeof v === 'string' && /^(#[0-9a-fA-F]{3,8}|none|white|black|transparent)$/.test(v) ? v : d);
+function animAttr(o) {
+  if (!o.a || !ANIMS.has(o.a)) return '';
+  return ` class="a-${o.a}" style="animation-delay:${num(o.d)}s"`;
+}
+function shape(o) {
+  const w = num(o.w, 4);
+  switch (o.k) {
+    case 'rect': return `<rect${animAttr(o)} x="${num(o.x)}" y="${num(o.y)}" width="${num(o.w)}" height="${num(o.h)}" rx="${num(o.rx)}" fill="${col(o.f, C.paper)}" stroke="${col(o.s, 'none')}" stroke-width="${num(o.sw, 2)}" opacity="${num(o.o, 1)}"/>`;
+    case 'circle': return `<circle${animAttr(o)} cx="${num(o.x)}" cy="${num(o.y)}" r="${num(o.r, 10)}" fill="${col(o.f, C.ink)}" stroke="${col(o.s, 'none')}" stroke-width="${num(o.sw, 2)}" opacity="${num(o.o, 1)}"/>`;
+    case 'line': return `<line${animAttr(o)} x1="${num(o.x1)}" y1="${num(o.y1)}" x2="${num(o.x2)}" y2="${num(o.y2)}" stroke="${col(o.s, C.ink)}" stroke-width="${w}" stroke-linecap="round" ${o.dash ? 'stroke-dasharray="8 7"' : ''} opacity="${num(o.o, 1)}"/>`;
+    case 'arrow': {
+      const x1 = num(o.x1), y1 = num(o.y1), x2 = num(o.x2), y2 = num(o.y2);
+      const ang = Math.atan2(y2 - y1, x2 - x1), h = num(o.h, 14);
+      const p1 = [x2 - h * Math.cos(ang - 0.5), y2 - h * Math.sin(ang - 0.5)], p2 = [x2 - h * Math.cos(ang + 0.5), y2 - h * Math.sin(ang + 0.5)];
+      return `<g${animAttr(o)}><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col(o.s, C.ink)}" stroke-width="${w}" stroke-linecap="round" ${o.dash ? 'stroke-dasharray="8 7"' : ''}/><path d="M${p1} L${x2},${y2} L${p2}" fill="none" stroke="${col(o.s, C.ink)}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    }
+    case 'text': return `<text${animAttr(o)} x="${num(o.x)}" y="${num(o.y)}" text-anchor="middle" dominant-baseline="central" font-size="${num(o.size, 28)}" font-weight="${o.bold === false ? 500 : 900}" fill="${col(o.f, C.ink)}" font-family="system-ui,sans-serif">${String(o.t || '').replace(/[<>&]/g, '')}</text>`;
+    case 'path': return /^[MmLlHhVvQqCcZzAa0-9 ,.\-]+$/.test(o.d || '') ? `<path${animAttr(o)} d="${o.d}" fill="${col(o.f, 'none')}" stroke="${col(o.s, C.ink)}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${num(o.o, 1)}"/>` : '';
+    default: return '';
+  }
+}
+function emoji(o) {
+  const r = num(o.r);
+  return `<text${animAttr(o)} x="${num(o.x)}" y="${num(o.y)}" font-size="${num(o.s, 48)}" text-anchor="middle" dominant-baseline="central"${r ? ` transform="rotate(${r} ${num(o.x)} ${num(o.y)})"` : ''}>${String(o.e || '').slice(0, 16)}</text>`;
+}
+T['scene'] = (p) => svg(`${p.bg ? `<rect x="0" y="0" width="400" height="260" fill="${col(p.bg, 'none')}"/>` : ''}${(p.shapes || []).map(shape).join('')}${(p.items || []).map(emoji).join('')}${(p.over || []).map(shape).join('')}`);
+
+// ---------- Floating finger sausage ----------
+function finger(x, y, dir) {
+  // a pointing finger seen from above, coming in from the side
+  const w = 150;
+  const x0 = dir > 0 ? x - w : x;
+  return `<g><rect x="${x0}" y="${y - 17}" width="${w}" height="34" rx="17" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2"/>
+    <rect x="${dir > 0 ? x - 26 : x + 6}" y="${y - 11}" width="20" height="22" rx="8" fill="#F8DCC4" stroke="${C.skinShade}" stroke-width="1.5"/></g>`;
+}
+T['sausage'] = (p) => svg(`
+  ${p.far ? `<rect x="0" y="0" width="400" height="260" fill="#EEF4FF"/><rect x="150" y="18" width="100" height="40" rx="6" fill="#C9D8F5"/>` : ''}
+  ${finger(186, 150, 1)}${finger(214, 150, -1)}
+  ${p.sausage ? `<g class="a-blink-slow"><rect x="168" y="133" width="64" height="34" rx="17" fill="${C.skin}" opacity=".75" stroke="${C.skinShade}"/></g>` : ''}
+  ${p.far ? `<path d="M175 230 L195 70 M225 230 L205 70" stroke="${C.glow}" stroke-width="4" stroke-dasharray="7 7"/>${eye(175, 236, 0.8)}${eye(225, 236, 0.8)}` : `${eye(175, 236, 0.8)}${eye(225, 236, 0.8)}<path d="M175 222 L196 162 M225 222 L204 162" stroke="${C.glow}" stroke-width="3" stroke-dasharray="6 6"/>`}
+  ${p.q ? question(200, 90, 20) : ''}`);
+
+// ---------- Nine times table on fingers ----------
+T['nine-hands'] = (p) => {
+  const bent = num(p.bent);
+  const xs = [44, 74, 104, 134, 164, 236, 266, 296, 326, 356];
+  const hs = [62, 82, 92, 84, 56, 56, 84, 92, 82, 62];
+  let f = '';
+  xs.forEach((x, i) => {
+    const n = i + 1, isBent = n === bent;
+    const h = isBent ? 18 : hs[i];
+    const tint = p.show && bent ? (n < bent ? '#BBD7FF' : n > bent ? '#C8F0C8' : C.skin) : C.skin;
+    const thumb = i === 4 || i === 5;
+    f += `<rect x="${x - 12}" y="${(thumb ? 150 : 140) - h}" width="24" height="${h + 20}" rx="12" fill="${tint}" stroke="${C.skinShade}" stroke-width="2"/>`;
+    f += `<text x="${x}" y="${(thumb ? 150 : 140) - h - 16}" text-anchor="middle" font-size="18" font-weight="800" fill="${isBent ? C.bad : C.ink}" font-family="system-ui,sans-serif">${n}</text>`;
+  });
+  const palms = `<rect x="26" y="130" width="156" height="100" rx="40" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2"/><rect x="218" y="130" width="156" height="100" rx="40" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2"/>`;
+  const result = p.show && bent ? `<text x="200" y="250" text-anchor="middle" font-size="26" font-weight="900" fill="${C.ink}" font-family="system-ui,sans-serif"><tspan fill="#2F6FD6">${bent - 1}</tspan><tspan fill="#1E9E4A">${10 - bent}</tspan></text>` : '';
+  return svg(`${f}${palms}${result}`);
+};
+
+// ---------- Paper folding (authored geometry) ----------
+// shape: polygon in 0..100 units. folds: [{a:[x,y], b:[x,y], s:1|-1}]; the last fold is animated unless still:true.
+const FX = (x) => 90 + x * 2.2, FY = (y) => 18 + y * 2.2;
+function clipHalf(poly, a, b, sign) {
+  const side = (q) => sign * ((b[0] - a[0]) * (q[1] - a[1]) - (b[1] - a[1]) * (q[0] - a[0]));
+  const out = [];
+  for (let i = 0; i < poly.length; i++) {
+    const P = poly[i], Q = poly[(i + 1) % poly.length], sp = side(P), sq = side(Q);
+    if (sp >= -1e-9) out.push(P);
+    if ((sp >= -1e-9) !== (sq >= -1e-9)) { const tt = sp / (sp - sq); out.push([P[0] + (Q[0] - P[0]) * tt, P[1] + (Q[1] - P[1]) * tt]); }
+  }
+  return out.length >= 3 ? out : null;
+}
+function reflectPt(q, a, b) {
+  const dx = b[0] - a[0], dy = b[1] - a[1], L = dx * dx + dy * dy;
+  const tt = ((q[0] - a[0]) * dx + (q[1] - a[1]) * dy) / L;
+  return [2 * (a[0] + tt * dx) - q[0], 2 * (a[1] + tt * dy) - q[1]];
+}
+const ptsAttr = (pts) => pts.map((q) => `${FX(q[0]).toFixed(1)},${FY(q[1]).toFixed(1)}`).join(' ');
+const centroid = (pts) => pts.reduce((m, q) => [m[0] + q[0] / pts.length, m[1] + q[1] / pts.length], [0, 0]);
+T['fold'] = (p) => {
+  const front = '#FFFFFF', back = col(p.color, '#FF8A65');
+  let layers = [{ pts: p.shape, face: 0 }];
+  const folds = p.folds || [];
+  const nAnim = p.still ? 0 : Math.min(folds.length, Math.max(1, num(p.animate, 1)));
+  const last = folds.length - nAnim;
+  for (let i = 0; i < last; i++) {
+    const f = folds[i], stay = [], moved = [];
+    layers.forEach((L) => {
+      const st = clipHalf(L.pts, f.a, f.b, -f.s), mv = clipHalf(L.pts, f.a, f.b, f.s);
+      if (st) stay.push({ pts: st, face: L.face });
+      if (mv) moved.unshift({ pts: mv.map((q) => reflectPt(q, f.a, f.b)), face: 1 - L.face });
+    });
+    layers = stay.concat(moved);
+  }
+  const poly = (L) => `<polygon points="${ptsAttr(L.pts)}" fill="${L.face ? back : front}" stroke="#B9AD9A" stroke-width="2" stroke-linejoin="round"/>`;
+  let body = '';
+  if (!nAnim) {
+    body = layers.map(poly).join('');
+  } else {
+    const animFolds = folds.slice(last);
+    // what stays put: clip away every moving region
+    let stay = layers;
+    animFolds.forEach((f) => { stay = stay.map((L) => ({ pts: clipHalf(L.pts, f.a, f.b, -f.s), face: L.face })).filter((L) => L.pts); });
+    body = stay.map(poly).join('');
+    const flapPoly = (L) => `<polygon points="${ptsAttr(L.pts)}" fill="${L.face ? back : front}" stroke="#B9AD9A" stroke-width="2" stroke-linejoin="round">
+      <animate attributeName="fill" dur="4s" repeatCount="indefinite" calcMode="discrete" values="${L.face ? back : front};${L.face ? front : back};${L.face ? back : front}" keyTimes="0;0.325;0.95"/></polygon>`;
+    animFolds.forEach((f) => {
+      const moving = layers.map((L) => ({ pts: clipHalf(L.pts, f.a, f.b, f.s), face: L.face })).filter((L) => L.pts);
+      const ax = FX(f.a[0]), ay = FY(f.a[1]);
+      const ang = Math.atan2(FY(f.b[1]) - ay, FX(f.b[0]) - ax) * 180 / Math.PI;
+      const anim = `<animateTransform attributeName="transform" type="scale" dur="4s" repeatCount="indefinite" values="1 1;1 1;1 -1;1 -1;1 1" keyTimes="0;0.15;0.5;0.9;1"/>`;
+      const mvAll = moving.flatMap((L) => L.pts);
+      const from = mvAll.length ? centroid(mvAll) : [50, 50];
+      const to = reflectPt(from, f.a, f.b);
+      const mid = [(from[0] + to[0]) / 2, (from[1] + to[1]) / 2];
+      const dx = f.b[0] - f.a[0], dy = f.b[1] - f.a[1], len = Math.hypot(dx, dy) || 1;
+      const ctl = [mid[0] + dx / len * 10, mid[1] + dy / len * 10];
+      const e1 = [f.a[0] - dx / len * 10, f.a[1] - dy / len * 10], e2 = [f.b[0] + dx / len * 10, f.b[1] + dy / len * 10];
+      body += `<g transform="translate(${ax} ${ay}) rotate(${ang})"><g>${anim}<g transform="rotate(${-ang}) translate(${-ax} ${-ay})">${moving.map(flapPoly).join('')}</g></g></g>` +
+        `<line x1="${FX(e1[0])}" y1="${FY(e1[1])}" x2="${FX(e2[0])}" y2="${FY(e2[1])}" stroke="${C.ink}" stroke-width="3" stroke-dasharray="9 7"/>` +
+        `<path d="M${FX(from[0])},${FY(from[1])} Q${FX(ctl[0])},${FY(ctl[1])} ${FX(to[0])},${FY(to[1])}" fill="none" stroke="${C.good}" stroke-width="4" stroke-linecap="round"/>` +
+        `<circle cx="${FX(to[0])}" cy="${FY(to[1])}" r="7" fill="${C.good}"/>`;
+    });
+  }
+  let face = '';
+  if (p.face) {
+    const [e1, e2, n] = p.face;
+    face = `<circle cx="${FX(e1[0])}" cy="${FY(e1[1])}" r="7" fill="${C.ink}"/><circle cx="${FX(e2[0])}" cy="${FY(e2[1])}" r="7" fill="${C.ink}"/>
+      <ellipse cx="${FX(n[0])}" cy="${FY(n[1])}" rx="11" ry="8" fill="${C.ink}"/>
+      <path d="M${FX(n[0]) - 14},${FY(n[1]) + 14} Q${FX(n[0])},${FY(n[1]) + 24} ${FX(n[0]) + 14},${FY(n[1]) + 14}" stroke="${C.ink}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  }
+  const extra = (p.items || []).map(emoji).join('');
+  return svg(body + face + extra);
+};
+
 export const TEMPLATES = Object.keys(T);
 
 export function renderTemplate(spec) {

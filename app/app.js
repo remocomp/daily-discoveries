@@ -4,6 +4,7 @@ import {
   setCatalogue, schemaCompatible, cardState
 } from './logic.js';
 import { renderTemplate } from './templates.js';
+import { mountAll } from './interactive.js';
 
 const SUPPORTED_SCHEMA = 1;
 const LS_PROFILE = 'dd.profile.v1';
@@ -11,7 +12,11 @@ const LS_BUNDLE = 'dd.lastGoodBundle';
 const LANGS = ['he', 'pt', 'en'];
 const LANG_LABEL = { he: 'עברית', pt: 'Português', en: 'English' };
 const VOICE_LANG = { he: ['he', 'iw'], pt: ['pt-PT', 'pt'], en: ['en-GB', 'en'] };
-const MATERIAL_ICON = { paper: '📄', marker: '🖊️', books: '📚', coins: '🪙', tube: '🧻', tape: '🩹' };
+const MATERIAL_ICON = {
+  paper: '📄', marker: '🖊️', books: '📚', coins: '🪙', tube: '🧻', tape: '🩹', glass: '🥛', water: '💧', plate: '🍽️',
+  salt: '🧂', soap: '🧴', pencil: '✏️', scissors: '✂️', dice: '🎲', chair: '🪑', door: '🚪', cream: '🥛', jar: '🍯',
+  egg: '🥚', spoon: '🥄', milk: '🥛', colors: '🎨', stick: '🥢', fruit: '🍎', ball: '⚽', shoes: '👟', bread: '🍞'
+};
 const TOPIC_ICON = {
   'human-body': '🫀', world: '🌍', space: '🚀', football: '⚽', origami: '📄', gymnastics: '🤸',
   mathematics: '🔢', judo: '🥋', cooking: '🧁', magic: '🎩'
@@ -52,11 +57,12 @@ function save() { store(LS_PROFILE, profile); }
 const R = () => profile.settings.read;
 const H = () => profile.settings.listen;
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const nik = (s) => (R() === 'he' && bundle.nikud && bundle.nikud[s]) || s;
 function t(key, vars) {
-  const s = bundle.ui[key]?.[R()] ?? bundle.ui[key]?.en ?? key;
+  const s = nik(bundle.ui[key]?.[R()] ?? bundle.ui[key]?.en ?? key);
   return vars ? s.replace(/\{(\w+)\}/g, (_, k) => vars[k]) : s;
 }
-const L = (obj) => obj?.[R()] ?? obj?.en ?? '';
+const L = (obj) => nik(obj?.[R()] ?? obj?.en ?? '');
 const byId = (id) => cards.find((c) => c.id === id);
 
 // Register something sayable and return a speaker button for it.
@@ -141,6 +147,9 @@ function say(btn, parts) {
 
 function viz(spec, { cls = '', controls = true } = {}) {
   if (!spec) return '';
+  if (spec.t.startsWith('i-')) {
+    return `<div class="viz inter" dir="ltr" data-i="${esc(spec.t)}" data-p="${esc(JSON.stringify(spec.params || {}))}"></div>`;
+  }
   if (spec.t === 'screen-dot') {
     return `<div class="viz screen-dot" dir="ltr"><span class="sd-plus">+</span><span class="sd-dot"></span></div>`;
   }
@@ -246,7 +255,7 @@ function checkView(card) {
 
 function demoView(card) {
   const steps = stepsFor(card);
-  const tryIdx = steps.findIndex((s) => s.try);
+  const tryIdx = Math.max(0, steps.findIndex((s) => s.try));
   const st = steps[tryIdx];
   const f = `${stepPrefix()}.${tryIdx}`;
   return `<section class="screen act" style="--accent:${card.accent}">
@@ -346,11 +355,12 @@ function settingsView() {
     <div class="set-body">
       <h2>📖 ${esc(t('read'))}</h2>${row('read')}
       <h2>🔊 ${esc(t('listen'))}</h2>${row('listen')}
+      <h2>🎂 ${esc(t('age'))}</h2><div class="ages">${[0, 6, 7, 8, 9, 10].map((a) => `<button class="${(profile.settings.age || 0) === a ? 'sel' : ''}" data-act="age" data-a="${a}">${a || '✱'}</button>`).join('')}</div>
       <details class="parents"><summary>${esc(t('forParents'))}</summary>
         <h3>${esc(t('sources'))}</h3>
         <ul class="src">${cards.map((c) => `<li><b>${esc(L(c.title))}</b><br><a href="${esc(c.source.url)}" target="_blank" rel="noopener">${esc(c.source.title)}</a><br><small>${esc(c.source.note)}</small></li>`).join('')}</ul>
         <button class="danger" data-act="reset">${esc(resetArmed ? t('resetConfirm') : t('resetFeedback'))}</button>
-        <p class="ver">${esc(t('version'))}: ${esc(bundle.release)}</p>
+        <p class="ver">${esc(t('version'))}: ${esc(bundle.release)}<br>Nikud: Dicta (dicta-il/dictabert-large-char-menaked), CC BY 4.0</p>
       </details>
     </div></section>`;
 }
@@ -381,6 +391,7 @@ function render() {
     default: html = homeView();
   }
   $app.innerHTML = html;
+  mountAll($app, { L, esc, t });
   $app.scrollTop = 0;
   window.scrollTo(0, 0);
 }
@@ -427,6 +438,7 @@ $app.addEventListener('click', (e) => {
     case 'topic': go({ name: 'topic', topic: b.dataset.t }); break;
     case 'settings': view = { name: 'settings', back: view }; resetArmed = false; render(); break;
     case 'closeSettings': { const back = view.back || { name: 'home' }; view = back; render(); break; }
+    case 'age': profile.settings.age = Number(b.dataset.a) || null; profile.daily.date = null; ensureDaily(profile, cards); save(); render(); break;
     case 'lang': profile.settings[b.dataset.kind] = b.dataset.l; save(); render(); if (b.dataset.kind === 'listen') prefetchAudio(); break;
     case 'reset':
       if (!resetArmed) { resetArmed = true; render(); break; }
@@ -435,26 +447,35 @@ $app.addEventListener('click', (e) => {
     case 'start':
       if (!canStart(profile, card.id)) { render(); break; }
       markStarted(profile, card.id); save();
-      go({ name: 'materials', id: card.id, step: 0, mode: 'paper' }); break;
+      if (card.materials.length) go({ name: 'materials', id: card.id, step: 0, mode: 'paper' });
+      else go({ name: 'step', id: card.id, step: 0, mode: 'paper', hint: false });
+      break;
     case 'ready': go({ ...view, name: 'step', step: 0, mode: 'paper', hint: false }); break;
     case 'screenMode': go({ ...view, name: 'step', step: 0, mode: 'screen', hint: false }); break;
     case 'notNow': markSkipped(profile, card.id); save(); goHome(); break;
     case 'hint': view.hint = true; render(); break;
     case 'next': {
       const st = stepsFor(card)[view.step];
-      if (st.try) go({ ...view, name: 'check', hint: false });
+      if (st.predict) go({ ...view, name: 'reveal', hint: false });
+      else if (st.try) go({ ...view, name: 'check', hint: false });
       else go({ ...view, step: view.step + 1, hint: false });
       break;
     }
     case 'back':
       if (view.name === 'check') go({ ...view, name: 'step' });
       else if (view.step > 0) go({ ...view, step: view.step - 1, hint: false });
-      else go({ ...view, name: 'materials' });
+      else if (card.materials.length) go({ ...view, name: 'materials' });
+      else go({ name: 'hook', id: card.id });
       break;
     case 'worked': case 'reveal': go({ ...view, name: 'reveal' }); break;
     case 'notYet': go({ ...view, name: 'demo' }); break;
     case 'tryAgain': go({ ...view, name: 'step', step: stepsFor(card).findIndex((s) => s.try), hint: true }); break;
-    case 'backFromReveal': go({ ...view, name: 'check' }); break;
+    case 'backFromReveal': {
+      const steps = stepsFor(card);
+      const last = steps.length - 1;
+      go(steps[last].predict ? { ...view, name: 'step', step: last } : { ...view, name: 'check' });
+      break;
+    }
     case 'finish': markCompleted(profile, card.id); save(); go({ ...view, name: 'finish' }); break;
     case 'rate': {
       const v = b.dataset.v;

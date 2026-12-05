@@ -83,8 +83,13 @@ export function isNew(p, id) {
 }
 
 // Pick up to DAILY_NEW unseen cards, highest score first, spreading topics.
+export function suitsAge(p, card) {
+  const age = p.settings && p.settings.age;
+  return !age || !card.ages || card.ages[0] <= age;
+}
+
 export function pickDaily(p, cards, date, focusTopic = null) {
-  const pool = cards.filter((c) => isNew(p, c.id) && cardState(p, c.id).rating !== 'dislike');
+  const pool = cards.filter((c) => isNew(p, c.id) && cardState(p, c.id).rating !== 'dislike' && suitsAge(p, c));
   const scored = pool.map((c) => ({ c, s: cardScore(p, c, date) + (focusTopic && c.topics.includes(focusTopic) ? 1 : 0) }));
   const picks = [];
   const usedTopics = new Set();

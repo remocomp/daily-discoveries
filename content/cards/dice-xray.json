@@ -1,0 +1,371 @@
+{
+  "id": "dice-xray",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic",
+    "mathematics"
+  ],
+  "formats": [
+    "trick",
+    "numbers"
+  ],
+  "ages": [
+    8,
+    9
+  ],
+  "accent": "#6A4C93",
+  "priority": 5,
+  "label": "stage-trick",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🎲",
+          "x": 160,
+          "y": 140,
+          "s": 110,
+          "a": "wiggle"
+        },
+        {
+          "e": "🎲",
+          "x": 260,
+          "y": 150,
+          "s": 90,
+          "a": "wiggle",
+          "d": 0.5
+        },
+        {
+          "e": "👁️",
+          "x": 330,
+          "y": 60,
+          "s": 50,
+          "a": "pulse"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "X-ray dice",
+    "pt": "Os dados de raios X",
+    "he": "קוביות עם ראיית רנטגן"
+  },
+  "hook": {
+    "en": "Can you see through dice and know the numbers hidden underneath?",
+    "pt": "Consegues ver através dos dados e saber os números escondidos por baixo?",
+    "he": "אפשר לראות דרך קוביות ולדעת את המספרים שמסתתרים מתחת?"
+  },
+  "materials": [
+    {
+      "icon": "dice",
+      "name": {
+        "en": "Two dice",
+        "pt": "Dois dados",
+        "he": "שתי קוביות משחק"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 140,
+              "y": 50,
+              "w": 120,
+              "h": 120,
+              "f": "#FFFFFF",
+              "rx": 18,
+              "s": "#1D1B2F",
+              "sw": 4
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 110,
+              "t": "6",
+              "size": 64,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "arrow",
+              "x1": 200,
+              "y1": 178,
+              "x2": 200,
+              "y2": 212,
+              "s": "#E0457B",
+              "w": 5
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 238,
+              "t": "1",
+              "size": 36,
+              "f": "#E0457B"
+            },
+            {
+              "k": "text",
+              "x": 330,
+              "y": 130,
+              "t": "6 + 1 = 7",
+              "size": 30,
+              "f": "#6A4C93"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Look at one die. Add the number on top and the number on the bottom. Try another pair of opposite sides. What do you notice?",
+        "pt": "Olha para um dado. Soma o número de cima com o número de baixo. Experimenta outro par de lados opostos. O que reparas?",
+        "he": "הסתכלו על קובייה אחת. חברו את המספר למעלה עם המספר למטה. נסו עוד זוג צדדים מנוגדים. במה אתם מבחינים?"
+      },
+      "hint": {
+        "en": "Opposite sides face away from each other: top and bottom, front and back.",
+        "pt": "Os lados opostos estão virados para lados contrários: cima e baixo, frente e trás.",
+        "he": "צדדים מנוגדים פונים לכיוונים הפוכים: למעלה ולמטה, קדימה ואחורה."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 150,
+              "y": 30,
+              "w": 100,
+              "h": 100,
+              "f": "#FFFFFF",
+              "rx": 16,
+              "s": "#1D1B2F",
+              "sw": 4
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 80,
+              "t": "5",
+              "size": 54,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 150,
+              "y": 132,
+              "w": 100,
+              "h": 100,
+              "f": "#FFFFFF",
+              "rx": 16,
+              "s": "#1D1B2F",
+              "sw": 4
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 182,
+              "t": "?",
+              "size": 54,
+              "f": "#E0457B"
+            },
+            {
+              "k": "line",
+              "x1": 120,
+              "y1": 236,
+              "x2": 280,
+              "y2": 236,
+              "s": "#8E7F6A",
+              "w": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "The trick: ask someone to stack the two dice into a tower while you look away. Three faces are hidden: the two where the dice touch, and the one on the table. You will say the total of the hidden numbers without looking!",
+        "pt": "O truque: pede a alguém para empilhar os dois dados numa torre enquanto olhas para o lado. Ficam três faces escondidas: as duas onde os dados se tocam e a que está na mesa. Vais dizer o total dos números escondidos sem olhar!",
+        "he": "הקסם: בקשו ממישהו לבנות מגדל משתי הקוביות בזמן שאתם מסתכלים הצידה. שלושה צדדים מוסתרים: שני הצדדים שבהם הקוביות נוגעות זו בזו, והצד שעל השולחן. אתם תגידו את סכום המספרים המוסתרים בלי להסתכל!"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 110,
+              "y": 110,
+              "t": "14",
+              "size": 80,
+              "f": "#6A4C93"
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 110,
+              "t": "−",
+              "size": 70,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 240,
+              "y": 60,
+              "w": 100,
+              "h": 100,
+              "f": "#FFFFFF",
+              "rx": 16,
+              "s": "#1D1B2F",
+              "sw": 4
+            },
+            {
+              "k": "text",
+              "x": 290,
+              "y": 110,
+              "t": "5",
+              "size": 54,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 210,
+              "t": "= 9",
+              "size": 70,
+              "f": "#1FAA59",
+              "a": "appear",
+              "d": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "The secret: take the top number away from 14. If the top shows 5, the hidden numbers add up to 9. Try it, then lift the dice and add them up to check!",
+        "pt": "O segredo: tira o número de cima a 14. Se em cima estiver 5, os números escondidos somam 9. Experimenta e depois levanta os dados e soma para confirmar!",
+        "he": "הסוד: הורידו את המספר העליון מ-14. אם למעלה יש 5, המספרים המוסתרים ביחד הם 9. נסו, ואז הרימו את הקוביות וחברו כדי לבדוק!"
+      },
+      "hint": {
+        "en": "Count up from the top number to 14 on your fingers if you need to.",
+        "pt": "Se precisares, conta nos dedos desde o número de cima até 14.",
+        "he": "אם צריך, ספרו על האצבעות מהמספר העליון עד 14."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 200,
+          "y": 70,
+          "t": "1 + 6 = 7",
+          "size": 40,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 130,
+          "t": "2 + 5 = 7",
+          "size": 40,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 190,
+          "t": "3 + 4 = 7",
+          "size": 40,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 245,
+          "t": "7 + 7 = 14",
+          "size": 34,
+          "f": "#6A4C93",
+          "a": "appear",
+          "d": 1
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "text",
+            "x": 200,
+            "y": 70,
+            "t": "1 + 6 = 7",
+            "size": 40,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 130,
+            "t": "2 + 5 = 7",
+            "size": 40,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 190,
+            "t": "3 + 4 = 7",
+            "size": 40,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 245,
+            "t": "7 + 7 = 14",
+            "size": 34,
+            "f": "#6A4C93",
+            "a": "appear",
+            "d": 1
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "It works every time! On every die, opposite sides add up to 7: 1 and 6, 2 and 5, 3 and 4. Two dice have two top and bottom pairs, so the four faces add up to 14. The only one of them you can see is the top, so the hidden ones are 14 take away the top.",
+      "pt": "Resulta sempre! Em todos os dados, os lados opostos somam 7: 1 e 6, 2 e 5, 3 e 4. Dois dados têm dois pares de cima e baixo, por isso as quatro faces somam 14. A única que consegues ver é a de cima, por isso as escondidas são 14 menos a de cima.",
+      "he": "זה עובד כל פעם! בכל קובייה, צדדים מנוגדים מסתכמים ב-7: 1 ו-6, 2 ו-5, 3 ו-4. בשתי קוביות יש שני זוגות של למעלה ולמטה, אז ארבעת הצדדים ביחד הם 14. הצד היחיד מהם שרואים הוא העליון, אז המוסתרים הם 14 פחות העליון."
+    }
+  },
+  "share": {
+    "en": "Practise a few times, then perform it. Pretend to concentrate hard before you say the answer!",
+    "pt": "Pratica algumas vezes e depois faz o espetáculo. Finge que te concentras muito antes de dizeres a resposta!",
+    "he": "תתאמנו כמה פעמים, ואז תופיעו. תעשו כאילו אתם מתרכזים חזק לפני שאתם אומרים את התשובה!"
+  },
+  "related": [
+    "number-mind-reader",
+    "nine-finger-trick"
+  ],
+  "source": {
+    "title": "Wikipedia: Dice",
+    "url": "https://en.wikipedia.org/wiki/Dice",
+    "note": "On a standard die, opposite faces add up to seven."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

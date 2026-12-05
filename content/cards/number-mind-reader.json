@@ -1,0 +1,298 @@
+{
+  "id": "number-mind-reader",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic",
+    "mathematics"
+  ],
+  "formats": [
+    "trick",
+    "numbers"
+  ],
+  "ages": [
+    7,
+    9
+  ],
+  "accent": "#E0457B",
+  "priority": 6,
+  "label": "stage-trick",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🔮",
+          "x": 200,
+          "y": 130,
+          "s": 110,
+          "a": "pulse"
+        },
+        {
+          "e": "✨",
+          "x": 110,
+          "y": 70,
+          "s": 40,
+          "a": "blink"
+        },
+        {
+          "e": "✨",
+          "x": 300,
+          "y": 200,
+          "s": 36,
+          "a": "blink",
+          "d": 1
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 320,
+          "y": 70,
+          "t": "?",
+          "size": 60,
+          "f": "#E0457B"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The mind reading trick",
+    "pt": "O truque de ler a mente",
+    "he": "קסם קריאת המחשבות"
+  },
+  "hook": {
+    "en": "Can I guess the number in your head without you telling me?",
+    "pt": "Consigo adivinhar o número que tens na cabeça sem me dizeres?",
+    "he": "אני יכול לנחש איזה מספר יש לכם בראש בלי שתגידו לי?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🤔",
+              "x": 140,
+              "y": 140,
+              "s": 100
+            },
+            {
+              "e": "💭",
+              "x": 270,
+              "y": 90,
+              "s": 110
+            }
+          ],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 275,
+              "y": 88,
+              "t": "?",
+              "size": 50,
+              "f": "#1D1B2F"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Think of a number from 1 to 10. Keep it secret! You can use your fingers to help.",
+        "pt": "Pensa num número de 1 a 10. Guarda segredo! Podes usar os dedos para ajudar.",
+        "he": "חשבו על מספר מ-1 עד 10. שמרו אותו בסוד! אפשר להיעזר באצבעות."
+      },
+      "hint": {
+        "en": "Small numbers are easier, like 2 or 3.",
+        "pt": "Números pequenos são mais fáceis, como 2 ou 3.",
+        "he": "מספרים קטנים קלים יותר, כמו 2 או 3."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 130,
+              "y": 130,
+              "t": "× 2",
+              "size": 70,
+              "f": "#E0457B",
+              "a": "appear"
+            },
+            {
+              "k": "text",
+              "x": 280,
+              "y": 130,
+              "t": "+ 6",
+              "size": 70,
+              "f": "#2F6FD6",
+              "a": "appear",
+              "d": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Double it, which means adding it to itself. Then add 6.",
+        "pt": "Agora duplica-o, ou seja, soma-o a ele próprio. Depois soma 6.",
+        "he": "עכשיו הכפילו אותו, כלומר חברו אותו לעצמו. אחר כך הוסיפו 6."
+      },
+      "hint": {
+        "en": "If your number is 2: double is 4, and 4 plus 6 is 10.",
+        "pt": "Se o teu número for 2: o dobro é 4, e 4 mais 6 é 10.",
+        "he": "אם המספר שלכם הוא 2: הכפול הוא 4, ו-4 ועוד 6 זה 10."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🤔",
+              "x": 330,
+              "y": 200,
+              "s": 50
+            }
+          ],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 120,
+              "y": 120,
+              "t": "÷ 2",
+              "size": 70,
+              "f": "#1FAA59",
+              "a": "appear"
+            },
+            {
+              "k": "text",
+              "x": 270,
+              "y": 120,
+              "t": "−",
+              "size": 70,
+              "f": "#E5484D",
+              "a": "appear",
+              "d": 0.8
+            },
+            {
+              "k": "text",
+              "x": 330,
+              "y": 120,
+              "t": "?",
+              "size": 60,
+              "f": "#1D1B2F",
+              "a": "appear",
+              "d": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now cut it in half. Then take away the number you first thought of. Got your answer? Tap next, and I will read your mind!",
+        "pt": "Agora divide-o ao meio. Depois tira o número em que pensaste no início. Já tens a resposta? Toca em seguinte e eu leio-te a mente!",
+        "he": "עכשיו חלקו אותו לחצי. אחר כך הורידו את המספר שחשבתם עליו בהתחלה. יש לכם תשובה? לחצו הלאה, ואני אקרא לכם את המחשבות!"
+      },
+      "hint": {
+        "en": "With 2: half of 10 is 5, and 5 take away 2 is…",
+        "pt": "Com 2: metade de 10 é 5, e 5 menos 2 é…",
+        "he": "עם 2: חצי של 10 זה 5, ו-5 פחות 2 זה…"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "✨",
+          "x": 120,
+          "y": 80,
+          "s": 50,
+          "a": "blink"
+        },
+        {
+          "e": "✨",
+          "x": 290,
+          "y": 190,
+          "s": 44,
+          "a": "blink",
+          "d": 0.7
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 200,
+          "y": 135,
+          "t": "3",
+          "size": 150,
+          "f": "#E0457B",
+          "a": "grow"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "✨",
+            "x": 120,
+            "y": 80,
+            "s": 50,
+            "a": "blink"
+          },
+          {
+            "e": "✨",
+            "x": 290,
+            "y": 190,
+            "s": 44,
+            "a": "blink",
+            "d": 0.7
+          }
+        ],
+        "shapes": [
+          {
+            "k": "text",
+            "x": 200,
+            "y": 135,
+            "t": "3",
+            "size": 150,
+            "f": "#E0457B",
+            "a": "grow"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Your number is 3! It is always 3, whatever number you start with. The secret: you added 6, then cut everything in half, so 3 stays. Your own number was doubled and then halved, so it came back to what it was, and then you took it away. Only the 3 is left.",
+      "pt": "O teu número é 3! Dá sempre 3, seja qual for o número com que começas. O segredo: somaste 6 e depois cortaste tudo ao meio, por isso ficam 3. O teu número foi duplicado e depois dividido ao meio, voltou ao que era, e depois tiraste-o. Só sobra o 3.",
+      "he": "המספר שלכם הוא 3! תמיד יוצא 3, לא משנה מאיזה מספר מתחילים. הסוד: הוספתם 6, ואחר כך חילקתם הכול לחצי, אז נשארים 3. המספר שלכם הוכפל ואחר כך חולק לחצי, אז הוא חזר להיות כמו שהיה, ואז הורדתם אותו. נשאר רק ה-3."
+    }
+  },
+  "share": {
+    "en": "Do the trick on someone. Say the steps slowly, then look into their eyes and say: your number is 3!",
+    "pt": "Faz o truque a alguém. Diz os passos devagar, depois olha-o nos olhos e diz: o teu número é 3!",
+    "he": "עשו את הקסם למישהו. אמרו את השלבים לאט, ואז הסתכלו לו בעיניים ותגידו: המספר שלך הוא 3!"
+  },
+  "related": [
+    "dice-xray",
+    "nine-finger-trick"
+  ],
+  "source": {
+    "title": "NRICH, University of Cambridge: Your Number Is…",
+    "url": "https://nrich.maths.org/2289",
+    "note": "Think of a number tricks: adding, doubling, halving and taking away the starting number always leaves the same answer."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}
