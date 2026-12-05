@@ -69,6 +69,13 @@ def check_loc(obj, where, probs):
             probs.add(where, f"missing {lang}")
 
 
+NIKUD_RE = re.compile("[\u0591-\u05C7]")
+
+
+def strip_nikud(s):
+    return NIKUD_RE.sub("", s)
+
+
 def hebrew_strings(obj):
     """Every Hebrew text in a structure: values under a 'he' key."""
     if isinstance(obj, dict):
@@ -285,7 +292,8 @@ def main():
     if nk.exists():
         nikud_all = json.loads(nk.read_text(encoding="utf-8"))
     used_he = set(hebrew_strings({"ui": ui, "cards": bundle_cards}))
-    nikud = {k: v for k, v in nikud_all.items() if k in used_he and v and v != k}
+    # only accept pointed text that is exactly the original once the points are removed
+    nikud = {k: v for k, v in nikud_all.items() if k in used_he and v and v != k and strip_nikud(v) == k}
     bundle = {"schema": SCHEMA, "release": release, "ui": ui, "uiAudio": ui_audio, "nikud": nikud, "cards": bundle_cards}
 
     if SITE.exists():

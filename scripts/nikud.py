@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = CONTENT / "nikud.json"
 sys.path.insert(0, str(ROOT / "scripts"))
-from build import hebrew_strings  # noqa: E402
+from build import hebrew_strings, strip_nikud  # noqa: E402
 
 
 def all_hebrew():
@@ -40,17 +40,23 @@ def main():
     tok = AutoTokenizer.from_pretrained(name)
     model = AutoModel.from_pretrained(name, trust_remote_code=True)
     model.eval()
+    bad = 0
     with torch.no_grad():
         for i in range(0, len(missing), 8):
             batch = missing[i:i + 8]
             out = model.predict(batch, tok)
             for src, res in zip(batch, out):
-                have[src] = res if isinstance(res, str) else str(res)
+                res = res if isinstance(res, str) else str(res)
+                # keep only output that has points and is the same text underneath
+                if res != src and strip_nikud(res) == src:
+                    have[src] = res
+                else:
+                    bad += 1
             print(f"  {min(i + 8, len(missing))}/{len(missing)}")
     keep = set(texts)
     have = {k: v for k, v in sorted(have.items()) if k in keep}
     OUT.write_text(json.dumps(have, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"Pointed {len(missing)} texts.")
+    print(f"Pointed {len(missing) - bad} texts, rejected {bad}.")
 
 
 if __name__ == "__main__":
