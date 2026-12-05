@@ -401,6 +401,18 @@ function goHome() {
   go({ name: 'home' });
 }
 
+// Download narration for today's cards and favorites in the background, so they work offline.
+function prefetchAudio() {
+  if (!navigator.onLine) return;
+  const ids = new Set([...profile.daily.picks, ...cards.filter((c) => cardState(profile, c.id).saved).map((c) => c.id)]);
+  const urls = new Set(Object.values(bundle.uiAudio || {}).map((a) => a[H()]).filter(Boolean));
+  ids.forEach((id) => Object.values(byId(id)?.audio || {}).forEach((a) => a[H()] && urls.add(a[H()])));
+  let i = 0;
+  const list = [...urls];
+  const next = () => { if (i < list.length) fetch(list[i++]).catch(() => {}).finally(next); };
+  for (let k = 0; k < 3; k++) next();
+}
+
 // ---------- events ----------
 
 $app.addEventListener('click', (e) => {
@@ -415,7 +427,7 @@ $app.addEventListener('click', (e) => {
     case 'topic': go({ name: 'topic', topic: b.dataset.t }); break;
     case 'settings': view = { name: 'settings', back: view }; resetArmed = false; render(); break;
     case 'closeSettings': { const back = view.back || { name: 'home' }; view = back; render(); break; }
-    case 'lang': profile.settings[b.dataset.kind] = b.dataset.l; save(); render(); break;
+    case 'lang': profile.settings[b.dataset.kind] = b.dataset.l; save(); render(); if (b.dataset.kind === 'listen') prefetchAudio(); break;
     case 'reset':
       if (!resetArmed) { resetArmed = true; render(); break; }
       resetArmed = false; profile = resetFeedback(profile); ensureDaily(profile, cards); save();
@@ -529,13 +541,14 @@ async function boot() {
   const waiting = waitingToday(profile);
   view = waiting.length ? { name: 'hook', id: waiting[0] } : { name: 'home' };
   render();
+  setTimeout(prefetchAudio, 1500);
   try { speechSynthesis.getVoices(); } catch { /* warm up voice list */ }
 
   // A new day while the app stays open: refresh the edition when returning to it.
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState !== 'visible') { stopAudio(); return; }
     if (profile.daily.date !== lisbonDate() && !inActivity()) {
-      ensureDaily(profile, cards); save();
+      ensureDaily(profile, cards); save(); prefetchAudio();
       const w = waitingToday(profile);
       go(w.length ? { name: 'hook', id: w[0] } : { name: 'home' });
     }

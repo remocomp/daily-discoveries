@@ -145,7 +145,8 @@ async def synth(jobs, attempts=3):
             try:
                 async with sem:
                     tmp = out.with_suffix(".part")
-                    await edge_tts.Communicate(text, VOICES[lang], rate=RATE).save(str(tmp))
+                    await asyncio.wait_for(
+                        edge_tts.Communicate(text, VOICES[lang], rate=RATE).save(str(tmp)), timeout=45)
                 if tmp.stat().st_size > 1000:
                     tmp.replace(out)
                     return True
@@ -271,8 +272,10 @@ def main():
         str(p.relative_to(SITE)).replace(os.sep, "/")
         for p in SITE.rglob("*")
         if p.is_file() and p.name not in ("sw.js", ".nojekyll", "release.json")
+        and not str(p.relative_to(SITE)).startswith("audio")  # narration is cached on demand
     )
-    checksums = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest() for f in files if f != "./"}
+    checksums = {str(p.relative_to(SITE)).replace(os.sep, "/"): hashlib.sha256(p.read_bytes()).hexdigest()
+                 for p in SITE.rglob("*") if p.is_file() and p.name not in ("sw.js", ".nojekyll")}
     (SITE / "release.json").write_text(json.dumps(
         {"release": release, "schema": SCHEMA, "files": files, "checksums": checksums}, indent=1), encoding="utf-8")
 

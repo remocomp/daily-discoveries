@@ -2,6 +2,7 @@
 // release.json) before it can take over; if any file fails, the old release stays active.
 const RELEASE = '__RELEASE__';
 const CACHE = 'dd-' + RELEASE;
+const AUDIO = 'dd-audio'; // narration files are named by content hash, so they outlive releases
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -21,7 +22,7 @@ self.addEventListener('message', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k.startsWith('dd-') && k !== CACHE).map((k) => caches.delete(k)));
+    await Promise.all(keys.filter((k) => k.startsWith('dd-') && k !== CACHE && k !== AUDIO).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -31,6 +32,21 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes('/audio/')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(AUDIO);
+      const hit = await cache.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      try {
+        const res = await fetch(req);
+        if (res.ok) await cache.put(req, res.clone());
+        return res;
+      } catch {
+        return new Response('', { status: 504 });
+      }
+    })());
+    return;
+  }
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     if (req.mode === 'navigate') {
