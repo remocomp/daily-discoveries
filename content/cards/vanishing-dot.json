@@ -1,0 +1,175 @@
+{
+  "id": "vanishing-dot",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body",
+    "magic"
+  ],
+  "formats": [
+    "illusion",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FF5A3C",
+  "priority": 10,
+  "label": "illusion",
+  "hero": {
+    "t": "bs-hero"
+  },
+  "title": {
+    "en": "The vanishing dot",
+    "pt": "O ponto que desaparece",
+    "he": "הנקודה שנעלמת"
+  },
+  "hook": {
+    "en": "Can you make a dot disappear, just by looking at it the right way?",
+    "pt": "Consegues fazer um ponto desaparecer, só por olhares da maneira certa?",
+    "he": "אפשר להעלים נקודה רק בעזרת מבט נכון?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    },
+    {
+      "icon": "marker",
+      "name": {
+        "en": "A thick dark pen",
+        "pt": "Uma caneta grossa e escura",
+        "he": "טוש עבה וכהה"
+      }
+    }
+  ],
+  "alternative": "screen-dot",
+  "steps": [
+    {
+      "visual": {
+        "t": "bs-draw"
+      },
+      "say": {
+        "en": "Draw a plus sign on the left side of the paper. On the right side, draw a big dot and color it in. Leave a space as wide as your hand between them.",
+        "pt": "Desenha um sinal de mais no lado esquerdo da folha. No lado direito, desenha uma bola grande e pinta-a toda. Entre os dois, deixa um espaço da largura da tua mão.",
+        "he": "ציירו פלוס בצד שמאל של הדף. בצד ימין ציירו עיגול גדול ומלאו אותו בצבע. בין שניהם השאירו רווח ברוחב כף היד."
+      },
+      "hint": {
+        "en": "Use a thick pen, so the dot is big and dark.",
+        "pt": "Usa uma caneta grossa, para a bola ficar grande e escura.",
+        "he": "השתמשו בטוש עבה, כדי שהעיגול יהיה גדול וכהה."
+      }
+    },
+    {
+      "visual": {
+        "t": "bs-hold"
+      },
+      "say": {
+        "en": "Hold the paper in front of you with your arm stretched out. Cover your left eye with your other hand.",
+        "pt": "Segura a folha à tua frente, com o braço esticado. Tapa o olho esquerdo com a outra mão.",
+        "he": "החזיקו את הדף מולכם ביד מתוחה. כסו את העין השמאלית ביד השנייה."
+      },
+      "hint": {
+        "en": "The plus stays on the left and the dot on the right. Keep the paper straight.",
+        "pt": "O sinal de mais fica do lado esquerdo e a bola do lado direito. Mantém a folha direita.",
+        "he": "הפלוס נשאר בצד שמאל והעיגול בצד ימין. החזיקו את הדף ישר."
+      }
+    },
+    {
+      "visual": {
+        "t": "bs-look"
+      },
+      "say": {
+        "en": "With your right eye, look only at the plus. Don't look at the dot, even if you really want to!",
+        "pt": "Com o olho direito, olha só para o sinal de mais. Não olhes para a bola, mesmo que te apeteça muito!",
+        "he": "עם העין הימנית הסתכלו רק על הפלוס. אל תסתכלו על העיגול, גם אם ממש בא לכם!"
+      },
+      "hint": {
+        "en": "You will still see the dot from the corner of your eye. That's fine. Keep staring at the plus.",
+        "pt": "Vais continuar a ver a bola pelo canto do olho. Não faz mal. Continua a olhar para o sinal de mais.",
+        "he": "תמשיכו לראות את העיגול בזווית העין. זה בסדר. תמשיכו להסתכל על הפלוס."
+      }
+    },
+    {
+      "visual": {
+        "t": "bs-move"
+      },
+      "try": true,
+      "say": {
+        "en": "Now bring the paper slowly closer to your face. Keep looking at the plus. Watch what happens to the dot!",
+        "pt": "Agora aproxima a folha da cara, devagarinho. Continua a olhar para o sinal de mais. Repara no que acontece à bola!",
+        "he": "עכשיו קרבו את הדף לאט לאט אל הפנים. המשיכו להסתכל על הפלוס. שימו לב מה קורה לעיגול!"
+      },
+      "hint": {
+        "en": "Go really slowly. If nothing happens, start again from far away. You can also move the paper away slowly.",
+        "pt": "Vai mesmo devagar. Se não acontecer nada, começa outra vez com a folha longe. Também podes afastar a folha devagar.",
+        "he": "לאט מאוד. אם לא קרה כלום, התחילו שוב מרחוק. אפשר גם להרחיק את הדף לאט."
+      }
+    }
+  ],
+  "screenSteps": [
+    {
+      "visual": {
+        "t": "screen-dot"
+      },
+      "say": {
+        "en": "Hold the tablet in front of you. Cover your left eye with your hand. With your right eye, look only at the plus.",
+        "pt": "Segura o tablet à tua frente. Tapa o olho esquerdo com a mão. Com o olho direito, olha só para o sinal de mais.",
+        "he": "החזיקו את הטאבלט מולכם. כסו את העין השמאלית ביד. עם העין הימנית הסתכלו רק על הפלוס."
+      },
+      "hint": {
+        "en": "You will still see the dot from the corner of your eye. That's fine.",
+        "pt": "Vais continuar a ver a bola pelo canto do olho. Não faz mal.",
+        "he": "תמשיכו לראות את העיגול בזווית העין. זה בסדר."
+      }
+    },
+    {
+      "visual": {
+        "t": "screen-dot"
+      },
+      "try": true,
+      "say": {
+        "en": "Slowly move your face closer to the screen, then slowly back. Keep looking at the plus. Watch the dot!",
+        "pt": "Aproxima devagar a cara do ecrã e depois afasta-a devagar. Continua a olhar para o sinal de mais. Repara na bola!",
+        "he": "קרבו לאט את הפנים למסך, ואז הרחיקו לאט. המשיכו להסתכל על הפלוס. שימו לב לעיגול!"
+      },
+      "hint": {
+        "en": "Go really slowly, and don't move your eye away from the plus.",
+        "pt": "Vai mesmo devagar e não tires o olho do sinal de mais.",
+        "he": "לאט מאוד, ואל תזיזו את העין מהפלוס."
+      }
+    }
+  ],
+  "demo": {
+    "t": "bs-result"
+  },
+  "reveal": {
+    "visual": {
+      "t": "bs-result"
+    },
+    "say": {
+      "en": "At one spot, the dot vanished! Inside your eye there is a tiny place with no cells that catch light. It is where the nerve that carries pictures to your brain leaves the eye. When the light from the dot lands right there, nothing sees it. Your brain fills the hole with white paper, so you never notice. Everyone has a blind spot in each eye.",
+      "pt": "A certa distância, a bola desapareceu! Dentro do teu olho há um sítio pequenino sem células que apanham a luz. É por ali que sai o nervo que leva as imagens até ao cérebro. Quando a luz da bola cai mesmo nesse sítio, nada a vê. O teu cérebro tapa o buraco com papel branco, por isso nunca dás por ele. Toda a gente tem um ponto cego em cada olho.",
+      "he": "במרחק מסוים העיגול נעלם! בתוך העין יש מקום קטנטן שאין בו תאים שקולטים אור. משם יוצא העצב שמעביר את התמונות אל המוח. כשהאור מהעיגול נופל בדיוק על המקום הזה, שום דבר לא רואה אותו. המוח ממלא את החור בדף לבן, ולכן אף פעם לא שמים לב. לכל אחד יש נקודה עיוורת בכל עין."
+    }
+  },
+  "share": {
+    "en": "Ask someone to try it. Then the surprise: cover your right eye, look at the dot with your left eye, and move the paper again. This time the plus disappears!",
+    "pt": "Pede a alguém para experimentar. Depois, a surpresa: tapa o olho direito, olha para a bola com o olho esquerdo e mexe outra vez a folha. Desta vez é o sinal de mais que desaparece!",
+    "he": "בקשו ממישהו לנסות. ואז ההפתעה: כסו את העין הימנית, הסתכלו על העיגול עם העין השמאלית, וקרבו שוב את הדף. הפעם הפלוס נעלם!"
+  },
+  "related": [
+    "hole-in-hand"
+  ],
+  "source": {
+    "title": "Exploratorium Science Snack: Blind Spot",
+    "url": "https://www.exploratorium.edu/snacks/blind-spot",
+    "note": "The blind spot is where the optic nerve meets the retina; it has no light receptors, and the brain fills in the gap."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

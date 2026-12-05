@@ -1,0 +1,106 @@
+{
+  "id": "paper-bridge",
+  "schema": 1,
+  "status": "verified",
+  "topics": ["origami", "mathematics"],
+  "formats": ["build", "hands-on"],
+  "ages": [6, 9],
+  "accent": "#0E9F8B",
+  "priority": 5,
+  "label": "science",
+  "hero": { "t": "bridge-hero" },
+  "title": {
+    "en": "The paper bridge",
+    "pt": "A ponte de papel",
+    "he": "גשר הנייר"
+  },
+  "hook": {
+    "en": "Can one sheet of paper hold coins over a gap between two books?",
+    "pt": "Será que uma folha de papel consegue segurar moedas entre dois livros?",
+    "he": "האם דף נייר אחד יכול להחזיק מטבעות מעל רווח בין שני ספרים?"
+  },
+  "materials": [
+    { "icon": "paper", "name": { "en": "A sheet of paper", "pt": "Uma folha de papel", "he": "דף נייר" } },
+    { "icon": "books", "name": { "en": "Two books of the same height", "pt": "Dois livros da mesma altura", "he": "שני ספרים באותו גובה" } },
+    { "icon": "coins", "name": { "en": "Some coins", "pt": "Algumas moedas", "he": "כמה מטבעות" } }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": { "t": "bridge-flat" },
+      "say": {
+        "en": "Put the two books on the table with a gap between them. Lay the paper flat across them, like a bridge. Put one coin in the middle. What happens?",
+        "pt": "Põe os dois livros na mesa, afastados um do outro. Pousa a folha lisa por cima deles, como uma ponte. Põe uma moeda no meio. O que acontece?",
+        "he": "שימו את שני הספרים על השולחן עם רווח ביניהם. הניחו את הדף שטוח מעליהם, כמו גשר. שימו מטבע אחד באמצע. מה קורה?"
+      },
+      "hint": {
+        "en": "The gap should be a bit shorter than the paper, so each end rests on a book.",
+        "pt": "O espaço deve ser um pouco mais curto do que a folha, para cada ponta ficar em cima de um livro.",
+        "he": "הרווח צריך להיות קצת יותר קצר מהדף, כך שכל קצה יישען על ספר."
+      }
+    },
+    {
+      "visual": { "t": "bridge-fold1" },
+      "say": {
+        "en": "Take the paper off. Fold a strip along the long side, about two fingers wide. The fold goes the long way, from one book to the other.",
+        "pt": "Tira a folha. Dobra uma tira ao longo do lado comprido, com a largura de dois dedos. A dobra vai ao comprido, de um livro ao outro.",
+        "he": "הורידו את הדף. קפלו רצועה לאורך הצד הארוך, ברוחב של שתי אצבעות. הקיפול הולך לאורך, מספר אחד לספר השני."
+      },
+      "hint": {
+        "en": "Look at the picture: the fold line runs from book to book, not across.",
+        "pt": "Olha para a imagem: a linha da dobra vai de um livro ao outro, não atravessada.",
+        "he": "הסתכלו בתמונה: קו הקיפול הולך מספר לספר, לא לרוחב."
+      },
+      "hintVisual": { "t": "bridge-dir" }
+    },
+    {
+      "visual": { "t": "bridge-fan" },
+      "say": {
+        "en": "Turn the paper over and fold another strip the same size. Keep going: fold, turn over, fold. It becomes a fan!",
+        "pt": "Vira a folha e dobra outra tira do mesmo tamanho. Continua: dobra, vira, dobra. Fica um leque!",
+        "he": "הפכו את הדף וקפלו עוד רצועה באותו גודל. ממשיכים: מקפלים, הופכים, מקפלים. יוצאת מניפה!"
+      },
+      "hint": {
+        "en": "Press each fold with your finger so it stays sharp.",
+        "pt": "Carrega bem em cada dobra com o dedo, para ficar bem marcada.",
+        "he": "לחצו חזק על כל קיפול עם האצבע, כדי שיישאר חד."
+      }
+    },
+    {
+      "visual": { "t": "bridge-place" },
+      "try": true,
+      "say": {
+        "en": "Open the fan a little and lay it across the books. The fold lines go from book to book. Now add coins one by one. How many can it hold?",
+        "pt": "Abre um pouco o leque e pousa-o em cima dos livros. As linhas das dobras vão de um livro ao outro. Agora põe moedas, uma de cada vez. Quantas aguenta?",
+        "he": "פתחו קצת את המניפה והניחו אותה על הספרים. קווי הקיפול הולכים מספר לספר. עכשיו הוסיפו מטבעות, אחד אחד. כמה הוא יחזיק?"
+      },
+      "hint": {
+        "en": "If it falls, check the folds: they must go from one book to the other. Put the coins in the middle, gently.",
+        "pt": "Se cair, vê as dobras: têm de ir de um livro ao outro. Põe as moedas no meio, com cuidado.",
+        "he": "אם הוא נופל, בדקו את הקיפולים: הם צריכים ללכת מספר לספר. שימו את המטבעות באמצע, בעדינות."
+      },
+      "hintVisual": { "t": "bridge-dir" }
+    }
+  ],
+  "demo": { "t": "bridge-result" },
+  "reveal": {
+    "visual": { "t": "bridge-result" },
+    "say": {
+      "en": "The flat paper bent and the coin fell. The folded paper held lots of coins, and it is the same sheet! A flat sheet bends easily. Folding turns it into many little walls standing on their edges, and a wall on its edge is very hard to bend. Cardboard boxes hide a zigzag layer inside for the same reason.",
+      "pt": "A folha lisa dobrou e a moeda caiu. A folha dobrada aguentou muitas moedas, e é a mesma folha! Uma folha lisa dobra-se com facilidade. As dobras transformam-na em muitas paredinhas em pé, e uma parede em pé é muito difícil de dobrar. As caixas de cartão escondem uma camada aos ziguezagues lá dentro, pela mesma razão.",
+      "he": "הדף השטוח התכופף והמטבע נפל. הדף המקופל החזיק הרבה מטבעות, וזה אותו דף! דף שטוח מתכופף בקלות. הקיפולים הופכים אותו להרבה קירות קטנים שעומדים על הצד, וקיר שעומד על הצד קשה מאוד לכופף. בתוך קופסאות קרטון מסתתרת שכבת זיגזג מאותה סיבה."
+    }
+  },
+  "share": {
+    "en": "Challenge someone! Give them a flat sheet and ask if it can hold a coin between the books. Then show them your folded bridge.",
+    "pt": "Desafia alguém! Dá-lhe uma folha lisa e pergunta se consegue segurar uma moeda entre os livros. Depois mostra-lhe a tua ponte dobrada.",
+    "he": "אתגרו מישהו! תנו לו דף שטוח ושאלו אם הוא יכול להחזיק מטבע בין הספרים. ואז תראו לו את הגשר המקופל שלכם."
+  },
+  "related": [],
+  "source": {
+    "title": "Science Buddies: Build the Best Bridge",
+    "url": "https://www.sciencebuddies.org/stem-activities/build-best-bridge",
+    "note": "A flat sheet bends easily; folding the same sheet into other shapes makes a much stronger bridge without adding material."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}
