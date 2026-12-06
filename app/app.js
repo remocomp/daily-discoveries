@@ -25,6 +25,7 @@ const TOPIC_ICON = {
 const ICON = {
   speaker: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="wave" d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   stop: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>',
+  house: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v10h4.5v-5.5h3V20H18V10" fill="currentColor"/></svg>',
   grid: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="2" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="2" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor"/></svg>',
   globe: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
   next: '<svg class="dirflip" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -87,7 +88,8 @@ function stopAudio() {
   player.onerror = null;
   try { player.pause(); } catch { /* ignore */ }
   try { speechSynthesis.cancel(); } catch { /* ignore */ }
-  if (activeBtn) { activeBtn.classList.remove('playing'); activeBtn.innerHTML = ICON.speaker; }
+  clearTimeout(loadTimer);
+  if (activeBtn) { activeBtn.classList.remove('playing', 'loading'); activeBtn.innerHTML = ICON.speaker; }
   activeBtn = null;
 }
 
@@ -101,43 +103,77 @@ function pickVoice(lang) {
   return null;
 }
 
+let loadTimer = null;
+let startedAt = 0;
+
+function btnState(state) {
+  if (!activeBtn) return;
+  activeBtn.classList.toggle('loading', state === 'loading');
+  activeBtn.classList.toggle('playing', state === 'playing');
+}
+
 function playNext(sid) {
   if (sid !== sessionId) return;
+  clearTimeout(loadTimer);
   const part = queue.shift();
   if (!part) { stopAudio(); return; }
   const lang = H();
   const src = part.audio?.[lang];
   const text = part.text?.[lang] || '';
+  let done = false;
   const fallback = () => {
-    if (sid !== sessionId) return;
+    if (sid !== sessionId || done) return;
+    done = true;
+    clearTimeout(loadTimer);
     const voice = pickVoice(lang);
     if (!voice || !text) {
       if (activeBtn) { activeBtn.classList.add('nope'); setTimeout(() => activeBtn && activeBtn.classList.remove('nope'), 600); }
       playNext(sid);
       return;
     }
+    btnState('playing');
     const u = new SpeechSynthesisUtterance(text);
     u.voice = voice; u.lang = voice.lang; u.rate = 0.9;
     u.onend = () => playNext(sid);
     u.onerror = () => playNext(sid);
     speechSynthesis.speak(u);
   };
-  if (src) {
-    player.src = src;
-    player.onended = () => playNext(sid);
-    player.onerror = fallback;
-    player.play().catch(fallback);
-  } else {
-    fallback();
-  }
+  if (!src) { fallback(); return; }
+
+  // Second chance: load the file ourselves and play it from memory.
+  let retried = false;
+  const retry = () => {
+    if (sid !== sessionId || done) return;
+    clearTimeout(loadTimer);
+    if (retried) { fallback(); return; }
+    retried = true;
+    fetch(src).then((r) => (r.ok ? r.blob() : Promise.reject(new Error('http')))).then((blob) => {
+      if (sid !== sessionId || done) return;
+      player.src = URL.createObjectURL(blob);
+      loadTimer = setTimeout(fallback, 6000);
+      player.play().catch((e) => { if (!e || e.name !== 'AbortError') fallback(); });
+    }).catch(fallback);
+  };
+  btnState('loading');
+  player.onplaying = () => { if (sid === sessionId) { clearTimeout(loadTimer); btnState('playing'); } };
+  player.onended = () => { if (sid === sessionId && !done) { done = true; playNext(sid); } };
+  player.onerror = retry;
+  player.src = src;
+  player.volume = 1;
+  loadTimer = setTimeout(retry, 4000);
+  player.play().catch((e) => { if (!e || e.name !== 'AbortError') retry(); });
 }
 
 function say(btn, parts) {
-  const wasActive = btn === activeBtn;
+  if (btn === activeBtn) {
+    // Children tap twice: ignore taps while loading or just after starting, otherwise stop.
+    if (btn.classList.contains('loading') || Date.now() - startedAt < 800) return;
+    stopAudio();
+    return;
+  }
   stopAudio();
-  if (wasActive) return; // second tap stops
   activeBtn = btn;
-  btn.classList.add('playing');
+  startedAt = Date.now();
   btn.innerHTML = ICON.stop;
   queue = Array.isArray(parts) ? [...parts] : [parts];
   playNext(sessionId);
@@ -168,7 +204,7 @@ function newDots() {
 
 function topbar({ left = 'home', center = newDots() } = {}) {
   const leftBtn = left === 'home'
-    ? `<button class="ic" data-act="home" aria-label="${esc(t('home'))}">${ICON.grid}</button>`
+    ? `<button class="ic homebtn" data-act="home" aria-label="${esc(t('home'))}">${ICON.house}</button>`
     : left === 'close' ? `<button class="ic" data-act="home" aria-label="${esc(t('close'))}">${ICON.close}</button>` : '<span></span>';
   return `<header class="top">${leftBtn}<div class="mid">${center}</div>
     <button class="ic" data-act="settings" aria-label="${esc(t('settings'))}">${ICON.globe}<span class="lng">${R().toUpperCase()}·${H().toUpperCase()}</span></button></header>`;
@@ -305,46 +341,88 @@ function finishView(card) {
       <button class="savebtn ${cs.saved ? 'sel' : ''}" data-act="save">${cs.saved ? '⭐' : '☆'} ${esc(cs.saved ? t('saved') : t('save'))}</button>
       <div class="two">
         ${more.length ? `<button class="go" data-act="open" data-id="${more[0].id}">${esc(t('moreLikeThis'))} ${ICON.next}</button>` : ''}
-        <button class="alt" data-act="home">${ICON.grid} ${esc(t('home'))}</button>
+        <button class="alt" data-act="home">${ICON.house} ${esc(t('home'))}</button>
       </div>
     </div></section>`;
 }
 
-function tile(card, { locked = false } = {}) {
+const TOPIC_ORDER = ['magic', 'human-body', 'world', 'space', 'football', 'origami', 'gymnastics', 'judo', 'cooking', 'mathematics'];
+const TOPIC_COLOR = {
+  magic: '#7B4DFF', 'human-body': '#E53935', world: '#1E88E5', space: '#3949AB', football: '#2E7D32',
+  origami: '#FF8A65', gymnastics: '#EC407A', judo: '#1565C0', cooking: '#F9A825', mathematics: '#00897B'
+};
+
+// done, started, new (can start today), locked (new but today's 3 are used)
+function status(card) {
   const cs = cardState(profile, card.id);
-  return `<button class="tile${locked ? ' locked' : ''}" data-act="open" data-id="${card.id}" style="--accent:${card.accent}">
-    <div class="thumb" dir="ltr">${renderTemplate(card.hero) || ''}</div>
-    <span class="tt">${cs.saved ? '⭐ ' : ''}${esc(L(card.title))}</span></button>`;
+  if (cs.completed) return 'done';
+  if (cs.started) return 'started';
+  return canStart(profile, card.id) ? 'new' : 'locked';
+}
+
+function tile(card, { big = false } = {}) {
+  const cs = cardState(profile, card.id);
+  const st = status(card);
+  const badge = st === 'done' ? '<span class="tb done">✓</span>'
+    : st === 'locked' ? '<span class="tb lock">🔒</span>'
+    : st === 'new' ? `<span class="tb new">${esc(t('newTag'))}</span>` : '<span class="tb go">▶</span>';
+  return `<button class="tile${big ? ' bigt' : ''} st-${st}" data-act="open" data-id="${card.id}" style="--accent:${card.accent}">
+    <div class="thumb" dir="ltr">${renderTemplate(card.hero) || ''}</div>${badge}${cs.saved ? '<span class="tb fav">⭐</span>' : ''}
+    <span class="tt">${esc(L(card.title))}</span></button>`;
+}
+
+const sortCards = (list) => {
+  const rank = { new: 0, started: 1, done: 2, locked: 3 };
+  return [...list].sort((a, b) => rank[status(a)] - rank[status(b)]);
+};
+
+function topicTiles() {
+  return TOPIC_ORDER.map((x) => {
+    const list = cards.filter((c) => c.topics.includes(x));
+    if (!list.length) return '';
+    const done = list.filter((c) => cardState(profile, c.id).completed).length;
+    return `<button class="ttile" data-act="topic" data-t="${x}" style="--tc:${TOPIC_COLOR[x]}">
+      <span class="ti">${TOPIC_ICON[x]}</span><span class="tn">${esc(t('topic.' + x))}</span><span class="tc">${done}/${list.length}</span></button>`;
+  }).join('');
 }
 
 function homeView() {
-  const waiting = waitingToday(profile).map(byId).filter(Boolean);
+  const today = profile.daily.picks.map(byId).filter(Boolean);
   const saved = cards.filter((c) => cardState(profile, c.id).saved);
-  const done = cards.filter((c) => !isNew(profile, c.id) && !cardState(profile, c.id).saved);
-  const topics = [...new Set(cards.flatMap((c) => c.topics))];
   const left = newLeftToday(profile);
   const msgKey = left === 0 ? 'doneToday' : 'noneNew';
   return `<section class="screen home">
-    ${topbar({ left: 'none', center: `<span class="brand">${esc(t('appName'))}</span>` })}
+    ${topbar({ left: 'none', center: `<span class="brand">✨ ${esc(t('appName'))}</span>` })}
     <div class="home-body">
-      <h2 class="sec">${esc(t('newToday'))} ${newDots()}</h2>
-      ${waiting.length
-        ? `<div class="tiles big">${waiting.map((c) => tile(c)).join('')}</div>`
-        : `<div class="say-row note">${spk(uiPart(msgKey), { big: true })}<p>${esc(t(msgKey))}</p></div>`}
-      ${saved.length ? `<h2 class="sec">⭐ ${esc(t('favorites'))}</h2><div class="tiles">${saved.map((c) => tile(c)).join('')}</div>` : ''}
-      ${done.length ? `<h2 class="sec">${esc(t('doneBefore'))}</h2><div class="tiles">${done.map((c) => tile(c)).join('')}</div>` : ''}
+      <h2 class="sec">${esc(t('today'))} ${newDots()}</h2>
+      ${today.length ? `<div class="tiles big">${today.map((c) => tile(c, { big: true })).join('')}</div>` : ''}
+      ${!waitingToday(profile).length ? `<div class="say-row note">${spk(uiPart(msgKey), { big: true })}<p>${esc(t(msgKey))}</p></div>` : ''}
       <h2 class="sec">${esc(t('topics'))}</h2>
-      <div class="chips">${topics.map((x) => `<button class="chip" data-act="topic" data-t="${x}"><span>${TOPIC_ICON[x] || '✨'}</span>${esc(t('topic.' + x))}</button>`).join('')}</div>
+      <div class="topics">${topicTiles()}</div>
+      ${saved.length ? `<h2 class="sec">⭐ ${esc(t('favorites'))}</h2><div class="tiles">${saved.map((c) => tile(c)).join('')}</div>` : ''}
+      <button class="allbtn" data-act="all">📚 ${esc(t('allDiscoveries'))} <span>${cards.length}</span></button>
     </div></section>`;
 }
 
 function topicView() {
-  const list = cards.filter((c) => c.topics.includes(view.topic));
+  const list = sortCards(cards.filter((c) => c.topics.includes(view.topic)));
   return `<section class="screen home">
     ${topbar({ left: 'home', center: `<span class="brand">${TOPIC_ICON[view.topic] || ''} ${esc(t('topic.' + view.topic))}</span>` })}
     <div class="home-body">
-      <div class="tiles big">${list.map((c) => tile(c, { locked: !canStart(profile, c.id) })).join('')}</div>
+      <div class="tiles big">${list.map((c) => tile(c, { big: true })).join('')}</div>
       <p class="soon">${esc(t('comingSoon'))}</p>
+    </div></section>`;
+}
+
+function allView() {
+  const f = view.filter || null;
+  const list = sortCards(cards.filter((c) => !f || c.topics.includes(f)));
+  const chip = (x, label, icon) => `<button class="chip${(f || null) === x ? ' sel' : ''}" data-act="filter" data-t="${x || ''}"><span>${icon}</span>${esc(label)}</button>`;
+  return `<section class="screen home">
+    ${topbar({ left: 'home', center: `<span class="brand">📚 ${esc(t('allDiscoveries'))}</span>` })}
+    <div class="home-body">
+      <div class="chips scroll">${chip(null, t('everything'), '✨')}${TOPIC_ORDER.filter((x) => cards.some((c) => c.topics.includes(x))).map((x) => chip(x, t('topic.' + x), TOPIC_ICON[x])).join('')}</div>
+      <div class="tiles">${list.map((c) => tile(c)).join('')}</div>
     </div></section>`;
 }
 
@@ -386,6 +464,7 @@ function render() {
     case 'reveal': html = revealView(card); break;
     case 'finish': html = finishView(card); break;
     case 'topic': html = topicView(); break;
+    case 'all': html = allView(); break;
     case 'settings': html = settingsView(); break;
     case 'error': html = errorView(); break;
     default: html = homeView();
@@ -413,15 +492,19 @@ function goHome() {
 }
 
 // Download narration for today's cards and favorites in the background, so they work offline.
+let prefetchRun = 0;
 function prefetchAudio() {
   if (!navigator.onLine) return;
-  const ids = new Set([...profile.daily.picks, ...cards.filter((c) => cardState(profile, c.id).saved).map((c) => c.id)]);
-  const urls = new Set(Object.values(bundle.uiAudio || {}).map((a) => a[H()]).filter(Boolean));
-  ids.forEach((id) => Object.values(byId(id)?.audio || {}).forEach((a) => a[H()] && urls.add(a[H()])));
-  let i = 0;
+  const run = ++prefetchRun;
+  const lang = H();
+  const first = new Set(profile.daily.picks);
+  const ordered = [...cards.filter((c) => first.has(c.id)), ...cards.filter((c) => !first.has(c.id))];
+  const urls = new Set(Object.values(bundle.uiAudio || {}).map((a) => a[lang]).filter(Boolean));
+  ordered.forEach((c) => Object.values(c.audio || {}).forEach((a) => a[lang] && urls.add(a[lang])));
   const list = [...urls];
-  const next = () => { if (i < list.length) fetch(list[i++]).catch(() => {}).finally(next); };
-  for (let k = 0; k < 3; k++) next();
+  let i = 0;
+  const next = () => { if (run === prefetchRun && i < list.length) fetch(list[i++]).catch(() => {}).finally(next); };
+  for (let k = 0; k < 2; k++) next();
 }
 
 // ---------- events ----------
@@ -436,6 +519,8 @@ $app.addEventListener('click', (e) => {
     case 'home': goHome(); break;
     case 'open': openCard(b.dataset.id); break;
     case 'topic': go({ name: 'topic', topic: b.dataset.t }); break;
+    case 'all': go({ name: 'all' }); break;
+    case 'filter': view.filter = b.dataset.t || null; render(); break;
     case 'settings': view = { name: 'settings', back: view }; resetArmed = false; render(); break;
     case 'closeSettings': { const back = view.back || { name: 'home' }; view = back; render(); break; }
     case 'age': profile.settings.age = Number(b.dataset.a) || null; profile.daily.date = null; ensureDaily(profile, cards); save(); render(); break;
@@ -560,7 +645,7 @@ async function boot() {
   ensureDaily(profile, cards, lisbonDate());
   save();
   const waiting = waitingToday(profile);
-  view = waiting.length ? { name: 'hook', id: waiting[0] } : { name: 'home' };
+  view = waiting.length && !profile.daily.started.length ? { name: 'hook', id: waiting[0] } : { name: 'home' };
   render();
   setTimeout(prefetchAudio, 1500);
   try { speechSynthesis.getVoices(); } catch { /* warm up voice list */ }

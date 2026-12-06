@@ -256,3 +256,27 @@ html[lang="he"] .instr, html[lang="he"] .lead, html[lang="he"] .hintbox p, html[
 .ages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
 .ages button { min-height: 60px; border-radius: 18px; background: var(--card); border: 4px solid var(--line); font-weight: 900; font-size: 20px; }
 .ages button.sel { border-color: var(--ink); background: var(--yellow); }
+
+/* ---------- home page ---------- */
+.homebtn svg { width: 30px; height: 30px; }
+.topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.ttile { min-height: 128px; border-radius: 26px; background: color-mix(in srgb, var(--tc) 14%, white); border: 3px solid color-mix(in srgb, var(--tc) 35%, white); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 10px; }
+.ttile .ti { font-size: 50px; line-height: 1.1; }
+.ttile .tn { font-weight: 900; font-size: 19px; color: var(--ink); text-align: center; }
+.ttile .tc { font-weight: 800; font-size: 14px; color: var(--muted); }
+.tile { position: relative; }
+.tile .tb { position: absolute; top: 8px; inset-inline-start: 8px; min-width: 34px; height: 34px; padding: 0 10px; border-radius: 17px; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 16px; background: #fff; box-shadow: 0 2px 6px #0002; }
+.tile .tb.done { background: #1FAA59; color: #fff; }
+.tile .tb.new { background: var(--yellow); }
+.tile .tb.go { background: var(--accent); color: #fff; }
+.tile .tb.fav { inset-inline-start: auto; inset-inline-end: 8px; }
+.tile.st-locked { opacity: .5; }
+.tile.st-done .thumb { filter: saturate(.75); }
+.tiles.big .tile .tt { font-size: 22px; }
+.allbtn { margin-top: 8px; min-height: 76px; border-radius: 26px; background: var(--ink); color: #fff; font-weight: 900; font-size: 22px; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.allbtn span { background: var(--yellow); color: var(--ink); border-radius: 16px; padding: 2px 12px; font-size: 18px; }
+.chips.scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+.chip.sel { border-color: var(--ink); background: var(--yellow); }
+.chip { flex: none; }
+.spk.loading { animation: spkload 1s ease-in-out infinite; }
+@keyframes spkload { 50% { opacity: .45; transform: scale(.94); } }

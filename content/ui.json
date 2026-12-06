@@ -138,9 +138,9 @@
     "he": "עוד כזה"
   },
   "home": {
-    "en": "All discoveries",
-    "pt": "Todas as descobertas",
-    "he": "כל התגליות"
+    "en": "Home",
+    "pt": "Início",
+    "he": "בית"
   },
   "leftToday": {
     "en": "{n} new today",
@@ -309,5 +309,25 @@
     "en": "Age on this tablet",
     "pt": "Idade neste tablet",
     "he": "גיל בטאבלט הזה"
+  },
+  "today": {
+    "en": "Today's discoveries",
+    "pt": "As descobertas de hoje",
+    "he": "התגליות של היום"
+  },
+  "allDiscoveries": {
+    "en": "All discoveries",
+    "pt": "Todas as descobertas",
+    "he": "כל התגליות"
+  },
+  "everything": {
+    "en": "Everything",
+    "pt": "Tudo",
+    "he": "הכול"
+  },
+  "newTag": {
+    "en": "New",
+    "pt": "Nova",
+    "he": "חדש"
   }
 }
