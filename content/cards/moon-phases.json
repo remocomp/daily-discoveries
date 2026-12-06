@@ -1,0 +1,285 @@
+{
+  "id": "moon-phases",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#5C6BC0",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌑",
+          "x": 70,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌒",
+          "x": 140,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌓",
+          "x": 210,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌔",
+          "x": 280,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌕",
+          "x": 350,
+          "y": 130,
+          "s": 50
+        }
+      ],
+      "shapes": [],
+      "bg": "#1A237E"
+    }
+  },
+  "title": {
+    "en": "Make the Moon change shape",
+    "pt": "Faz a Lua mudar de forma",
+    "he": "לגרום לירח לשנות צורה"
+  },
+  "hook": {
+    "en": "Why does the Moon look like a banana some nights and a ball on others?",
+    "pt": "Porque é que a Lua parece uma banana nalgumas noites e uma bola noutras?",
+    "he": "למה הירח נראה כמו בננה בחלק מהלילות וכמו כדור בלילות אחרים?"
+  },
+  "materials": [
+    {
+      "icon": "ball",
+      "name": {
+        "en": "A ball or an orange",
+        "pt": "Uma bola ou uma laranja",
+        "he": "כדור או תפוז"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "A lamp, in a dark room",
+        "pt": "Um candeeiro, num quarto escuro",
+        "he": "מנורה, בחדר חשוך"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "💡",
+              "x": 70,
+              "y": 130,
+              "s": 70
+            },
+            {
+              "e": "🧍",
+              "x": 260,
+              "y": 140,
+              "s": 90
+            },
+            {
+              "e": "🍊",
+              "x": 300,
+              "y": 70,
+              "s": 44
+            }
+          ],
+          "shapes": [],
+          "bg": "#263238"
+        }
+      },
+      "say": {
+        "en": "In a dark room, turn on one lamp. The lamp is the Sun, your head is the Earth, and the ball is the Moon. Hold the ball at arm's length, a bit above your head.",
+        "pt": "Num quarto escuro, acende um candeeiro. O candeeiro é o Sol, a tua cabeça é a Terra e a bola é a Lua. Segura a bola com o braço esticado, um pouco acima da cabeça.",
+        "he": "בחדר חשוך, הדליקו מנורה אחת. המנורה היא השמש, הראש שלכם הוא כדור הארץ, והכדור הוא הירח. החזיקו את הכדור ביד מתוחה, קצת מעל הראש."
+      },
+      "hint": {
+        "en": "Take the shade off the lamp if you can, so it shines all around.",
+        "pt": "Se der, tira o abajur do candeeiro, para iluminar para todos os lados.",
+        "he": "אם אפשר, הורידו את האהיל מהמנורה כדי שתאיר לכל הכיוונים."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "💡",
+              "x": 60,
+              "y": 130,
+              "s": 60
+            },
+            {
+              "e": "🧍",
+              "x": 230,
+              "y": 140,
+              "s": 70
+            },
+            {
+              "e": "🌓",
+              "x": 330,
+              "y": 130,
+              "s": 50,
+              "a": "spin"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "circle",
+              "x": 230,
+              "y": 135,
+              "r": 90,
+              "f": "none",
+              "s": "#90A4AE",
+              "sw": 3
+            }
+          ],
+          "bg": "#263238"
+        }
+      },
+      "say": {
+        "en": "Turn slowly around on the spot, always looking at the ball. Watch the lit part of the ball. What shapes do you see?",
+        "pt": "Roda devagar no mesmo sítio, sempre a olhar para a bola. Repara na parte iluminada da bola. Que formas vês?",
+        "he": "הסתובבו לאט במקום, כל הזמן עם המבט על הכדור. שימו לב לחלק המואר של הכדור. איזה צורות אתם רואים?"
+      },
+      "hint": {
+        "en": "Don't let your head block the light when the ball is behind you. Hold it a bit higher.",
+        "pt": "Não deixes a cabeça tapar a luz quando a bola está atrás de ti. Segura-a um pouco mais alto.",
+        "he": "אל תתנו לראש להסתיר את האור כשהכדור מאחוריכם. החזיקו אותו קצת יותר גבוה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌑",
+          "x": 70,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌒",
+          "x": 140,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌓",
+          "x": 210,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌔",
+          "x": 280,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🌕",
+          "x": 350,
+          "y": 130,
+          "s": 50
+        }
+      ],
+      "shapes": [],
+      "bg": "#1A237E"
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "☀️",
+            "x": 40,
+            "y": 130,
+            "s": 50
+          },
+          {
+            "e": "🌍",
+            "x": 230,
+            "y": 130,
+            "s": 60
+          },
+          {
+            "e": "🌕",
+            "x": 360,
+            "y": 130,
+            "s": 40
+          },
+          {
+            "e": "🌑",
+            "x": 120,
+            "y": 130,
+            "s": 40
+          },
+          {
+            "e": "🌓",
+            "x": 230,
+            "y": 40,
+            "s": 40
+          },
+          {
+            "e": "🌓",
+            "x": 230,
+            "y": 220,
+            "s": 40
+          }
+        ],
+        "shapes": [],
+        "bg": "#1A237E"
+      }
+    },
+    "say": {
+      "en": "You saw a thin crescent, a half, and a full ball! Half of the Moon is always lit by the Sun, like half of your ball was lit by the lamp. As the Moon travels around the Earth in about a month, we see different amounts of its lit half. The Moon doesn't change shape at all. Only our view of it changes.",
+      "pt": "Viste um quarto crescente fininho, uma metade e uma bola cheia! Metade da Lua está sempre iluminada pelo Sol, tal como metade da bola estava iluminada pelo candeeiro. Enquanto a Lua dá a volta à Terra, em cerca de um mês, vemos partes diferentes da metade iluminada. A Lua não muda de forma nenhuma. Só muda a maneira como a vemos.",
+      "he": "ראיתם סהר דק, חצי, וכדור מלא! חצי מהירח תמיד מואר בשמש, כמו שחצי מהכדור היה מואר במנורה. בזמן שהירח מקיף את כדור הארץ, בערך במשך חודש, אנחנו רואים חלקים שונים מהחצי המואר. הירח בכלל לא משנה צורה. רק המבט שלנו עליו משתנה."
+    }
+  },
+  "share": {
+    "en": "Look at the Moon tonight and draw its shape. Check again in a week. How did it change?",
+    "pt": "Olha para a Lua hoje à noite e desenha a forma dela. Olha outra vez daqui a uma semana. Como mudou?",
+    "he": "הסתכלו על הירח הלילה וציירו את הצורה שלו. תבדקו שוב בעוד שבוע. איך הוא השתנה?"
+  },
+  "related": [
+    "moon-chair",
+    "moon-footprints"
+  ],
+  "source": {
+    "title": "Wikipedia: Lunar phase",
+    "url": "https://en.wikipedia.org/wiki/Lunar_phase",
+    "note": "The Moon's phases come from seeing different portions of its sunlit half as it orbits Earth over about a month."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

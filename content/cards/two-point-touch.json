@@ -1,0 +1,283 @@
+{
+  "id": "two-point-touch",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#D81B60",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "✏️",
+          "x": 150,
+          "y": 110,
+          "s": 70,
+          "r": 160
+        },
+        {
+          "e": "✏️",
+          "x": 230,
+          "y": 110,
+          "s": 70,
+          "r": 200
+        },
+        {
+          "e": "☝️",
+          "x": 190,
+          "y": 200,
+          "s": 70
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 320,
+          "y": 60,
+          "t": "1? 2?",
+          "size": 32,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "One point or two?",
+    "pt": "Um ponto ou dois?",
+    "he": "נקודה אחת או שתיים?"
+  },
+  "hook": {
+    "en": "Can your skin tell if it's touched by one pencil or two?",
+    "pt": "A tua pele consegue saber se lhe tocam com um lápis ou com dois?",
+    "he": "העור שלכם יודע להבדיל אם נוגעים בו עם עיפרון אחד או שניים?"
+  },
+  "materials": [
+    {
+      "icon": "pencil",
+      "name": {
+        "en": "Two pencils",
+        "pt": "Dois lápis",
+        "he": "שני עפרונות"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "Someone to help",
+        "pt": "Alguém para ajudar",
+        "he": "מישהו שיעזור"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✏️",
+              "x": 170,
+              "y": 110,
+              "s": 70,
+              "r": 170
+            },
+            {
+              "e": "✏️",
+              "x": 230,
+              "y": 110,
+              "s": 70,
+              "r": 190
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 185,
+              "y1": 150,
+              "x2": 215,
+              "y2": 150,
+              "s": "#D81B60",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Ask someone to help. Hold two pencils side by side with their tips about a finger apart. You close your eyes.",
+        "pt": "Pede a alguém para ajudar. Segurem dois lápis lado a lado, com as pontas à distância de um dedo. Tu fechas os olhos.",
+        "he": "בקשו ממישהו לעזור. החזיקו שני עפרונות זה ליד זה, עם הקצוות במרחק של אצבע אחת. אתם עוצמים עיניים."
+      },
+      "hint": {
+        "en": "Touch gently with the blunt end, never press hard.",
+        "pt": "Toquem devagar, com a ponta romba, nunca com força.",
+        "he": "געו בעדינות עם הצד הלא חד, אף פעם לא חזק."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "☝️",
+              "x": 120,
+              "y": 130,
+              "s": 90
+            },
+            {
+              "e": "🦵",
+              "x": 280,
+              "y": 130,
+              "s": 90
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Your helper gently touches your fingertip with one or both pencils, and you say: one or two? Then they try the back of your leg or your back.",
+        "pt": "Quem ajuda toca devagar na ponta do teu dedo com um ou com os dois lápis, e tu dizes: um ou dois? Depois experimentam na parte de trás da perna ou nas costas.",
+        "he": "מי שעוזר נוגע בעדינות בקצה האצבע שלכם עם עיפרון אחד או עם שניהם, ואתם אומרים: אחד או שניים? אחר כך מנסים על גב הרגל או על הגב."
+      },
+      "hint": {
+        "en": "Mix it up: sometimes one, sometimes two.",
+        "pt": "Vão trocando: às vezes um, às vezes dois.",
+        "he": "תחליפו: לפעמים אחד, לפעמים שניים."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "☝️",
+          "x": 120,
+          "y": 130,
+          "s": 100
+        },
+        {
+          "e": "🧍",
+          "x": 290,
+          "y": 130,
+          "s": 120
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 118,
+          "y": 85,
+          "r": 6,
+          "f": "#D81B60"
+        },
+        {
+          "k": "circle",
+          "x": 130,
+          "y": 85,
+          "r": 6,
+          "f": "#D81B60"
+        },
+        {
+          "k": "circle",
+          "x": 270,
+          "y": 130,
+          "r": 6,
+          "f": "#D81B60"
+        },
+        {
+          "k": "circle",
+          "x": 310,
+          "y": 130,
+          "r": 6,
+          "f": "#D81B60"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "☝️",
+            "x": 120,
+            "y": 130,
+            "s": 100
+          },
+          {
+            "e": "🧍",
+            "x": 290,
+            "y": 130,
+            "s": 120
+          }
+        ],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 118,
+            "y": 85,
+            "r": 6,
+            "f": "#D81B60"
+          },
+          {
+            "k": "circle",
+            "x": 130,
+            "y": 85,
+            "r": 6,
+            "f": "#D81B60"
+          },
+          {
+            "k": "circle",
+            "x": 270,
+            "y": 130,
+            "r": 6,
+            "f": "#D81B60"
+          },
+          {
+            "k": "circle",
+            "x": 310,
+            "y": 130,
+            "r": 6,
+            "f": "#D81B60"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "On your fingertip you could feel two points, but on your back two pencils probably felt like one! Your fingertips are packed with tiny touch sensors, very close together. Your back has far fewer, spread out, so two nearby touches land on the same sensor area and feel like one. That's why we explore things with our fingers, not our elbows.",
+      "pt": "Na ponta do dedo sentiste dois pontos, mas nas costas dois lápis devem ter parecido um só! As pontas dos dedos estão cheias de sensores de toque pequeninos, muito juntos. As costas têm muito menos, espalhados, por isso dois toques perto caem na mesma zona e parecem um só. É por isso que exploramos as coisas com os dedos, e não com os cotovelos.",
+      "he": "בקצה האצבע הרגשתם שתי נקודות, אבל בגב שני עפרונות כנראה הרגישו כמו אחד! קצות האצבעות מלאים בחיישני מגע קטנטנים, צפופים מאוד. בגב יש הרבה פחות, ורחוקים זה מזה, אז שתי נגיעות קרובות נופלות על אותו אזור ומרגישות כמו אחת. בגלל זה אנחנו חוקרים דברים עם האצבעות, ולא עם המרפקים."
+    }
+  },
+  "share": {
+    "en": "Swap places and test your helper. Where on their arm does two become one?",
+    "pt": "Troquem de lugar e testa quem te ajudou. Em que sítio do braço é que dois passam a parecer um?",
+    "he": "תחליפו תפקידים ובדקו את מי שעזר לכם. באיזה מקום ביד שניים מתחילים להרגיש כמו אחד?"
+  },
+  "related": [
+    "no-thumbs",
+    "boss-eye"
+  ],
+  "source": {
+    "title": "Wikipedia: Two-point discrimination",
+    "url": "https://en.wikipedia.org/wiki/Two-point_discrimination",
+    "note": "The ability to tell two nearby touches apart is much finer on the fingertips than on the back."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

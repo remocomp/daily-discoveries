@@ -1,0 +1,197 @@
+{
+  "id": "no-thumbs",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#8D6E63",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👍",
+          "x": 200,
+          "y": 130,
+          "s": 140,
+          "a": "wiggle"
+        },
+        {
+          "e": "🚫",
+          "x": 300,
+          "y": 70,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "A day without thumbs",
+    "pt": "Um dia sem polegares",
+    "he": "יום בלי אגודלים"
+  },
+  "hook": {
+    "en": "How hard is it to do everyday things without your thumbs?",
+    "pt": "Será muito difícil fazer as coisas do dia a dia sem os polegares?",
+    "he": "כמה קשה לעשות דברים רגילים בלי אגודלים?"
+  },
+  "materials": [
+    {
+      "icon": "coins",
+      "name": {
+        "en": "A coin, a pencil and a sock",
+        "pt": "Uma moeda, um lápis e uma meia",
+        "he": "מטבע, עיפרון וגרב"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✊",
+              "x": 200,
+              "y": 130,
+              "s": 130
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 150,
+              "y": 160,
+              "w": 100,
+              "h": 14,
+              "f": "#FFFFFF",
+              "rx": 7,
+              "s": "#BDB2A0",
+              "a": "appear"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Tuck each thumb against your palm, so it can't help. If you like, ask someone to hold them there with a soft hair tie.",
+        "pt": "Encosta cada polegar à palma da mão, para não poder ajudar. Se quiseres, pede a alguém para os prender com um elástico de cabelo macio.",
+        "he": "הצמידו כל אגודל לכף היד, כך שהוא לא יכול לעזור. אם תרצו, בקשו ממישהו להחזיק אותם שם עם גומיית שיער רכה."
+      },
+      "hint": {
+        "en": "Keep it loose and comfortable.",
+        "pt": "Mantém-no solto e confortável.",
+        "he": "שיהיה רפוי ונוח."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪙",
+              "x": 110,
+              "y": 130,
+              "s": 60
+            },
+            {
+              "e": "✏️",
+              "x": 200,
+              "y": 130,
+              "s": 60
+            },
+            {
+              "e": "🧦",
+              "x": 290,
+              "y": 130,
+              "s": 60
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now try: pick up a coin from the table, write your name with a pencil, and put on a sock. How does it go?",
+        "pt": "Agora experimenta: apanha uma moeda da mesa, escreve o teu nome com um lápis e calça uma meia. Como corre?",
+        "he": "עכשיו נסו: הרימו מטבע מהשולחן, כתבו את השם שלכם בעיפרון, ונעלו גרב. איך הולך?"
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👍",
+          "x": 140,
+          "y": 130,
+          "s": 120
+        },
+        {
+          "e": "🦍",
+          "x": 290,
+          "y": 130,
+          "s": 100
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👍",
+            "x": 140,
+            "y": 130,
+            "s": 120
+          },
+          {
+            "e": "🦍",
+            "x": 290,
+            "y": 130,
+            "s": 100
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "Without thumbs, simple things become really hard! Your thumb can turn and touch each of your other fingertips. That lets you pinch, grip a pencil and pick up tiny things. Apes have thumbs that can do some of this, but the human thumb is especially long and strong, and it helped people make tools.",
+      "pt": "Sem polegares, coisas simples ficam muito difíceis! O polegar consegue rodar e tocar na ponta de cada um dos outros dedos. Isso deixa-te beliscar, segurar um lápis e apanhar coisas pequeninas. Os macacos grandes têm polegares que fazem parte disto, mas o polegar humano é especialmente comprido e forte, e ajudou as pessoas a fazer ferramentas.",
+      "he": "בלי אגודלים, דברים פשוטים נהיים ממש קשים! האגודל יכול להסתובב ולגעת בקצה של כל אחת מהאצבעות האחרות. זה מאפשר לצבוט, להחזיק עיפרון ולהרים דברים קטנטנים. לקופי אדם יש אגודלים שיכולים לעשות חלק מזה, אבל האגודל של בני האדם ארוך וחזק במיוחד, והוא עזר לאנשים להכין כלים."
+    }
+  },
+  "share": {
+    "en": "Challenge someone: who can tie a shoelace or open a bottle without thumbs?",
+    "pt": "Desafia alguém: quem consegue apertar um atacador ou abrir uma garrafa sem polegares?",
+    "he": "אתגרו מישהו: מי מצליח לקשור שרוך או לפתוח בקבוק בלי אגודלים?"
+  },
+  "related": [
+    "fingerprint",
+    "two-point-touch"
+  ],
+  "source": {
+    "title": "Wikipedia: Thumb",
+    "url": "https://en.wikipedia.org/wiki/Thumb",
+    "note": "The human thumb is opposable: it can touch the tips of the other fingers, which allows precise gripping."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

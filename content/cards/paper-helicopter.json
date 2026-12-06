@@ -1,0 +1,371 @@
+{
+  "id": "paper-helicopter",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "origami",
+    "space"
+  ],
+  "formats": [
+    "build",
+    "experiment"
+  ],
+  "ages": [
+    7,
+    9
+  ],
+  "accent": "#FF7043",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 185,
+          "y": 120,
+          "w": 30,
+          "h": 110,
+          "f": "#FFCCBC",
+          "rx": 3,
+          "s": "#FF7043"
+        },
+        {
+          "k": "path",
+          "d": "M200 120 L130 60 L145 50 L200 110",
+          "f": "#FFAB91",
+          "s": "#FF7043",
+          "w": 3,
+          "a": "spin"
+        },
+        {
+          "k": "path",
+          "d": "M200 120 L270 60 L255 50 L200 110",
+          "f": "#FFAB91",
+          "s": "#FF7043",
+          "w": 3,
+          "a": "spin"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The spinning paper helicopter",
+    "pt": "O helicóptero de papel que gira",
+    "he": "מסוק הנייר שמסתובב"
+  },
+  "hook": {
+    "en": "Can a strip of paper spin like a helicopter as it falls?",
+    "pt": "Será que uma tira de papel gira como um helicóptero enquanto cai?",
+    "he": "האם רצועת נייר יכולה להסתובב כמו מסוק בזמן שהיא נופלת?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    },
+    {
+      "icon": "scissors",
+      "name": {
+        "en": "Children's scissors",
+        "pt": "Uma tesoura de criança",
+        "he": "מספריים לילדים"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "A paper clip",
+        "pt": "Um clipe",
+        "he": "אטב משרד"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 160,
+              "y": 20,
+              "w": 80,
+              "h": 220,
+              "f": "#FFFFFF",
+              "rx": 3,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "line",
+              "x1": 200,
+              "y1": 20,
+              "x2": 200,
+              "y2": 120,
+              "s": "#E53935",
+              "w": 3,
+              "dash": true
+            },
+            {
+              "k": "line",
+              "x1": 160,
+              "y1": 120,
+              "x2": 240,
+              "y2": 120,
+              "s": "#1D1B2F",
+              "w": 2,
+              "dash": true
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Cut a strip of paper about three fingers wide and as long as the paper. From the top, cut down the middle until you reach halfway. These are the two blades.",
+        "pt": "Corta uma tira de papel com a largura de três dedos e o comprimento da folha. De cima, corta pelo meio até chegares a meio da tira. São as duas pás.",
+        "he": "גזרו רצועת נייר ברוחב של שלוש אצבעות ובאורך של הדף. מלמעלה, גזרו באמצע עד שאתם מגיעים לחצי. אלה שני הלהבים."
+      },
+      "hint": {
+        "en": "Ask a grown-up to help with the cutting if you need.",
+        "pt": "Pede ajuda a um adulto para cortar, se precisares.",
+        "he": "בקשו ממבוגר עזרה בגזירה אם צריך."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 185,
+              "y": 120,
+              "w": 30,
+              "h": 110,
+              "f": "#FFFFFF",
+              "rx": 3,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L130 80 L130 70 L200 110",
+              "f": "#FFCCBC",
+              "s": "#FF7043",
+              "w": 3
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L270 80 L270 70 L200 110",
+              "f": "#FFE0B2",
+              "s": "#FF7043",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Fold one blade forward and the other blade backward, so they make a T shape.",
+        "pt": "Dobra uma pá para a frente e a outra para trás, para fazerem a forma de um T.",
+        "he": "קפלו להב אחד קדימה ואת השני אחורה, כך שהם יוצרים צורה של T."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "📎",
+              "x": 200,
+              "y": 230,
+              "s": 50
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 185,
+              "y": 120,
+              "w": 30,
+              "h": 100,
+              "f": "#FFFFFF",
+              "rx": 3,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L130 80 L130 70 L200 110",
+              "f": "#FFCCBC",
+              "s": "#FF7043",
+              "w": 3
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L270 80 L270 70 L200 110",
+              "f": "#FFE0B2",
+              "s": "#FF7043",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Fold the bottom end up a little and put a paper clip on it, to make it heavier.",
+        "pt": "Dobra um pouco a ponta de baixo para cima e põe-lhe um clipe, para ficar mais pesada.",
+        "he": "קפלו קצת למעלה את הקצה התחתון ושימו עליו אטב, כדי שיהיה כבד יותר."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🙋",
+              "x": 70,
+              "y": 60,
+              "s": 60
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 185,
+              "y": 120,
+              "w": 30,
+              "h": 80,
+              "f": "#FFFFFF",
+              "rx": 3,
+              "s": "#BDB2A0",
+              "a": "slideD"
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L130 80 L130 70 L200 110",
+              "f": "#FFCCBC",
+              "s": "#FF7043",
+              "w": 3,
+              "a": "spin"
+            },
+            {
+              "k": "path",
+              "d": "M200 120 L270 80 L270 70 L200 110",
+              "f": "#FFE0B2",
+              "s": "#FF7043",
+              "w": 3,
+              "a": "spin"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Hold it up high by the bottom end and let go. Watch it fall!",
+        "pt": "Segura-o bem alto pela ponta de baixo e larga-o. Repara como cai!",
+        "he": "החזיקו אותו גבוה בקצה התחתון ושחררו. תראו איך הוא נופל!"
+      },
+      "hint": {
+        "en": "Stand on something safe, like a step, to drop it from higher.",
+        "pt": "Põe-te num sítio seguro, como um degrau, para o largar mais de cima.",
+        "he": "עמדו על משהו בטוח, כמו מדרגה, כדי להפיל אותו מגבוה יותר."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍁",
+          "x": 120,
+          "y": 130,
+          "s": 80,
+          "a": "spin"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "path",
+          "d": "M290 100 L250 70 L260 60 L290 90 L320 60 L330 70 Z",
+          "f": "#FFAB91",
+          "s": "#FF7043",
+          "w": 3,
+          "a": "spin"
+        },
+        {
+          "k": "rect",
+          "x": 282,
+          "y": 100,
+          "w": 16,
+          "h": 70,
+          "f": "#FFCCBC",
+          "rx": 3
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🍁",
+            "x": 120,
+            "y": 130,
+            "s": 80,
+            "a": "spin"
+          }
+        ],
+        "shapes": [
+          {
+            "k": "path",
+            "d": "M290 100 L250 70 L260 60 L290 90 L320 60 L330 70 Z",
+            "f": "#FFAB91",
+            "s": "#FF7043",
+            "w": 3,
+            "a": "spin"
+          },
+          {
+            "k": "rect",
+            "x": 282,
+            "y": 100,
+            "w": 16,
+            "h": 70,
+            "f": "#FFCCBC",
+            "rx": 3
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "It spun all the way down! As it falls, air pushes up against each blade. Because one blade points forward and the other backward, the air pushes them in opposite directions, and that makes the helicopter turn. Spinning also slows its fall. Some tree seeds, like maple seeds, spin down the same way, so the wind can carry them far.",
+      "pt": "Girou até ao chão! Enquanto cai, o ar empurra cada pá para cima. Como uma pá está para a frente e a outra para trás, o ar empurra-as para lados contrários, e isso faz o helicóptero rodar. Rodar também o faz cair mais devagar. Algumas sementes de árvores, como as do ácer, caem a girar da mesma maneira, para o vento as levar para longe.",
+      "he": "הוא הסתובב כל הדרך למטה! בזמן שהוא נופל, האוויר דוחף למעלה כל להב. מכיוון שלהב אחד מופנה קדימה והשני אחורה, האוויר דוחף אותם לכיוונים הפוכים, וזה גורם למסוק להסתובב. הסיבוב גם מאט את הנפילה. יש זרעים של עצים, כמו זרעי אדר, שנופלים מסתובבים באותה דרך, כדי שהרוח תיקח אותם רחוק."
+    }
+  },
+  "share": {
+    "en": "Make two helicopters, one with a paper clip and one with two. Drop them together. Which lands first?",
+    "pt": "Faz dois helicópteros, um com um clipe e outro com dois. Larga-os ao mesmo tempo. Qual chega primeiro ao chão?",
+    "he": "הכינו שני מסוקים, אחד עם אטב אחד ואחד עם שניים. הפילו אותם ביחד. מי נוחת קודם?"
+  },
+  "related": [
+    "paper-plane",
+    "paper-columns"
+  ],
+  "source": {
+    "title": "Science Buddies: Make a Whirlybird from Paper",
+    "url": "https://www.sciencebuddies.org/stem-activities/whirlybird",
+    "note": "A paper whirlybird spins as it falls because of its shape; adding paper clips makes it fall faster."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

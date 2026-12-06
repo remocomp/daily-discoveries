@@ -1,0 +1,248 @@
+{
+  "id": "pitch-stripes",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "football"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#2E7D32",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 260,
+          "f": "#3FA34D",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 260,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 80,
+          "y": 0,
+          "w": 40,
+          "h": 260,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 160,
+          "y": 0,
+          "w": 40,
+          "h": 260,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 240,
+          "y": 0,
+          "w": 40,
+          "h": 260,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 320,
+          "y": 0,
+          "w": 40,
+          "h": 260,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 130,
+          "t": "?",
+          "size": 70,
+          "f": "#FFFFFF"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Why is the pitch striped?",
+    "pt": "Porque é que o relvado tem riscas?",
+    "he": "למה במגרש יש פסים?"
+  },
+  "hook": {
+    "en": "Football pitches have light and dark green stripes. Where do they come from?",
+    "pt": "Os relvados de futebol têm riscas verde-claras e verde-escuras. De onde vêm?",
+    "he": "במגרשי כדורגל יש פסים בירוק בהיר ובירוק כהה. מאיפה הם באים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🎨",
+              "label": {
+                "en": "They are painted",
+                "pt": "São pintadas",
+                "he": "הם צבועים"
+              }
+            },
+            {
+              "e": "🌱",
+              "label": {
+                "en": "Two kinds of grass",
+                "pt": "Dois tipos de relva",
+                "he": "שני סוגים של דשא"
+              }
+            },
+            {
+              "e": "🚜",
+              "label": {
+                "en": "The grass is mowed in different directions",
+                "pt": "A relva é cortada em direções diferentes",
+                "he": "את הדשא כוסחים בכיוונים שונים"
+              }
+            }
+          ],
+          "answer": 2
+        }
+      },
+      "say": {
+        "en": "Why is the pitch striped: is it painted, are there two kinds of grass, or is the grass mowed in different directions?",
+        "pt": "Porque é que o relvado tem riscas: são pintadas, há dois tipos de relva, ou a relva é cortada em direções diferentes?",
+        "he": "למה במגרש יש פסים: הם צבועים, יש שני סוגים של דשא, או שאת הדשא כוסחים בכיוונים שונים?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🚜",
+          "x": 120,
+          "y": 80,
+          "s": 60,
+          "a": "slideR"
+        },
+        {
+          "e": "🚜",
+          "x": 280,
+          "y": 190,
+          "s": 60,
+          "a": "slideL"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 260,
+          "f": "#3FA34D",
+          "rx": 0,
+          "o": 0.4
+        },
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 50,
+          "w": 400,
+          "h": 60,
+          "f": "#5CB85C",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 160,
+          "w": 400,
+          "h": 60,
+          "f": "#2E7D32",
+          "rx": 0
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🎨",
+            "label": {
+              "en": "They are painted",
+              "pt": "São pintadas",
+              "he": "הם צבועים"
+            }
+          },
+          {
+            "e": "🌱",
+            "label": {
+              "en": "Two kinds of grass",
+              "pt": "Dois tipos de relva",
+              "he": "שני סוגים של דשא"
+            }
+          },
+          {
+            "e": "🚜",
+            "label": {
+              "en": "The grass is mowed in different directions",
+              "pt": "A relva é cortada em direções diferentes",
+              "he": "את הדשא כוסחים בכיוונים שונים"
+            }
+          }
+        ],
+        "answer": 2,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "It's all the same grass! The mower has a roller that bends the grass blades the way it's going. Then it turns around and bends the next stripe the other way. Grass bent away from you shines with light and looks pale. Grass bent towards you shows shadowy tips and looks dark. Walk to the other end of the pitch and the stripes swap!",
+      "pt": "É tudo a mesma relva! O corta-relva tem um rolo que dobra as folhas de relva para o lado para onde vai. Depois dá a volta e dobra a risca seguinte para o outro lado. A relva dobrada para longe de ti brilha com a luz e parece clara. A relva dobrada na tua direção mostra as pontas com sombra e parece escura. Vai para o outro lado do campo e as riscas trocam!",
+      "he": "זה כולו אותו דשא! למכסחה יש גלגלת שמכופפת את עלי הדשא לכיוון שבו היא נוסעת. אחר כך היא מסתובבת ומכופפת את הפס הבא לכיוון השני. דשא שמכופף הרחק מכם מחזיר אור ונראה בהיר. דשא שמכופף לכיוונכם מראה קצוות מוצלים ונראה כהה. לכו לצד השני של המגרש והפסים מתחלפים!"
+    }
+  },
+  "share": {
+    "en": "Try it on a lawn or a carpet: brush one strip one way with your hand, and the next strip the other way.",
+    "pt": "Experimenta num relvado ou num tapete: escova uma faixa para um lado com a mão e a faixa ao lado para o outro.",
+    "he": "נסו על מדשאה או על שטיח: הבריש פס אחד ביד לכיוון אחד, ואת הפס שלידו לכיוון השני."
+  },
+  "related": [
+    "ball-bounce",
+    "football-pentagons"
+  ],
+  "source": {
+    "title": "University of Minnesota Turfgrass Science: Light reflection and mowing patterns",
+    "url": "https://turf.umn.edu/light-reflection-and-mowing-patterns",
+    "note": "Mowing stripes come from light reflecting off grass blades bent in different directions, and depend on where the viewer stands."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,302 @@
+{
+  "id": "spoon-bell",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body",
+    "magic"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#6D4C41",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥄",
+          "x": 200,
+          "y": 170,
+          "s": 80,
+          "a": "swing"
+        },
+        {
+          "e": "🔔",
+          "x": 320,
+          "y": 60,
+          "s": 50,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "line",
+          "x1": 150,
+          "y1": 40,
+          "x2": 195,
+          "y2": 130,
+          "s": "#6D4C41",
+          "w": 3
+        },
+        {
+          "k": "line",
+          "x1": 250,
+          "y1": 40,
+          "x2": 205,
+          "y2": 130,
+          "s": "#6D4C41",
+          "w": 3
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "A spoon that sounds like a bell",
+    "pt": "A colher que soa como um sino",
+    "he": "כפית שנשמעת כמו פעמון"
+  },
+  "hook": {
+    "en": "Can an ordinary spoon sound like a church bell, but only for you?",
+    "pt": "Será que uma colher normal pode soar como um sino de igreja, mas só para ti?",
+    "he": "האם כפית רגילה יכולה להישמע כמו פעמון של כנסייה, אבל רק בשבילכם?"
+  },
+  "materials": [
+    {
+      "icon": "spoon",
+      "name": {
+        "en": "A metal spoon",
+        "pt": "Uma colher de metal",
+        "he": "כפית ממתכת"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "A piece of string, as long as your arm",
+        "pt": "Um fio do comprimento do teu braço",
+        "he": "חוט באורך היד שלכם"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥄",
+              "x": 200,
+              "y": 160,
+              "s": 80
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 110,
+              "y1": 60,
+              "x2": 195,
+              "y2": 130,
+              "s": "#6D4C41",
+              "w": 3
+            },
+            {
+              "k": "line",
+              "x1": 290,
+              "y1": 60,
+              "x2": 205,
+              "y2": 130,
+              "s": "#6D4C41",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Tie the middle of the string to the handle of the spoon. Wrap each end of the string around one of your pointing fingers.",
+        "pt": "Ata o meio do fio ao cabo da colher. Enrola cada ponta do fio num dos teus dedos indicadores.",
+        "he": "קשרו את אמצע החוט לידית של הכפית. כרכו כל קצה של החוט סביב אחת האצבעות המורות."
+      },
+      "hint": {
+        "en": "Ask for help with the knot if you need it.",
+        "pt": "Pede ajuda para o nó se precisares.",
+        "he": "בקשו עזרה עם הקשר אם צריך."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥄",
+              "x": 200,
+              "y": 190,
+              "s": 70,
+              "a": "swing"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 150,
+              "y1": 70,
+              "x2": 195,
+              "y2": 160,
+              "s": "#6D4C41",
+              "w": 3
+            },
+            {
+              "k": "line",
+              "x1": 250,
+              "y1": 70,
+              "x2": 205,
+              "y2": 160,
+              "s": "#6D4C41",
+              "w": 3
+            },
+            {
+              "k": "rect",
+              "x": 60,
+              "y": 215,
+              "w": 280,
+              "h": 14,
+              "f": "#A1887F",
+              "rx": 4
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Let the spoon swing and tap a table. Listen: it's a small clink.",
+        "pt": "Deixa a colher balançar e bater numa mesa. Ouve: é um tlim pequenino.",
+        "he": "תנו לכפית להתנדנד ולהיתקל בשולחן. תקשיבו: זה צלצול קטן."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🙉",
+              "x": 200,
+              "y": 90,
+              "s": 90
+            },
+            {
+              "e": "🥄",
+              "x": 200,
+              "y": 210,
+              "s": 60,
+              "a": "swing"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now press your fingers, with the string, gently against the flaps in front of your ears. Lean over and tap the spoon on the table again. What do you hear?",
+        "pt": "Agora encosta devagar os dedos, com o fio, à pele à frente dos ouvidos. Inclina-te e bate outra vez com a colher na mesa. O que ouves?",
+        "he": "עכשיו הצמידו בעדינות את האצבעות, עם החוט, לסחוס שמול האוזניים. התכופפו ונקשו שוב בכפית על השולחן. מה אתם שומעים?"
+      },
+      "hint": {
+        "en": "Press gently on the outside of your ears. Never push your fingers inside.",
+        "pt": "Encosta devagar por fora dos ouvidos. Nunca enfies os dedos lá dentro.",
+        "he": "הצמידו בעדינות מבחוץ לאוזניים. אף פעם אל תכניסו את האצבעות פנימה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🔔",
+          "x": 200,
+          "y": 120,
+          "s": 120,
+          "a": "wiggle"
+        },
+        {
+          "e": "🥄",
+          "x": 90,
+          "y": 210,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "path",
+          "d": "M110 190 Q150 160 180 175",
+          "f": "none",
+          "s": "#6D4C41",
+          "w": 3,
+          "dash": true
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🔔",
+            "x": 200,
+            "y": 120,
+            "s": 120,
+            "a": "wiggle"
+          },
+          {
+            "e": "🥄",
+            "x": 90,
+            "y": 210,
+            "s": 50
+          }
+        ],
+        "shapes": [
+          {
+            "k": "path",
+            "d": "M110 190 Q150 160 180 175",
+            "f": "none",
+            "s": "#6D4C41",
+            "w": 3,
+            "dash": true
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The little clink turned into a deep bell! When the spoon hits the table, it shakes very fast. Through the air, most of that shaking spreads out and gets lost. The tight string carries the shaking straight to your fingers and into your ears, so you hear much more of it. Sound travels better through solid things than through air.",
+      "pt": "O tlim pequenino transformou-se num sino grave! Quando a colher bate na mesa, treme muito depressa. Pelo ar, a maior parte desse tremor espalha-se e perde-se. O fio esticado leva o tremor diretamente aos dedos e aos ouvidos, por isso ouves muito mais. O som viaja melhor pelas coisas sólidas do que pelo ar.",
+      "he": "הצלצול הקטן הפך לפעמון עמוק! כשהכפית פוגעת בשולחן, היא רועדת מהר מאוד. דרך האוויר, רוב הרעד מתפזר ונעלם. החוט המתוח מעביר את הרעד ישר לאצבעות ולאוזניים, ולכן שומעים הרבה יותר. קול עובר טוב יותר דרך דברים מוצקים מאשר דרך אוויר."
+    }
+  },
+  "share": {
+    "en": "Let someone else try it, while you listen without the string. Can you hear the bell?",
+    "pt": "Deixa outra pessoa experimentar enquanto ouves sem o fio. Consegues ouvir o sino?",
+    "he": "תנו למישהו אחר לנסות בזמן שאתם מקשיבים בלי החוט. אתם שומעים את הפעמון?"
+  },
+  "related": [
+    "silent-space",
+    "two-point-touch"
+  ],
+  "source": {
+    "title": "Science World: Spoons and Strings",
+    "url": "https://www.scienceworld.ca/resource/spoons-strings/",
+    "note": "Sound waves travel faster and better through a solid string than through air, so the spoon sounds like a bell when the string touches your ears."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

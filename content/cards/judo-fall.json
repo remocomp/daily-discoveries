@@ -1,0 +1,312 @@
+{
+  "id": "judo-fall",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "judo",
+    "gymnastics"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#0D47A1",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥋",
+          "x": 200,
+          "y": 110,
+          "s": 100
+        },
+        {
+          "e": "👋",
+          "x": 100,
+          "y": 200,
+          "s": 60,
+          "a": "wiggle"
+        },
+        {
+          "e": "👋",
+          "x": 300,
+          "y": 200,
+          "s": 60,
+          "a": "wiggle",
+          "d": 0.3
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 40,
+          "y": 225,
+          "w": 320,
+          "h": 16,
+          "f": "#90CAF9",
+          "rx": 6
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "How to fall safely",
+    "pt": "Como cair em segurança",
+    "he": "איך ליפול בבטחה"
+  },
+  "hook": {
+    "en": "In judo, you learn to fall before you learn to throw. Why slap the mat?",
+    "pt": "No judo, aprende-se a cair antes de aprender a projetar. Porque é que se bate no tapete?",
+    "he": "בג'ודו לומדים ליפול לפני שלומדים להפיל. למה מכים במזרן?"
+  },
+  "materials": [
+    {
+      "icon": "tape",
+      "name": {
+        "en": "A bed or a soft mat",
+        "pt": "Uma cama ou um tapete macio",
+        "he": "מיטה או מזרן רך"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🛏️",
+              "x": 200,
+              "y": 170,
+              "s": 120
+            },
+            {
+              "e": "😌",
+              "x": 200,
+              "y": 90,
+              "s": 60
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Lie on your back on a bed or a soft mat, with your knees bent. Tuck your chin to your chest, like you're looking at your belt.",
+        "pt": "Deita-te de costas numa cama ou num tapete macio, com os joelhos dobrados. Encosta o queixo ao peito, como se estivesses a olhar para o cinto.",
+        "he": "שכבו על הגב על מיטה או מזרן רך, עם ברכיים כפופות. הצמידו את הסנטר לחזה, כאילו אתם מסתכלים על החגורה."
+      },
+      "hint": {
+        "en": "Keep your chin tucked the whole time, so your head stays safe.",
+        "pt": "Mantém o queixo encostado o tempo todo, para a cabeça ficar protegida.",
+        "he": "השאירו את הסנטר צמוד כל הזמן, כדי שהראש יהיה מוגן."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🙌",
+              "x": 200,
+              "y": 80,
+              "s": 80
+            }
+          ],
+          "shapes": [
+            {
+              "k": "arrow",
+              "x1": 150,
+              "y1": 120,
+              "x2": 90,
+              "y2": 200,
+              "s": "#0D47A1",
+              "w": 5
+            },
+            {
+              "k": "arrow",
+              "x1": 250,
+              "y1": 120,
+              "x2": 310,
+              "y2": 200,
+              "s": "#0D47A1",
+              "w": 5
+            },
+            {
+              "k": "rect",
+              "x": 40,
+              "y": 215,
+              "w": 320,
+              "h": 16,
+              "f": "#90CAF9",
+              "rx": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Lift both arms up, then slap the bed with both arms at once, palms down, arms straight and a little away from your body.",
+        "pt": "Levanta os dois braços e depois bate na cama com os dois ao mesmo tempo, com as palmas para baixo, os braços esticados e um pouco afastados do corpo.",
+        "he": "הרימו את שתי הידיים, ואז הכו במיטה עם שתיהן ביחד, כפות הידיים למטה, ידיים ישרות וקצת רחוקות מהגוף."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧘",
+              "x": 160,
+              "y": 120,
+              "s": 90
+            },
+            {
+              "e": "👋",
+              "x": 280,
+              "y": 200,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 40,
+              "y": 215,
+              "w": 320,
+              "h": 16,
+              "f": "#90CAF9",
+              "rx": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now sit on the bed, chin tucked, and gently roll back. As your back touches, slap with both arms. How does the landing feel?",
+        "pt": "Agora senta-te na cama, com o queixo encostado, e rola devagar para trás. Quando as costas tocarem, bate com os dois braços. Como é a aterragem?",
+        "he": "עכשיו שבו על המיטה, עם הסנטר צמוד, והתגלגלו לאט אחורה. כשהגב נוגע, הכו עם שתי הידיים. איך מרגישה הנחיתה?"
+      },
+      "hint": {
+        "en": "Only on something soft, and only rolling back gently from sitting.",
+        "pt": "Só em cima de algo macio, e só a rolar devagar para trás a partir de sentado.",
+        "he": "רק על משהו רך, ורק בגלגול איטי אחורה מישיבה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥋",
+          "x": 200,
+          "y": 110,
+          "s": 90
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 40,
+          "y": 225,
+          "w": 320,
+          "h": 16,
+          "f": "#90CAF9",
+          "rx": 6
+        },
+        {
+          "k": "arrow",
+          "x1": 120,
+          "y1": 160,
+          "x2": 60,
+          "y2": 215,
+          "s": "#1FAA59",
+          "w": 5
+        },
+        {
+          "k": "arrow",
+          "x1": 280,
+          "y1": 160,
+          "x2": 340,
+          "y2": 215,
+          "s": "#1FAA59",
+          "w": 5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥋",
+            "x": 200,
+            "y": 110,
+            "s": 90
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 40,
+            "y": 225,
+            "w": 320,
+            "h": 16,
+            "f": "#90CAF9",
+            "rx": 6
+          },
+          {
+            "k": "arrow",
+            "x1": 120,
+            "y1": 160,
+            "x2": 60,
+            "y2": 215,
+            "s": "#1FAA59",
+            "w": 5
+          },
+          {
+            "k": "arrow",
+            "x1": 280,
+            "y1": 160,
+            "x2": 340,
+            "y2": 215,
+            "s": "#1FAA59",
+            "w": 5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The slap makes the landing softer! When you fall, all the force has to go somewhere. Slapping with your arms spreads it over a much bigger area, so no single part of your body takes a hard hit. Tucking your chin keeps your head from hitting the mat. In judo this is called ukemi, and good judokas practise it every lesson.",
+      "pt": "A palmada torna a aterragem mais suave! Quando cais, a força toda tem de ir para algum lado. Bater com os braços espalha-a por uma área muito maior, por isso nenhuma parte do corpo leva uma pancada forte. Encostar o queixo evita que a cabeça bata no tapete. No judo isto chama-se ukemi, e os bons judocas treinam-no em todas as aulas.",
+      "he": "המכה ביד מרככת את הנחיתה! כשנופלים, כל הכוח צריך ללכת לאנשהו. המכה בידיים מפזרת אותו על שטח הרבה יותר גדול, כך ששום חלק בגוף לא מקבל מכה חזקה. סנטר צמוד שומר שהראש לא ייפגע במזרן. בג'ודו זה נקרא אוקמי, וג'ודוקאים טובים מתאמנים על זה בכל שיעור."
+    }
+  },
+  "share": {
+    "en": "Show someone in your family the safe fall on a bed, and teach them to tuck their chin.",
+    "pt": "Mostra a alguém da família a queda segura numa cama e ensina-o a encostar o queixo.",
+    "he": "תראו למישהו מהמשפחה את הנפילה הבטוחה על מיטה, ולמדו אותו להצמיד את הסנטר."
+  },
+  "related": [
+    "judo-bow",
+    "strong-stance"
+  ],
+  "source": {
+    "title": "Wikipedia: Ukemi",
+    "url": "https://en.wikipedia.org/wiki/Ukemi",
+    "note": "Ukemi is the art of falling safely in martial arts such as judo; slapping the mat spreads the impact."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,296 @@
+{
+  "id": "dancing-raisins",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "cooking",
+    "magic"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#8E24AA",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 140,
+          "s": 150
+        },
+        {
+          "e": "🍇",
+          "x": 190,
+          "y": 120,
+          "s": 30,
+          "a": "slideU"
+        },
+        {
+          "e": "🍇",
+          "x": 215,
+          "y": 170,
+          "s": 30,
+          "a": "slideU",
+          "d": 1
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Dancing raisins",
+    "pt": "As passas que dançam",
+    "he": "צימוקים רוקדים"
+  },
+  "hook": {
+    "en": "Can raisins dance up and down in a glass, all by themselves?",
+    "pt": "Será que as passas conseguem dançar para cima e para baixo num copo, sozinhas?",
+    "he": "האם צימוקים יכולים לרקוד למעלה ולמטה בכוס, לבד?"
+  },
+  "materials": [
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A tall glass",
+        "pt": "Um copo alto",
+        "he": "כוס גבוהה"
+      }
+    },
+    {
+      "icon": "water",
+      "name": {
+        "en": "Fizzy water, just opened",
+        "pt": "Água com gás, acabada de abrir",
+        "he": "מים מוגזים, פתוחים עכשיו"
+      }
+    },
+    {
+      "icon": "fruit",
+      "name": {
+        "en": "A few raisins",
+        "pt": "Algumas passas",
+        "he": "כמה צימוקים"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 140,
+              "s": 150
+            },
+            {
+              "e": "🫧",
+              "x": 200,
+              "y": 90,
+              "s": 50,
+              "a": "slideU"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Pour fizzy water into a tall glass, just opened, so it's full of bubbles.",
+        "pt": "Deita água com gás acabada de abrir num copo alto, para estar cheia de bolhas.",
+        "he": "שפכו מים מוגזים, פתוחים עכשיו, לכוס גבוהה, כדי שיהיו מלאים בבועות."
+      },
+      "hint": {
+        "en": "Sparkling water or a clear fizzy drink both work.",
+        "pt": "Funciona com água com gás ou com um refrigerante transparente.",
+        "he": "זה עובד עם מים מוגזים או עם משקה מוגז שקוף."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 140,
+              "s": 150
+            },
+            {
+              "e": "🍇",
+              "x": 200,
+              "y": 200,
+              "s": 30,
+              "a": "drop"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Drop in a few raisins and watch them for a couple of minutes. What do they do?",
+        "pt": "Põe algumas passas e observa-as durante uns minutos. O que fazem?",
+        "he": "הכניסו כמה צימוקים ותסתכלו עליהם כמה דקות. מה הם עושים?"
+      },
+      "hint": {
+        "en": "Be patient: the first dance can take a minute.",
+        "pt": "Tem paciência: a primeira dança pode demorar um minuto.",
+        "he": "סבלנות: הריקוד הראשון יכול לקחת דקה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍇",
+          "x": 160,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "🍇",
+          "x": 240,
+          "y": 70,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 230,
+          "y": 95,
+          "r": 8,
+          "f": "#B3E5FC"
+        },
+        {
+          "k": "circle",
+          "x": 252,
+          "y": 92,
+          "r": 7,
+          "f": "#B3E5FC"
+        },
+        {
+          "k": "circle",
+          "x": 240,
+          "y": 50,
+          "r": 6,
+          "f": "#B3E5FC"
+        },
+        {
+          "k": "arrow",
+          "x1": 160,
+          "y1": 170,
+          "x2": 160,
+          "y2": 110,
+          "s": "#1FAA59",
+          "w": 4
+        },
+        {
+          "k": "arrow",
+          "x1": 240,
+          "y1": 110,
+          "x2": 240,
+          "y2": 170,
+          "s": "#E53935",
+          "w": 4
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🍇",
+            "x": 160,
+            "y": 200,
+            "s": 50
+          },
+          {
+            "e": "🍇",
+            "x": 240,
+            "y": 70,
+            "s": 50
+          }
+        ],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 230,
+            "y": 95,
+            "r": 8,
+            "f": "#B3E5FC"
+          },
+          {
+            "k": "circle",
+            "x": 252,
+            "y": 92,
+            "r": 7,
+            "f": "#B3E5FC"
+          },
+          {
+            "k": "circle",
+            "x": 240,
+            "y": 50,
+            "r": 6,
+            "f": "#B3E5FC"
+          },
+          {
+            "k": "arrow",
+            "x1": 160,
+            "y1": 170,
+            "x2": 160,
+            "y2": 110,
+            "s": "#1FAA59",
+            "w": 4
+          },
+          {
+            "k": "arrow",
+            "x1": 240,
+            "y1": 110,
+            "x2": 240,
+            "y2": 170,
+            "s": "#E53935",
+            "w": 4
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The raisins danced! A raisin is a bit heavier than water, so it sinks. But gas bubbles stick to its wrinkles, like little balloons, and lift it to the top. At the top, the bubbles pop, so the raisin sinks again, and new bubbles start to grow. Up, down, up, down! Scientists have even studied this dance.",
+      "pt": "As passas dançaram! Uma passa é um pouco mais pesada do que a água, por isso vai ao fundo. Mas as bolhas de gás agarram-se às rugas dela, como pequenos balões, e levam-na até cima. Lá em cima, as bolhas rebentam, a passa volta a cair e começam a crescer bolhas novas. Sobe, desce, sobe, desce! Há cientistas que estudaram esta dança.",
+      "he": "הצימוקים רקדו! צימוק קצת יותר כבד ממים, אז הוא שוקע. אבל בועות גז נדבקות לקמטים שלו, כמו בלונים קטנים, ומרימות אותו למעלה. למעלה הבועות מתפוצצות, הצימוק שוקע שוב, ובועות חדשות מתחילות לגדול. למעלה, למטה, למעלה, למטה! יש מדענים שחקרו את הריקוד הזה."
+    }
+  },
+  "share": {
+    "en": "Try other small things, like a piece of pasta or a lentil. Which ones dance?",
+    "pt": "Experimenta outras coisas pequenas, como um bocado de massa ou uma lentilha. Quais dançam?",
+    "he": "נסו דברים קטנים אחרים, כמו חתיכת פסטה או עדשה. מה רוקד?"
+  },
+  "related": [
+    "ice-fishing",
+    "magic-milk"
+  ],
+  "source": {
+    "title": "The Conversation: 'Dancing' raisins",
+    "url": "https://theconversation.com/dancing-raisins-a-simple-kitchen-experiment-reveals-how-objects-can-extract-energy-from-their-environment-and-come-to-life-223255",
+    "note": "Bubbles grow on raisins in sparkling water and lift them to the surface; when the bubbles pop, the raisins sink and the cycle repeats."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

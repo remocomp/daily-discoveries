@@ -1,0 +1,323 @@
+{
+  "id": "ball-bounce",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "football"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#558B2F",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "⚽",
+          "x": 120,
+          "y": 80,
+          "s": 60,
+          "a": "bob"
+        },
+        {
+          "e": "⚽",
+          "x": 280,
+          "y": 140,
+          "s": 60,
+          "a": "bob",
+          "d": 0.5
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 60,
+          "y": 220,
+          "w": 120,
+          "h": 20,
+          "f": "#BDBDBD",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 220,
+          "y": 220,
+          "w": 120,
+          "h": 20,
+          "f": "#8D6E63",
+          "rx": 0
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Which floor makes the ball bounce best?",
+    "pt": "Em que chão é que a bola salta mais?",
+    "he": "על איזו רצפה הכדור קופץ הכי טוב?"
+  },
+  "hook": {
+    "en": "Drop the same ball on different floors. Will it bounce the same?",
+    "pt": "Deixa cair a mesma bola em chãos diferentes. Vai saltar igual?",
+    "he": "הפילו את אותו כדור על רצפות שונות. הוא יקפוץ אותו דבר?"
+  },
+  "materials": [
+    {
+      "icon": "ball",
+      "name": {
+        "en": "A ball",
+        "pt": "Uma bola",
+        "he": "כדור"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "⚽",
+              "x": 200,
+              "y": 60,
+              "s": 60,
+              "a": "slideD"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 260,
+              "y1": 60,
+              "x2": 260,
+              "y2": 220,
+              "s": "#9E9E9E",
+              "w": 3,
+              "dash": true
+            },
+            {
+              "k": "rect",
+              "x": 100,
+              "y": 220,
+              "w": 200,
+              "h": 20,
+              "f": "#BDBDBD",
+              "rx": 0
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Hold the ball at the height of your shoulders and let it drop, without throwing, onto a hard floor like tiles. How high does it bounce back?",
+        "pt": "Segura a bola à altura dos ombros e deixa-a cair, sem atirar, num chão duro como azulejos. Até que altura salta?",
+        "he": "החזיקו את הכדור בגובה הכתפיים ותנו לו ליפול, בלי לזרוק, על רצפה קשה כמו אריחים. לאיזה גובה הוא קופץ בחזרה?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "⚽",
+              "x": 110,
+              "y": 120,
+              "s": 50
+            },
+            {
+              "e": "⚽",
+              "x": 200,
+              "y": 150,
+              "s": 50
+            },
+            {
+              "e": "⚽",
+              "x": 290,
+              "y": 180,
+              "s": 50
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 70,
+              "y": 220,
+              "w": 80,
+              "h": 16,
+              "f": "#BDBDBD",
+              "rx": 0
+            },
+            {
+              "k": "rect",
+              "x": 160,
+              "y": 220,
+              "w": 80,
+              "h": 16,
+              "f": "#B39DDB",
+              "rx": 0
+            },
+            {
+              "k": "rect",
+              "x": 250,
+              "y": 220,
+              "w": 80,
+              "h": 16,
+              "f": "#8BC34A",
+              "rx": 0
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now drop it from the same height onto a carpet, and then onto grass or sand. Which floor gives the highest bounce?",
+        "pt": "Agora deixa-a cair da mesma altura num tapete, e depois na relva ou na areia. Em que chão salta mais alto?",
+        "he": "עכשיו הפילו אותו מאותו גובה על שטיח, ואחר כך על דשא או חול. על איזו רצפה הוא קופץ הכי גבוה?"
+      },
+      "hint": {
+        "en": "Ask someone to watch from the side and compare the heights.",
+        "pt": "Pede a alguém para ver de lado e comparar as alturas.",
+        "he": "בקשו ממישהו להסתכל מהצד ולהשוות את הגבהים."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "⚽",
+          "x": 110,
+          "y": 70,
+          "s": 50
+        },
+        {
+          "e": "⚽",
+          "x": 200,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "⚽",
+          "x": 290,
+          "y": 180,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 70,
+          "y": 220,
+          "w": 80,
+          "h": 16,
+          "f": "#BDBDBD",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 160,
+          "y": 220,
+          "w": 80,
+          "h": 16,
+          "f": "#B39DDB",
+          "rx": 0
+        },
+        {
+          "k": "rect",
+          "x": 250,
+          "y": 220,
+          "w": 80,
+          "h": 16,
+          "f": "#8BC34A",
+          "rx": 0
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "⚽",
+            "x": 110,
+            "y": 70,
+            "s": 50
+          },
+          {
+            "e": "⚽",
+            "x": 200,
+            "y": 130,
+            "s": 50
+          },
+          {
+            "e": "⚽",
+            "x": 290,
+            "y": 180,
+            "s": 50
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 70,
+            "y": 220,
+            "w": 80,
+            "h": 16,
+            "f": "#BDBDBD",
+            "rx": 0
+          },
+          {
+            "k": "rect",
+            "x": 160,
+            "y": 220,
+            "w": 80,
+            "h": 16,
+            "f": "#B39DDB",
+            "rx": 0
+          },
+          {
+            "k": "rect",
+            "x": 250,
+            "y": 220,
+            "w": 80,
+            "h": 16,
+            "f": "#8BC34A",
+            "rx": 0
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The hard floor gave the highest bounce! When the ball hits the floor, it gets squashed a little, then springs back. A hard floor doesn't squash, so the ball gets most of its push back. A soft carpet, grass or sand squashes too, and soaks up some of the push, so the ball bounces lower. That's why a wet, soft pitch makes the ball slow down.",
+      "pt": "O chão duro deu o salto mais alto! Quando a bola bate no chão, fica um bocadinho achatada e depois volta à forma. Um chão duro não se amolga, por isso a bola recebe quase todo o empurrão de volta. Um tapete, a relva ou a areia também se amolgam e ficam com parte do empurrão, por isso a bola salta menos. É por isso que num campo molhado e mole a bola anda mais devagar.",
+      "he": "הרצפה הקשה נתנה את הקפיצה הכי גבוהה! כשהכדור פוגע ברצפה, הוא נמעך קצת ואז קופץ בחזרה. רצפה קשה לא נמעכת, אז הכדור מקבל בחזרה את רוב הדחיפה. שטיח רך, דשא או חול נמעכים גם הם וסופגים חלק מהדחיפה, ולכן הכדור קופץ נמוך יותר. בגלל זה במגרש רטוב ורך הכדור מאט."
+    }
+  },
+  "share": {
+    "en": "Test a different ball too, like a tennis ball. Which bounces best on each floor?",
+    "pt": "Testa também outra bola, como uma de ténis. Qual salta mais em cada chão?",
+    "he": "בדקו גם כדור אחר, כמו כדור טניס. איזה קופץ הכי טוב על כל רצפה?"
+  },
+  "related": [
+    "pitch-stripes",
+    "goal-angle"
+  ],
+  "source": {
+    "title": "Wikipedia: Coefficient of restitution",
+    "url": "https://en.wikipedia.org/wiki/Coefficient_of_restitution",
+    "note": "How high a ball bounces depends on how much energy is kept when it hits a surface; soft surfaces absorb more."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

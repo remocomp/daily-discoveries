@@ -1,0 +1,258 @@
+{
+  "id": "broom-balance",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "gymnastics"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#8D6E63",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "✋",
+          "x": 200,
+          "y": 220,
+          "s": 70
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 194,
+          "y": 20,
+          "w": 12,
+          "h": 170,
+          "f": "#A1887F",
+          "rx": 4,
+          "a": "swing"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Balance a broom on your hand",
+    "pt": "Equilibrar uma vassoura na mão",
+    "he": "לאזן מטאטא על כף היד"
+  },
+  "hook": {
+    "en": "Which is easier to balance on your hand: a pencil or a long broom?",
+    "pt": "O que é mais fácil equilibrar na mão: um lápis ou uma vassoura comprida?",
+    "he": "מה יותר קל לאזן על כף היד: עיפרון או מטאטא ארוך?"
+  },
+  "materials": [
+    {
+      "icon": "pencil",
+      "name": {
+        "en": "A pencil",
+        "pt": "Um lápis",
+        "he": "עיפרון"
+      }
+    },
+    {
+      "icon": "stick",
+      "name": {
+        "en": "A long broom or stick",
+        "pt": "Uma vassoura ou um pau comprido",
+        "he": "מטאטא או מקל ארוך"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✏️",
+              "x": 200,
+              "y": 120,
+              "s": 80,
+              "r": -90
+            },
+            {
+              "e": "✋",
+              "x": 200,
+              "y": 210,
+              "s": 70
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Stand the pencil on its end on your open palm and try to keep it standing up by moving your hand. How long can you keep it up?",
+        "pt": "Põe o lápis de pé na palma da mão aberta e tenta mantê-lo em pé, mexendo a mão. Quanto tempo consegues?",
+        "he": "העמידו את העיפרון על הקצה שלו בכף יד פתוחה ונסו לשמור שיעמוד בעזרת תזוזות של היד. כמה זמן אתם מצליחים?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✋",
+              "x": 200,
+              "y": 220,
+              "s": 70
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 194,
+              "y": 20,
+              "w": 12,
+              "h": 170,
+              "f": "#A1887F",
+              "rx": 4,
+              "a": "swing"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now try a long broom or stick, handle end on your palm, outside or in a big room. Watch the top and move your hand under it. Which is easier?",
+        "pt": "Agora experimenta com uma vassoura ou um pau comprido, com o cabo na palma da mão, lá fora ou numa sala grande. Olha para a ponta de cima e mexe a mão por baixo dela. O que é mais fácil?",
+        "he": "עכשיו נסו עם מטאטא או מקל ארוך, עם המקל על כף היד, בחוץ או בחדר גדול. הסתכלו על הקצה העליון והזיזו את היד מתחתיו. מה יותר קל?"
+      },
+      "hint": {
+        "en": "Keep away from people, lamps and windows.",
+        "pt": "Afasta-te das pessoas, dos candeeiros e das janelas.",
+        "he": "תתרחקו מאנשים, ממנורות ומחלונות."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "✏️",
+          "x": 110,
+          "y": 130,
+          "s": 60,
+          "a": "wiggle"
+        },
+        {
+          "e": "✋",
+          "x": 290,
+          "y": 220,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 284,
+          "y": 40,
+          "w": 12,
+          "h": 150,
+          "f": "#A1887F",
+          "rx": 4,
+          "a": "swing"
+        },
+        {
+          "k": "text",
+          "x": 110,
+          "y": 210,
+          "t": "⚡",
+          "size": 40,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 290,
+          "y": 30,
+          "t": "🐢",
+          "size": 30,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "✏️",
+            "x": 110,
+            "y": 130,
+            "s": 60,
+            "a": "wiggle"
+          },
+          {
+            "e": "✋",
+            "x": 290,
+            "y": 220,
+            "s": 60
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 284,
+            "y": 40,
+            "w": 12,
+            "h": 150,
+            "f": "#A1887F",
+            "rx": 4,
+            "a": "swing"
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 210,
+            "t": "⚡",
+            "size": 40,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 30,
+            "t": "🐢",
+            "size": 30,
+            "f": "#1D1B2F"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The long broom is much easier! A long thing tips over slowly, so you have time to see it lean and move your hand under it. A short pencil falls so fast that you can't react in time. That's why tightrope walkers carry a long pole: it makes everything tip more slowly.",
+      "pt": "A vassoura comprida é muito mais fácil! Uma coisa comprida cai devagar, por isso tens tempo para a ver inclinar e mexer a mão por baixo dela. Um lápis curto cai tão depressa que não consegues reagir a tempo. É por isso que os equilibristas na corda levam uma vara comprida: faz tudo cair mais devagar.",
+      "he": "המטאטא הארוך הרבה יותר קל! דבר ארוך נופל לאט, אז יש זמן לראות אותו נוטה ולהזיז את היד מתחתיו. עיפרון קצר נופל כל כך מהר שאי אפשר להגיב בזמן. בגלל זה הולכי חבל נושאים מוט ארוך: הוא גורם לכל דבר ליפול יותר לאט."
+    }
+  },
+  "share": {
+    "en": "Challenge someone: who can balance the broom the longest?",
+    "pt": "Desafia alguém: quem consegue equilibrar a vassoura durante mais tempo?",
+    "he": "אתגרו מישהו: מי מצליח לאזן את המטאטא הכי הרבה זמן?"
+  },
+  "related": [
+    "one-leg-balance",
+    "spin-spotting"
+  ],
+  "source": {
+    "title": "Exploratorium: Balancing Stick",
+    "url": "https://annex.exploratorium.edu/xref/exhibits/balancing_stick.html",
+    "note": "A stick is easier to balance when its mass is far from the hand, because it rotates more slowly and gives more time to adjust."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

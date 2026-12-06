@@ -1,0 +1,435 @@
+{
+  "id": "oil-fireworks",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "cooking",
+    "magic"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#E91E63",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 40,
+          "w": 120,
+          "h": 200,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#90CAF9",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 40,
+          "w": 120,
+          "h": 40,
+          "f": "#FFF59D",
+          "rx": 14
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 110,
+          "r": 8,
+          "f": "#E53935",
+          "a": "slideD"
+        },
+        {
+          "k": "circle",
+          "x": 210,
+          "y": 100,
+          "r": 8,
+          "f": "#1E88E5",
+          "a": "slideD",
+          "d": 0.6
+        },
+        {
+          "k": "circle",
+          "x": 230,
+          "y": 120,
+          "r": 8,
+          "f": "#43A047",
+          "a": "slideD",
+          "d": 1.2
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Fireworks in a jar",
+    "pt": "Fogo de artifício num frasco",
+    "he": "זיקוקים בצנצנת"
+  },
+  "hook": {
+    "en": "Can you make colorful fireworks inside a jar of water?",
+    "pt": "Consegues fazer fogo de artifício colorido dentro de um frasco de água?",
+    "he": "אפשר לעשות זיקוקים צבעוניים בתוך צנצנת מים?"
+  },
+  "materials": [
+    {
+      "icon": "jar",
+      "name": {
+        "en": "A clear jar of warm water",
+        "pt": "Um frasco transparente com água morna",
+        "he": "צנצנת שקופה עם מים פושרים"
+      }
+    },
+    {
+      "icon": "cream",
+      "name": {
+        "en": "A few spoons of cooking oil",
+        "pt": "Algumas colheres de óleo",
+        "he": "כמה כפות שמן"
+      }
+    },
+    {
+      "icon": "colors",
+      "name": {
+        "en": "Food coloring",
+        "pt": "Corante alimentar",
+        "he": "צבע מאכל"
+      }
+    },
+    {
+      "icon": "spoon",
+      "name": {
+        "en": "A small bowl and a fork",
+        "pt": "Uma tigela pequena e um garfo",
+        "he": "קערה קטנה ומזלג"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 150,
+              "w": 180,
+              "h": 70,
+              "f": "#FFF59D",
+              "rx": 30,
+              "s": "#FBC02D",
+              "sw": 4
+            },
+            {
+              "k": "circle",
+              "x": 170,
+              "y": 180,
+              "r": 9,
+              "f": "#E53935"
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 175,
+              "r": 9,
+              "f": "#1E88E5"
+            },
+            {
+              "k": "circle",
+              "x": 230,
+              "y": 185,
+              "r": 9,
+              "f": "#43A047"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put a few spoons of oil in a small bowl. Add a few drops of food coloring in different colors.",
+        "pt": "Põe algumas colheres de óleo numa tigela pequena. Junta algumas gotas de corante, de cores diferentes.",
+        "he": "שימו כמה כפות שמן בקערה קטנה. הוסיפו כמה טיפות של צבע מאכל בצבעים שונים."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🍴",
+              "x": 280,
+              "y": 90,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 150,
+              "w": 180,
+              "h": 70,
+              "f": "#FFF59D",
+              "rx": 30,
+              "s": "#FBC02D",
+              "sw": 4
+            },
+            {
+              "k": "circle",
+              "x": 160,
+              "y": 180,
+              "r": 5,
+              "f": "#E53935"
+            },
+            {
+              "k": "circle",
+              "x": 180,
+              "y": 170,
+              "r": 5,
+              "f": "#E53935"
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 185,
+              "r": 5,
+              "f": "#1E88E5"
+            },
+            {
+              "k": "circle",
+              "x": 220,
+              "y": 172,
+              "r": 5,
+              "f": "#1E88E5"
+            },
+            {
+              "k": "circle",
+              "x": 240,
+              "y": 182,
+              "r": 5,
+              "f": "#43A047"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Gently stir with a fork to break the colored drops into smaller ones.",
+        "pt": "Mexe devagar com um garfo para partir as gotas de cor em gotas mais pequenas.",
+        "he": "ערבבו בעדינות עם מזלג כדי לפרק את טיפות הצבע לטיפות קטנות יותר."
+      },
+      "hint": {
+        "en": "The colored drops stay as little balls in the oil. That's what you want.",
+        "pt": "As gotas de cor ficam como bolinhas no óleo. É mesmo isso que queres.",
+        "he": "טיפות הצבע נשארות כמו כדורים קטנים בשמן. זה בדיוק מה שצריך."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 140,
+              "y": 40,
+              "w": 120,
+              "h": 200,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#90CAF9",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 140,
+              "y": 40,
+              "w": 120,
+              "h": 40,
+              "f": "#FFF59D",
+              "rx": 14
+            },
+            {
+              "k": "circle",
+              "x": 170,
+              "y": 70,
+              "r": 7,
+              "f": "#E53935",
+              "a": "slideD"
+            },
+            {
+              "k": "circle",
+              "x": 210,
+              "y": 70,
+              "r": 7,
+              "f": "#1E88E5",
+              "a": "slideD",
+              "d": 0.6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Pour the oil gently into the jar of warm water. Wait and watch. What happens to the colors?",
+        "pt": "Deita o óleo com cuidado no frasco de água morna. Espera e observa. O que acontece às cores?",
+        "he": "שפכו את השמן בעדינות לצנצנת עם המים הפושרים. חכו ותסתכלו. מה קורה לצבעים?"
+      },
+      "hint": {
+        "en": "Give it a minute: the drops fall one by one.",
+        "pt": "Dá-lhe um minuto: as gotas caem uma a uma.",
+        "he": "תנו לזה דקה: הטיפות נופלות אחת אחת."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 40,
+          "w": 120,
+          "h": 200,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#90CAF9",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 40,
+          "w": 120,
+          "h": 40,
+          "f": "#FFF59D",
+          "rx": 14
+        },
+        {
+          "k": "circle",
+          "x": 170,
+          "y": 150,
+          "r": 22,
+          "f": "#E53935",
+          "a": "grow",
+          "o": 0.5
+        },
+        {
+          "k": "circle",
+          "x": 215,
+          "y": 120,
+          "r": 22,
+          "f": "#1E88E5",
+          "a": "grow",
+          "d": 0.5,
+          "o": 0.5
+        },
+        {
+          "k": "circle",
+          "x": 200,
+          "y": 190,
+          "r": 22,
+          "f": "#43A047",
+          "a": "grow",
+          "d": 1,
+          "o": 0.5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 140,
+            "y": 40,
+            "w": 120,
+            "h": 200,
+            "f": "#E3F2FD",
+            "rx": 14,
+            "s": "#90CAF9",
+            "sw": 4
+          },
+          {
+            "k": "rect",
+            "x": 140,
+            "y": 40,
+            "w": 120,
+            "h": 40,
+            "f": "#FFF59D",
+            "rx": 14
+          },
+          {
+            "k": "circle",
+            "x": 170,
+            "y": 150,
+            "r": 22,
+            "f": "#E53935",
+            "a": "grow",
+            "o": 0.5
+          },
+          {
+            "k": "circle",
+            "x": 215,
+            "y": 120,
+            "r": 22,
+            "f": "#1E88E5",
+            "a": "grow",
+            "d": 0.5,
+            "o": 0.5
+          },
+          {
+            "k": "circle",
+            "x": 200,
+            "y": 190,
+            "r": 22,
+            "f": "#43A047",
+            "a": "grow",
+            "d": 1,
+            "o": 0.5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The colors burst like fireworks! Oil and water never mix, and oil is lighter, so it floats on top. Food coloring is made with water, so it doesn't mix with the oil either. The colored drops are heavier than oil, so they slowly sink through it. When they reach the water, they finally mix, and spread out in bursts of color.",
+      "pt": "As cores rebentaram como fogo de artifício! O óleo e a água nunca se misturam, e o óleo é mais leve, por isso fica a flutuar em cima. O corante é feito com água, por isso também não se mistura com o óleo. As gotas de cor são mais pesadas do que o óleo, por isso descem devagar através dele. Quando chegam à água, finalmente misturam-se e espalham-se em explosões de cor.",
+      "he": "הצבעים התפוצצו כמו זיקוקים! שמן ומים אף פעם לא מתערבבים, והשמן קל יותר, אז הוא צף למעלה. צבע מאכל עשוי ממים, אז גם הוא לא מתערבב עם השמן. טיפות הצבע כבדות יותר מהשמן, אז הן שוקעות דרכו לאט. כשהן מגיעות למים, הן סוף סוף מתערבבות ומתפזרות בפיצוצי צבע."
+    }
+  },
+  "share": {
+    "en": "Make a fireworks show for your family. Which colors do they like best?",
+    "pt": "Faz um espetáculo de fogo de artifício para a família. De que cores gostam mais?",
+    "he": "עשו מופע זיקוקים למשפחה. איזה צבעים הם הכי אוהבים?"
+  },
+  "related": [
+    "magic-milk",
+    "dancing-raisins"
+  ],
+  "source": {
+    "title": "Ontario Science Centre: Make Fireworks in a Jar",
+    "url": "https://ontariosciencecentre.ca/science-at-home/diy-science-fun/make-fireworks-in-a-jar",
+    "note": "Water and oil don't mix; food coloring sinks through the oil and spreads out when it reaches the water."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

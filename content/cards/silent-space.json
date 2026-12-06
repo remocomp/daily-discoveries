@@ -1,0 +1,181 @@
+{
+  "id": "silent-space",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#263238",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🚀",
+          "x": 120,
+          "y": 140,
+          "s": 80
+        },
+        {
+          "e": "💥",
+          "x": 270,
+          "y": 120,
+          "s": 90,
+          "a": "pulse"
+        },
+        {
+          "e": "🤫",
+          "x": 330,
+          "y": 220,
+          "s": 40
+        }
+      ],
+      "shapes": [],
+      "bg": "#0D1B2A"
+    }
+  },
+  "title": {
+    "en": "Is space noisy?",
+    "pt": "O espaço é barulhento?",
+    "he": "יש רעש בחלל?"
+  },
+  "hook": {
+    "en": "If something exploded near you in space, what would you hear?",
+    "pt": "Se alguma coisa explodisse perto de ti no espaço, o que ouvirias?",
+    "he": "אם משהו היה מתפוצץ לידכם בחלל, מה הייתם שומעים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "💥",
+              "label": {
+                "en": "A huge boom",
+                "pt": "Um estrondo enorme",
+                "he": "בום ענק"
+              }
+            },
+            {
+              "e": "🔔",
+              "label": {
+                "en": "A small click",
+                "pt": "Um clique pequenino",
+                "he": "קליק קטן"
+              }
+            },
+            {
+              "e": "🤫",
+              "label": {
+                "en": "Nothing at all",
+                "pt": "Nada",
+                "he": "כלום"
+              }
+            }
+          ],
+          "answer": 2
+        }
+      },
+      "say": {
+        "en": "Two space rocks crash right next to your spaceship window. Outside, in space, what sound reaches you: a huge boom, a small click, or nothing at all?",
+        "pt": "Duas pedras do espaço chocam mesmo ao lado da janela da tua nave. Lá fora, no espaço, que som chega até ti: um estrondo enorme, um clique pequenino, ou nada?",
+        "he": "שתי אבני חלל מתנגשות ממש ליד החלון של החללית שלכם. בחוץ, בחלל, איזה קול מגיע אליכם: בום ענק, קליק קטן, או כלום?"
+      },
+      "hint": {
+        "en": "Think about what carries sound to your ears on Earth.",
+        "pt": "Pensa no que leva o som até aos teus ouvidos na Terra.",
+        "he": "תחשבו מה מעביר את הקול לאוזניים שלכם על כדור הארץ."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "💥",
+          "x": 200,
+          "y": 120,
+          "s": 100
+        },
+        {
+          "e": "🤫",
+          "x": 200,
+          "y": 220,
+          "s": 50
+        }
+      ],
+      "shapes": [],
+      "bg": "#0D1B2A"
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "💥",
+            "label": {
+              "en": "A huge boom",
+              "pt": "Um estrondo enorme",
+              "he": "בום ענק"
+            }
+          },
+          {
+            "e": "🔔",
+            "label": {
+              "en": "A small click",
+              "pt": "Um clique pequenino",
+              "he": "קליק קטן"
+            }
+          },
+          {
+            "e": "🤫",
+            "label": {
+              "en": "Nothing at all",
+              "pt": "Nada",
+              "he": "כלום"
+            }
+          }
+        ],
+        "answer": 2,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Nothing at all! Sound is a shaking that travels from bit to bit through air, water or solid things. Space is almost empty, with nothing to pass the shaking along, so sound can't travel there. In films, space battles are loud, but real space is silent. Astronauts talk to each other by radio.",
+      "pt": "Nada! O som é um tremor que passa de bocadinho em bocadinho pelo ar, pela água ou pelas coisas sólidas. O espaço está quase vazio, sem nada para passar o tremor, por isso o som não consegue viajar. Nos filmes, as batalhas no espaço são barulhentas, mas o espaço a sério é silencioso. Os astronautas falam uns com os outros por rádio.",
+      "he": "כלום! קול הוא רעד שעובר מחלקיק לחלקיק דרך אוויר, מים או דברים מוצקים. החלל כמעט ריק, ואין שם שום דבר שיעביר את הרעד, ולכן קול לא יכול לעבור בו. בסרטים קרבות בחלל רועשים, אבל החלל האמיתי שקט. אסטרונאוטים מדברים זה עם זה ברדיו."
+    }
+  },
+  "share": {
+    "en": "Put your ear on a table and tap it gently with your finger. Is it louder through the table or through the air?",
+    "pt": "Encosta o ouvido a uma mesa e bate-lhe devagar com o dedo. Ouve-se mais alto pela mesa ou pelo ar?",
+    "he": "הצמידו את האוזן לשולחן ונקשו עליו בעדינות עם האצבע. זה נשמע חזק יותר דרך השולחן או דרך האוויר?"
+  },
+  "related": [
+    "spoon-bell",
+    "moon-footprints"
+  ],
+  "source": {
+    "title": "Smithsonian National Air and Space Museum: How does sound travel in space?",
+    "url": "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-space",
+    "note": "Sound does not travel in space, because it needs molecules to travel through and space is a vacuum."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

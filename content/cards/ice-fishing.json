@@ -1,0 +1,275 @@
+{
+  "id": "ice-fishing",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "cooking"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#29B6F6",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧊",
+          "x": 200,
+          "y": 170,
+          "s": 80
+        },
+        {
+          "e": "🎣",
+          "x": 270,
+          "y": 70,
+          "s": 70
+        }
+      ],
+      "shapes": [
+        {
+          "k": "line",
+          "x1": 240,
+          "y1": 80,
+          "x2": 205,
+          "y2": 150,
+          "s": "#5D4037",
+          "w": 3
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Fishing for ice",
+    "pt": "Pescar gelo",
+    "he": "לדוג קוביית קרח"
+  },
+  "hook": {
+    "en": "Can you lift an ice cube out of water with just a piece of string?",
+    "pt": "Consegues tirar um cubo de gelo da água só com um fio?",
+    "he": "אפשר להרים קוביית קרח מהמים רק עם חוט?"
+  },
+  "materials": [
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A glass of water",
+        "pt": "Um copo de água",
+        "he": "כוס מים"
+      }
+    },
+    {
+      "icon": "water",
+      "name": {
+        "en": "Ice cubes",
+        "pt": "Cubos de gelo",
+        "he": "קוביות קרח"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "A piece of string",
+        "pt": "Um bocado de fio",
+        "he": "חתיכת חוט"
+      }
+    },
+    {
+      "icon": "salt",
+      "name": {
+        "en": "Salt",
+        "pt": "Sal",
+        "he": "מלח"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 140,
+              "s": 150
+            },
+            {
+              "e": "🧊",
+              "x": 200,
+              "y": 90,
+              "s": 50
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 140,
+              "y1": 40,
+              "x2": 210,
+              "y2": 90,
+              "s": "#5D4037",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Float an ice cube in a glass of water. Try to lift it out with the string, without tying a knot. Can you?",
+        "pt": "Põe um cubo de gelo a flutuar num copo de água. Tenta tirá-lo com o fio, sem fazer nó. Consegues?",
+        "he": "שימו קוביית קרח לצוף בכוס מים. נסו להוציא אותה עם החוט, בלי לקשור קשר. אתם מצליחים?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧊",
+              "x": 200,
+              "y": 150,
+              "s": 90
+            },
+            {
+              "e": "🧂",
+              "x": 290,
+              "y": 60,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "line",
+              "x1": 110,
+              "y1": 150,
+              "x2": 290,
+              "y2": 150,
+              "s": "#5D4037",
+              "w": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Lay the string across the top of the ice cube. Sprinkle a little salt on the string where it touches the ice.",
+        "pt": "Pousa o fio por cima do cubo de gelo. Polvilha um pouco de sal no fio, onde ele toca no gelo.",
+        "he": "הניחו את החוט על הקוביה. פזרו קצת מלח על החוט במקום שבו הוא נוגע בקרח."
+      }
+    },
+    {
+      "visual": {
+        "t": "i-timer",
+        "params": {
+          "s": 30
+        }
+      },
+      "say": {
+        "en": "Tap start and wait 30 seconds. Then gently lift the string. Did you catch your ice fish?",
+        "pt": "Toca em começar e espera 30 segundos. Depois levanta o fio com cuidado. Pescaste o teu peixe de gelo?",
+        "he": "לחצו על התחלה וחכו 30 שניות. אחר כך הרימו את החוט בעדינות. דגתם את דג הקרח שלכם?"
+      },
+      "hint": {
+        "en": "Use only a little salt. Too much salt and it won't freeze again.",
+        "pt": "Usa só um bocadinho de sal. Com sal a mais, não volta a congelar.",
+        "he": "השתמשו רק בקצת מלח. עם יותר מדי מלח זה לא יקפא שוב."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧊",
+          "x": 200,
+          "y": 170,
+          "s": 80,
+          "a": "slideU"
+        },
+        {
+          "e": "🎣",
+          "x": 270,
+          "y": 50,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "line",
+          "x1": 240,
+          "y1": 60,
+          "x2": 205,
+          "y2": 140,
+          "s": "#5D4037",
+          "w": 3,
+          "a": "slideU"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🧊",
+            "x": 200,
+            "y": 170,
+            "s": 80,
+            "a": "slideU"
+          },
+          {
+            "e": "🎣",
+            "x": 270,
+            "y": 50,
+            "s": 60
+          }
+        ],
+        "shapes": [
+          {
+            "k": "line",
+            "x1": 240,
+            "y1": 60,
+            "x2": 205,
+            "y2": 140,
+            "s": "#5D4037",
+            "w": 3,
+            "a": "slideU"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "You caught it! Salt makes ice melt, so the top of the ice cube melted a little around the string. Melting uses up heat, which makes that spot even colder. The thin salty water around the string soon freezes again, trapping the string inside the ice. That's also why salt is put on icy roads.",
+      "pt": "Pescaste-o! O sal faz o gelo derreter, por isso a parte de cima do cubo derreteu um pouco à volta do fio. Derreter gasta calor, o que deixa aquele sítio ainda mais frio. A pouca água salgada à volta do fio volta logo a congelar e prende o fio dentro do gelo. É também por isso que se põe sal nas estradas com gelo.",
+      "he": "דגתם אותה! מלח גורם לקרח להימס, אז החלק העליון של הקוביה נמס קצת מסביב לחוט. ההמסה משתמשת בחום, וזה מקרר את המקום הזה עוד יותר. המים המלוחים הדקים מסביב לחוט קופאים מהר שוב, ולוכדים את החוט בתוך הקרח. בגלל זה גם מפזרים מלח על כבישים קפואים."
+    }
+  },
+  "share": {
+    "en": "Challenge someone to lift an ice cube with a string. Let them try first, then show them the salt secret.",
+    "pt": "Desafia alguém a levantar um cubo de gelo com um fio. Deixa-o tentar primeiro e depois mostra-lhe o segredo do sal.",
+    "he": "אתגרו מישהו להרים קוביית קרח עם חוט. תנו לו לנסות קודם, ואז תראו לו את סוד המלח."
+  },
+  "related": [
+    "dancing-raisins",
+    "floating-egg"
+  ],
+  "source": {
+    "title": "Simon Fraser University Physics Outreach: Ice Fishing",
+    "url": "https://www.sfu.ca/physics/outreach/activities/activity/ice-fishing.html",
+    "note": "Lay a string on an ice cube, sprinkle salt on it, wait about 30 seconds, and the ice cube can be lifted."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

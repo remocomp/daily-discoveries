@@ -1,0 +1,198 @@
+{
+  "id": "dead-sea",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "world"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#00838F",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌊",
+          "x": 200,
+          "y": 150,
+          "s": 110,
+          "a": "bob"
+        },
+        {
+          "e": "⬇️",
+          "x": 320,
+          "y": 80,
+          "s": 60,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The lowest place on Earth",
+    "pt": "O sítio mais baixo da Terra",
+    "he": "המקום הכי נמוך בעולם"
+  },
+  "hook": {
+    "en": "Where is the lowest place on dry land in the whole world?",
+    "pt": "Onde fica o sítio mais baixo em terra no mundo inteiro?",
+    "he": "איפה נמצא המקום הכי נמוך ביבשה בכל העולם?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🌊",
+              "label": {
+                "en": "The Dead Sea",
+                "pt": "O Mar Morto",
+                "he": "ים המלח"
+              }
+            },
+            {
+              "e": "🌷",
+              "label": {
+                "en": "The Netherlands",
+                "pt": "Os Países Baixos",
+                "he": "הולנד"
+              }
+            },
+            {
+              "e": "🏙️",
+              "label": {
+                "en": "Lisbon",
+                "pt": "Lisboa",
+                "he": "ליסבון"
+              }
+            }
+          ],
+          "answer": 0
+        }
+      },
+      "say": {
+        "en": "Where is the lowest place on dry land: the Dead Sea, the Netherlands, or Lisbon?",
+        "pt": "Onde fica o sítio mais baixo em terra: o Mar Morto, os Países Baixos ou Lisboa?",
+        "he": "איפה נמצא המקום הכי נמוך ביבשה: ים המלח, הולנד או ליסבון?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 20,
+          "y": 60,
+          "w": 360,
+          "h": 6,
+          "f": "#1E88E5",
+          "rx": 0
+        },
+        {
+          "k": "text",
+          "x": 330,
+          "y": 45,
+          "t": "0 m",
+          "size": 22,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "path",
+          "d": "M40 66 L120 66 L180 200 L240 200 L300 66 L380 66",
+          "f": "none",
+          "s": "#8D6E63",
+          "w": 5
+        },
+        {
+          "k": "rect",
+          "x": 180,
+          "y": 185,
+          "w": 60,
+          "h": 15,
+          "f": "#4FC3F7",
+          "rx": 0
+        },
+        {
+          "k": "text",
+          "x": 210,
+          "y": 230,
+          "t": "−430 m",
+          "size": 26,
+          "f": "#00838F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🌊",
+            "label": {
+              "en": "The Dead Sea",
+              "pt": "O Mar Morto",
+              "he": "ים המלח"
+            }
+          },
+          {
+            "e": "🌷",
+            "label": {
+              "en": "The Netherlands",
+              "pt": "Os Países Baixos",
+              "he": "הולנד"
+            }
+          },
+          {
+            "e": "🏙️",
+            "label": {
+              "en": "Lisbon",
+              "pt": "Lisboa",
+              "he": "ליסבון"
+            }
+          }
+        ],
+        "answer": 0,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "The shore of the Dead Sea, between Israel and Jordan, is the lowest dry land on Earth: about 430 metres below the level of the sea. The water is so salty that you can't sink. You float like a cork! Parts of the Netherlands are also below sea level, but only a few metres.",
+      "pt": "A margem do Mar Morto, entre Israel e a Jordânia, é a terra mais baixa do planeta: cerca de 430 metros abaixo do nível do mar. A água é tão salgada que não consegues ir ao fundo. Flutuas como uma rolha! Há partes dos Países Baixos que também ficam abaixo do nível do mar, mas só alguns metros.",
+      "he": "החוף של ים המלח, בין ישראל לירדן, הוא היבשה הכי נמוכה בעולם: בערך 430 מטר מתחת לפני הים. המים מלוחים כל כך שאי אפשר לשקוע. צפים כמו פקק! גם חלקים מהולנד נמצאים מתחת לפני הים, אבל רק כמה מטרים."
+    }
+  },
+  "share": {
+    "en": "Ask someone in your family if they've ever floated in the Dead Sea, and how it felt.",
+    "pt": "Pergunta a alguém da família se já flutuou no Mar Morto e como foi.",
+    "he": "שאלו מישהו מהמשפחה אם הוא פעם צף בים המלח, ואיך זה הרגיש."
+  },
+  "related": [
+    "floating-egg",
+    "highest-portugal"
+  ],
+  "source": {
+    "title": "Wikipedia: Dead Sea",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "note": "The Dead Sea's shore is about 430 metres below sea level, the lowest land elevation on Earth, and its water is very salty."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

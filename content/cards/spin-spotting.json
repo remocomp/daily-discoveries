@@ -1,0 +1,194 @@
+{
+  "id": "spin-spotting",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "gymnastics",
+    "human-body"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#AB47BC",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "💫",
+          "x": 200,
+          "y": 120,
+          "s": 100,
+          "a": "spin"
+        },
+        {
+          "e": "🤸",
+          "x": 320,
+          "y": 190,
+          "s": 60
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Spin without getting dizzy",
+    "pt": "Rodar sem ficar tonto",
+    "he": "להסתובב בלי סחרחורת"
+  },
+  "hook": {
+    "en": "Dancers and gymnasts spin and spin. How do they avoid getting dizzy?",
+    "pt": "Os bailarinos e as ginastas rodam e rodam. Como é que não ficam tontos?",
+    "he": "רקדנים ומתעמלים מסתובבים ומסתובבים. איך הם לא מקבלים סחרחורת?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 200,
+              "y": 140,
+              "s": 100,
+              "a": "spin"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "On a carpet, next to a sofa, turn slowly around on the spot five times, letting your eyes wander. Stop and hold the sofa. Do you feel dizzy?",
+        "pt": "Num tapete, ao lado de um sofá, roda devagar no mesmo sítio cinco vezes, sem olhar para nada em especial. Para e segura-te ao sofá. Sentes-te tonto?",
+        "he": "על שטיח, ליד ספה, הסתובבו לאט במקום חמש פעמים, בלי להסתכל על משהו מיוחד. עצרו ותחזיקו בספה. יש לכם סחרחורת?"
+      },
+      "hint": {
+        "en": "Turn slowly. Wait until the dizziness has gone before the next part.",
+        "pt": "Roda devagar. Espera que a tontura passe antes da parte seguinte.",
+        "he": "הסתובבו לאט. חכו שהסחרחורת תעבור לפני החלק הבא."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧍",
+              "x": 200,
+              "y": 140,
+              "s": 100
+            },
+            {
+              "e": "🎯",
+              "x": 340,
+              "y": 60,
+              "s": 50,
+              "a": "pulse"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "path",
+              "d": "M230 120 L320 70",
+              "f": "none",
+              "s": "#AB47BC",
+              "w": 4,
+              "dash": true
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now pick one spot on the wall. Turn five times again, but keep your eyes on the spot as long as you can, then whip your head round fast to find it again. How do you feel this time?",
+        "pt": "Agora escolhe um ponto na parede. Roda outra vez cinco vezes, mas mantém os olhos no ponto o máximo que conseguires e depois vira a cabeça depressa para o voltares a encontrar. Como te sentes desta vez?",
+        "he": "עכשיו בחרו נקודה אחת על הקיר. הסתובבו שוב חמש פעמים, אבל השאירו את העיניים על הנקודה כמה שיותר זמן, ואז סובבו את הראש מהר כדי למצוא אותה שוב. איך אתם מרגישים הפעם?"
+      },
+      "hint": {
+        "en": "Your head turns last and arrives first.",
+        "pt": "A cabeça é a última a rodar e a primeira a chegar.",
+        "he": "הראש מסתובב אחרון ומגיע ראשון."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👂",
+          "x": 140,
+          "y": 130,
+          "s": 100
+        },
+        {
+          "e": "🌊",
+          "x": 270,
+          "y": 130,
+          "s": 80,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "👂",
+            "x": 140,
+            "y": 130,
+            "s": 100
+          },
+          {
+            "e": "🌊",
+            "x": 270,
+            "y": 130,
+            "s": 80,
+            "a": "wiggle"
+          },
+          {
+            "e": "🎯",
+            "x": 340,
+            "y": 50,
+            "s": 40
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "Spotting makes you much less dizzy! Deep inside each ear there are tiny tubes of liquid that tell your brain when your head is turning. When you spin, the liquid swirls, and it keeps swirling after you stop, so your brain thinks you're still turning. Spotting keeps your head still for most of the turn, and gives your eyes one steady place to hold on to.",
+      "pt": "Fixar um ponto deixa-te muito menos tonto! Bem dentro de cada ouvido há tubinhos com líquido que dizem ao cérebro quando a cabeça está a rodar. Quando rodas, o líquido rodopia e continua a rodopiar depois de parares, por isso o cérebro pensa que ainda estás a rodar. Fixar um ponto mantém a cabeça parada durante quase toda a volta e dá aos olhos um sítio firme onde se agarrarem.",
+      "he": "קיבוע מבט על נקודה מוריד הרבה את הסחרחורת! עמוק בתוך כל אוזן יש צינורות קטנטנים עם נוזל, שמספרים למוח מתי הראש מסתובב. כשמסתובבים, הנוזל מסתחרר וממשיך להסתחרר גם אחרי שעוצרים, אז המוח חושב שאתם עדיין מסתובבים. קיבוע מבט שומר את הראש יציב ברוב הסיבוב, ונותן לעיניים מקום קבוע להיאחז בו."
+    }
+  },
+  "share": {
+    "en": "Teach the trick to someone in your family. Can they turn three times without getting dizzy?",
+    "pt": "Ensina o truque a alguém da família. Consegue rodar três vezes sem ficar tonto?",
+    "he": "למדו את הטריק מישהו מהמשפחה. הוא מצליח להסתובב שלוש פעמים בלי סחרחורת?"
+  },
+  "related": [
+    "one-leg-balance",
+    "broom-balance"
+  ],
+  "source": {
+    "title": "Wikipedia: Vestibular system",
+    "url": "https://en.wikipedia.org/wiki/Vestibular_system",
+    "note": "Fluid in the semicircular canals of the inner ear senses head rotation and keeps moving briefly after spinning stops, causing dizziness."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

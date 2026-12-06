@@ -1,0 +1,192 @@
+{
+  "id": "mars-day",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#D84315",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🔴",
+          "x": 200,
+          "y": 130,
+          "s": 130,
+          "a": "spin"
+        },
+        {
+          "e": "🕐",
+          "x": 330,
+          "y": 60,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "How long is a day on Mars?",
+    "pt": "Quanto tempo dura um dia em Marte?",
+    "he": "כמה זמן נמשך יום על מאדים?"
+  },
+  "hook": {
+    "en": "Mars spins like the Earth does. How long does one day there last?",
+    "pt": "Marte gira tal como a Terra. Quanto tempo dura lá um dia?",
+    "he": "מאדים מסתובב כמו כדור הארץ. כמה זמן נמשך שם יום אחד?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "",
+              "label": {
+                "en": "10 hours",
+                "pt": "10 horas",
+                "he": "10 שעות"
+              },
+              "txt": "10"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "A bit more than 24 hours",
+                "pt": "Um pouco mais de 24 horas",
+                "he": "קצת יותר מ-24 שעות"
+              },
+              "txt": "24½"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "100 hours",
+                "pt": "100 horas",
+                "he": "100 שעות"
+              },
+              "txt": "100"
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "One full spin of Mars, from one sunrise to the next, takes about how long: 10 hours, a bit more than 24 hours, or 100 hours?",
+        "pt": "Uma volta completa de Marte, de um nascer do sol ao seguinte, demora mais ou menos quanto: 10 horas, um pouco mais de 24 horas, ou 100 horas?",
+        "he": "סיבוב שלם של מאדים, מזריחה אחת לזריחה הבאה, לוקח בערך כמה זמן: 10 שעות, קצת יותר מ-24 שעות, או 100 שעות?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌍",
+          "x": 130,
+          "y": 130,
+          "s": 100
+        },
+        {
+          "e": "🔴",
+          "x": 280,
+          "y": 130,
+          "s": 80
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 130,
+          "y": 225,
+          "t": "24 h",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 280,
+          "y": 225,
+          "t": "24 h 37",
+          "size": 28,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🌍",
+            "x": 130,
+            "y": 130,
+            "s": 100
+          },
+          {
+            "e": "🔴",
+            "x": 280,
+            "y": 130,
+            "s": 80
+          }
+        ],
+        "shapes": [
+          {
+            "k": "text",
+            "x": 130,
+            "y": 225,
+            "t": "24 h",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 225,
+            "t": "24 h 37",
+            "size": 28,
+            "f": "#1D1B2F"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "A day on Mars lasts about 24 hours and 37 minutes, almost the same as ours! Scientists call a Mars day a sol. People who drive robots on Mars sometimes live on Mars time, so their day is 37 minutes longer, and every day they start work a bit later than the day before.",
+      "pt": "Um dia em Marte dura cerca de 24 horas e 37 minutos, quase o mesmo que o nosso! Os cientistas chamam sol a um dia de Marte. As pessoas que conduzem robôs em Marte às vezes vivem na hora de Marte, por isso o dia delas tem mais 37 minutos, e todos os dias começam a trabalhar um bocadinho mais tarde do que no dia anterior.",
+      "he": "יום על מאדים נמשך בערך 24 שעות ו-37 דקות, כמעט כמו אצלנו! מדענים קוראים ליום של מאדים סול. אנשים שמפעילים רובוטים על מאדים חיים לפעמים לפי שעון מאדים, אז היום שלהם ארוך יותר ב-37 דקות, וכל יום הם מתחילים לעבוד קצת יותר מאוחר מאשר יום קודם."
+    }
+  },
+  "share": {
+    "en": "Imagine your bedtime was 37 minutes later every night. After a week, how late would it be?",
+    "pt": "Imagina que ias para a cama 37 minutos mais tarde todas as noites. Ao fim de uma semana, a que horas ias para a cama?",
+    "he": "תדמיינו שהייתם הולכים לישון 37 דקות יותר מאוחר כל לילה. אחרי שבוע, באיזו שעה הייתם הולכים לישון?"
+  },
+  "related": [
+    "sun-football",
+    "silent-space"
+  ],
+  "source": {
+    "title": "Wikipedia: Timekeeping on Mars",
+    "url": "https://en.wikipedia.org/wiki/Timekeeping_on_Mars",
+    "note": "A Martian solar day, called a sol, lasts about 24 hours and 39 minutes; the Martian sidereal day is about 24 hours and 37 minutes."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

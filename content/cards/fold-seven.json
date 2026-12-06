@@ -1,0 +1,453 @@
+{
+  "id": "fold-seven",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "mathematics",
+    "origami"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#5E35B1",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "📄",
+          "x": 200,
+          "y": 130,
+          "s": 120
+        },
+        {
+          "e": "❓",
+          "x": 320,
+          "y": 60,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 80,
+          "y": 60,
+          "t": "×2",
+          "size": 40,
+          "f": "#5E35B1"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "How many times can you fold paper?",
+    "pt": "Quantas vezes consegues dobrar um papel?",
+    "he": "כמה פעמים אפשר לקפל דף?"
+  },
+  "hook": {
+    "en": "Can you fold a sheet of paper in half more than seven times?",
+    "pt": "Consegues dobrar uma folha ao meio mais de sete vezes?",
+    "he": "אפשר לקפל דף לחצי יותר משבע פעמים?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "fold",
+        "params": {
+          "shape": [
+            [
+              10,
+              10
+            ],
+            [
+              90,
+              10
+            ],
+            [
+              90,
+              90
+            ],
+            [
+              10,
+              90
+            ]
+          ],
+          "folds": [
+            {
+              "a": [
+                50,
+                0
+              ],
+              "b": [
+                50,
+                100
+              ],
+              "s": 1
+            }
+          ],
+          "color": "#B39DDB"
+        }
+      },
+      "say": {
+        "en": "Fold a sheet of paper in half. Then fold it in half again. Count each fold.",
+        "pt": "Dobra uma folha ao meio. Depois dobra outra vez ao meio. Conta cada dobra.",
+        "he": "קפלו דף לחצי. אחר כך קפלו שוב לחצי. ספרו כל קיפול."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 160,
+              "y": 197,
+              "w": 80,
+              "h": 3,
+              "f": "#B39DDB",
+              "rx": 4,
+              "s": "#5E35B1"
+            },
+            {
+              "k": "text",
+              "x": 200,
+              "y": 60,
+              "t": "1 → 2 → 4 → 8 → 16 → 32 → 64 → 128",
+              "size": 18,
+              "f": "#5E35B1"
+            },
+            {
+              "k": "rect",
+              "x": 110,
+              "y": 228.8,
+              "w": 20,
+              "h": 1.2,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 0.0
+            },
+            {
+              "k": "rect",
+              "x": 140,
+              "y": 227.6,
+              "w": 20,
+              "h": 2.4,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 0.4
+            },
+            {
+              "k": "rect",
+              "x": 170,
+              "y": 225.2,
+              "w": 20,
+              "h": 4.8,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 200,
+              "y": 220.4,
+              "w": 20,
+              "h": 9.6,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 1.2000000000000002
+            },
+            {
+              "k": "rect",
+              "x": 230,
+              "y": 210.8,
+              "w": 20,
+              "h": 19.2,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 1.6
+            },
+            {
+              "k": "rect",
+              "x": 260,
+              "y": 191.6,
+              "w": 20,
+              "h": 38.4,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 2.0
+            },
+            {
+              "k": "rect",
+              "x": 290,
+              "y": 153.2,
+              "w": 20,
+              "h": 76.8,
+              "f": "#B39DDB",
+              "rx": 2,
+              "s": "#5E35B1",
+              "a": "appear",
+              "d": 2.4000000000000004
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Keep folding in half as many times as you can, pressing hard each time. How many folds can you do?",
+        "pt": "Continua a dobrar ao meio quantas vezes conseguires, a carregar bem de cada vez. Quantas dobras consegues fazer?",
+        "he": "המשיכו לקפל לחצי כמה פעמים שאתם יכולים, ולחצו חזק בכל פעם. כמה קיפולים הצלחתם?"
+      },
+      "hint": {
+        "en": "Stand up and lean on the table for the last folds.",
+        "pt": "Põe-te de pé e apoia-te na mesa para as últimas dobras.",
+        "he": "תעמדו ותישענו על השולחן בקיפולים האחרונים."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 110,
+          "y": 228.8,
+          "w": 20,
+          "h": 1.2,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 227.6,
+          "w": 20,
+          "h": 2.4,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 170,
+          "y": 225.2,
+          "w": 20,
+          "h": 4.8,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 200,
+          "y": 220.4,
+          "w": 20,
+          "h": 9.6,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 230,
+          "y": 210.8,
+          "w": 20,
+          "h": 19.2,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 260,
+          "y": 191.6,
+          "w": 20,
+          "h": 38.4,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 290,
+          "y": 153.2,
+          "w": 20,
+          "h": 76.8,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "rect",
+          "x": 320,
+          "y": 76.4,
+          "w": 20,
+          "h": 153.6,
+          "f": "#B39DDB",
+          "rx": 2,
+          "s": "#5E35B1"
+        },
+        {
+          "k": "text",
+          "x": 320,
+          "y": 60,
+          "t": "128",
+          "size": 40,
+          "f": "#5E35B1"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 110,
+            "y": 228.8,
+            "w": 20,
+            "h": 1.2,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 140,
+            "y": 227.6,
+            "w": 20,
+            "h": 2.4,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 170,
+            "y": 225.2,
+            "w": 20,
+            "h": 4.8,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 200,
+            "y": 220.4,
+            "w": 20,
+            "h": 9.6,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 230,
+            "y": 210.8,
+            "w": 20,
+            "h": 19.2,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 260,
+            "y": 191.6,
+            "w": 20,
+            "h": 38.4,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 290,
+            "y": 153.2,
+            "w": 20,
+            "h": 76.8,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "rect",
+            "x": 320,
+            "y": 76.4,
+            "w": 20,
+            "h": 153.6,
+            "f": "#B39DDB",
+            "rx": 2,
+            "s": "#5E35B1"
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 60,
+            "t": "128",
+            "size": 40,
+            "f": "#5E35B1"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Most people get stuck at about seven folds! Each fold doubles the layers: 2, 4, 8, 16, 32, 64, then 128 layers. After seven folds the paper is as thick as a small book, and tiny, so it won't bend any more. A student called Britney Gallivan once folded a very long, thin strip of paper twelve times, by working out the maths first.",
+      "pt": "A maior parte das pessoas fica pelas sete dobras! Cada dobra duplica as camadas: 2, 4, 8, 16, 32, 64 e depois 128 camadas. Depois de sete dobras, o papel fica tão grosso como um livro pequeno, e pequenino, por isso já não dobra mais. Uma estudante chamada Britney Gallivan conseguiu uma vez dobrar doze vezes uma tira de papel muito comprida e fina, depois de fazer primeiro as contas.",
+      "he": "רוב האנשים נתקעים בערך בשבעה קיפולים! כל קיפול מכפיל את השכבות: 2, 4, 8, 16, 32, 64, ואז 128 שכבות. אחרי שבעה קיפולים הדף עבה כמו ספר קטן, וקטנטן, אז הוא כבר לא מתכופף. סטודנטית בשם בריטני גליוון הצליחה פעם לקפל שתים עשרה פעמים רצועת נייר ארוכה ודקה מאוד, אחרי שחישבה קודם את המתמטיקה."
+    }
+  },
+  "share": {
+    "en": "Bet someone they can't fold a sheet in half eight times. Let them try!",
+    "pt": "Aposta com alguém que não consegue dobrar uma folha ao meio oito vezes. Deixa-o tentar!",
+    "he": "תתערבו עם מישהו שהוא לא יצליח לקפל דף לחצי שמונה פעמים. תנו לו לנסות!"
+  },
+  "related": [
+    "magic-square",
+    "paper-plane"
+  ],
+  "source": {
+    "title": "Wikipedia: Mathematics of paper folding",
+    "url": "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding",
+    "note": "Each fold doubles the thickness; Britney Gallivan worked out the limits of folding and folded paper in half twelve times."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

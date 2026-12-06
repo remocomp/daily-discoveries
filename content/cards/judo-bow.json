@@ -1,0 +1,177 @@
+{
+  "id": "judo-bow",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "judo"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#1565C0",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥋",
+          "x": 140,
+          "y": 130,
+          "s": 100
+        },
+        {
+          "e": "🙇",
+          "x": 270,
+          "y": 140,
+          "s": 100
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The first thing in judo",
+    "pt": "A primeira coisa no judo",
+    "he": "הדבר הראשון בג'ודו"
+  },
+  "hook": {
+    "en": "Before judokas step onto the mat or start practising together, what do they do?",
+    "pt": "Antes de os judocas pisarem o tapete ou começarem a treinar juntos, o que fazem?",
+    "he": "לפני שג'ודוקאים עולים על המזרן או מתחילים להתאמן ביחד, מה הם עושים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🙇",
+              "label": {
+                "en": "They bow",
+                "pt": "Fazem uma vénia",
+                "he": "משתחווים"
+              }
+            },
+            {
+              "e": "🤝",
+              "label": {
+                "en": "They shake hands",
+                "pt": "Dão um aperto de mão",
+                "he": "לוחצים ידיים"
+              }
+            },
+            {
+              "e": "👏",
+              "label": {
+                "en": "They clap",
+                "pt": "Batem palmas",
+                "he": "מוחאים כפיים"
+              }
+            }
+          ],
+          "answer": 0
+        }
+      },
+      "say": {
+        "en": "Before stepping onto the mat and before practising with a partner, what do judokas do: bow, shake hands, or clap?",
+        "pt": "Antes de pisarem o tapete e antes de treinarem com um parceiro, o que fazem os judocas: uma vénia, um aperto de mão, ou batem palmas?",
+        "he": "לפני שעולים על המזרן ולפני שמתאמנים עם שותף, מה ג'ודוקאים עושים: משתחווים, לוחצים ידיים, או מוחאים כפיים?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🙇",
+          "x": 130,
+          "y": 140,
+          "s": 100
+        },
+        {
+          "e": "🙇",
+          "x": 270,
+          "y": 140,
+          "s": 100
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 60,
+          "y": 210,
+          "w": 280,
+          "h": 16,
+          "f": "#90CAF9",
+          "rx": 6
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🙇",
+            "label": {
+              "en": "They bow",
+              "pt": "Fazem uma vénia",
+              "he": "משתחווים"
+            }
+          },
+          {
+            "e": "🤝",
+            "label": {
+              "en": "They shake hands",
+              "pt": "Dão um aperto de mão",
+              "he": "לוחצים ידיים"
+            }
+          },
+          {
+            "e": "👏",
+            "label": {
+              "en": "They clap",
+              "pt": "Batem palmas",
+              "he": "מוחאים כפיים"
+            }
+          }
+        ],
+        "answer": 0,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "They bow! In Japanese the bow is called rei. Judokas bow when they step on and off the mat, and to their partner before and after practising. It means: I respect you, and I'll take care of you. Judo was created in Japan, and its name means the gentle way.",
+      "pt": "Fazem uma vénia! Em japonês, a vénia chama-se rei. Os judocas fazem uma vénia quando entram e saem do tapete, e ao parceiro antes e depois de treinarem. Quer dizer: respeito-te e vou ter cuidado contigo. O judo foi criado no Japão e o nome quer dizer o caminho suave.",
+      "he": "משתחווים! ביפנית ההשתחוויה נקראת ריי. ג'ודוקאים משתחווים כשהם עולים על המזרן ויורדים ממנו, ולשותף לפני ואחרי האימון. הפירוש הוא: אני מכבד אותך ואשמור עליך. הג'ודו נוצר ביפן, והשם שלו פירושו הדרך העדינה."
+    }
+  },
+  "share": {
+    "en": "Show someone in your family how to bow, standing with your heels together and your hands on your thighs.",
+    "pt": "Mostra a alguém da família como se faz a vénia, de pé, com os calcanhares juntos e as mãos nas coxas.",
+    "he": "תראו למישהו מהמשפחה איך משתחווים, בעמידה, עם העקבים צמודים והידיים על הירכיים."
+  },
+  "related": [
+    "strong-stance",
+    "judo-fall"
+  ],
+  "source": {
+    "title": "Wikipedia: Judo",
+    "url": "https://en.wikipedia.org/wiki/Judo",
+    "note": "Judo, created in Japan, means 'gentle way'; practitioners bow to show respect."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

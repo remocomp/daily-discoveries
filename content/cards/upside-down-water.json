@@ -1,0 +1,300 @@
+{
+  "id": "upside-down-water",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#039BE5",
+  "priority": 7,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 120,
+          "s": 130,
+          "r": 180
+        },
+        {
+          "e": "💧",
+          "x": 320,
+          "y": 200,
+          "s": 40,
+          "a": "drop"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 195,
+          "w": 120,
+          "h": 10,
+          "f": "#F5D76E",
+          "rx": 3
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Water that won't fall out",
+    "pt": "A água que não cai",
+    "he": "מים שלא נופלים"
+  },
+  "hook": {
+    "en": "Can you turn a full glass of water upside down without spilling it?",
+    "pt": "Consegues virar um copo cheio de água ao contrário sem entornar?",
+    "he": "אפשר להפוך כוס מלאה במים בלי לשפוך?"
+  },
+  "materials": [
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A small glass, full of water",
+        "pt": "Um copo pequeno, cheio de água",
+        "he": "כוס קטנה מלאה במים"
+      }
+    },
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A postcard or piece of thin card",
+        "pt": "Um postal ou um bocado de cartolina fina",
+        "he": "גלויה או חתיכת קרטון דק"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 150,
+              "s": 140
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 130,
+              "y": 70,
+              "w": 140,
+              "h": 10,
+              "f": "#F5D76E",
+              "rx": 3,
+              "a": "drop"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Over a sink or a bath, fill the glass right to the top with water. Put the card flat on top, so it covers the whole opening.",
+        "pt": "Por cima do lava-loiça ou da banheira, enche o copo de água até cima. Pousa o cartão por cima, a tapar a abertura toda.",
+        "he": "מעל הכיור או האמבטיה, מלאו את הכוס במים עד הסוף. הניחו את הקרטון שטוח למעלה, כך שהוא מכסה את כל הפתח."
+      },
+      "hint": {
+        "en": "The fuller the glass, the better it works.",
+        "pt": "Quanto mais cheio estiver o copo, melhor resulta.",
+        "he": "ככל שהכוס מלאה יותר, זה עובד יותר טוב."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 120,
+              "s": 130,
+              "a": "flip"
+            },
+            {
+              "e": "✋",
+              "x": 200,
+              "y": 220,
+              "s": 60
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Hold the card firmly with your flat hand and quickly turn the glass upside down.",
+        "pt": "Segura bem o cartão com a mão aberta e vira o copo ao contrário, depressa.",
+        "he": "החזיקו את הקרטון חזק בכף יד פתוחה, והפכו מהר את הכוס."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥛",
+              "x": 200,
+              "y": 110,
+              "s": 130,
+              "r": 180
+            },
+            {
+              "e": "✋",
+              "x": 300,
+              "y": 220,
+              "s": 60,
+              "a": "slideR"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 140,
+              "y": 180,
+              "w": 120,
+              "h": 10,
+              "f": "#F5D76E",
+              "rx": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Still over the sink, slowly take your hand away from the card. What happens?",
+        "pt": "Ainda por cima do lava-loiça, tira devagar a mão do cartão. O que acontece?",
+        "he": "עדיין מעל הכיור, הורידו לאט את היד מהקרטון. מה קורה?"
+      },
+      "hint": {
+        "en": "Keep the glass straight. If it spills, fill it fuller and try again.",
+        "pt": "Mantém o copo direito. Se entornar, enche-o mais e tenta outra vez.",
+        "he": "החזיקו את הכוס ישר. אם נשפך, מלאו יותר ונסו שוב."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥛",
+          "x": 200,
+          "y": 110,
+          "s": 130,
+          "r": 180
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 140,
+          "y": 180,
+          "w": 120,
+          "h": 10,
+          "f": "#F5D76E",
+          "rx": 3
+        },
+        {
+          "k": "arrow",
+          "x1": 170,
+          "y1": 250,
+          "x2": 170,
+          "y2": 200,
+          "s": "#1FAA59",
+          "w": 5
+        },
+        {
+          "k": "arrow",
+          "x1": 230,
+          "y1": 250,
+          "x2": 230,
+          "y2": 200,
+          "s": "#1FAA59",
+          "w": 5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥛",
+            "x": 200,
+            "y": 110,
+            "s": 130,
+            "r": 180
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 140,
+            "y": 180,
+            "w": 120,
+            "h": 10,
+            "f": "#F5D76E",
+            "rx": 3
+          },
+          {
+            "k": "arrow",
+            "x1": 170,
+            "y1": 250,
+            "x2": 170,
+            "y2": 200,
+            "s": "#1FAA59",
+            "w": 5
+          },
+          {
+            "k": "arrow",
+            "x1": 230,
+            "y1": 250,
+            "x2": 230,
+            "y2": 200,
+            "s": "#1FAA59",
+            "w": 5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The water stayed in! The air all around us is always pushing on everything, from every side, even from below. Under the card, the air pushes up harder than the water pushes down. The water also clings to the card, sealing the edge so no air can sneak in. If air gets in, splash!",
+      "pt": "A água ficou lá dentro! O ar à nossa volta está sempre a empurrar tudo, de todos os lados, até de baixo. Por baixo do cartão, o ar empurra para cima com mais força do que a água empurra para baixo. A água também se agarra ao cartão e fecha a borda, para o ar não entrar. Se entrar ar, splash!",
+      "he": "המים נשארו בפנים! האוויר שמסביבנו דוחף כל הזמן על הכול, מכל הכיוונים, אפילו מלמטה. מתחת לקרטון, האוויר דוחף למעלה חזק יותר ממה שהמים דוחפים למטה. המים גם נצמדים לקרטון וסוגרים את הקצה, כך שאוויר לא יכול להיכנס. אם נכנס אוויר, שפריץ!"
+    }
+  },
+  "share": {
+    "en": "Show someone over the sink and ask them to guess before you let go.",
+    "pt": "Mostra a alguém por cima do lava-loiça e pede-lhe para adivinhar antes de largares.",
+    "he": "תראו למישהו מעל הכיור ובקשו ממנו לנחש לפני שאתם עוזבים."
+  },
+  "related": [
+    "vanishing-coin",
+    "pepper-run"
+  ],
+  "source": {
+    "title": "Questacon: Upside-Down Water",
+    "url": "https://www.questacon.edu.au/learn-and-play/activities/upside-down-water",
+    "note": "Air pressure pushing up on the card is greater than the water pushing down, and surface tension helps keep the seal."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

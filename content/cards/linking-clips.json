@@ -1,0 +1,273 @@
+{
+  "id": "linking-clips",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "magic",
+    "mathematics"
+  ],
+  "formats": [
+    "trick",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#5C6BC0",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "📎",
+          "x": 150,
+          "y": 130,
+          "s": 80,
+          "a": "wiggle"
+        },
+        {
+          "e": "📎",
+          "x": 250,
+          "y": 130,
+          "s": 80,
+          "a": "wiggle",
+          "d": 0.4
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 200,
+          "y": 60,
+          "t": "?",
+          "size": 50,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Paper clips that hold hands",
+    "pt": "Os clipes que dão as mãos",
+    "he": "אטבים שמחזיקים ידיים"
+  },
+  "hook": {
+    "en": "Can two paper clips link together without you touching them?",
+    "pt": "Será que dois clipes se juntam um ao outro sem lhes tocares?",
+    "he": "האם שני אטבי משרד יכולים להתחבר זה לזה בלי שתיגעו בהם?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A long strip of paper",
+        "pt": "Uma tira comprida de papel",
+        "he": "רצועת נייר ארוכה"
+      }
+    },
+    {
+      "icon": "tape",
+      "name": {
+        "en": "Two paper clips",
+        "pt": "Dois clipes",
+        "he": "שני אטבי משרד"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "path",
+              "d": "M60 90 L300 90 L300 120 L100 120 L100 150 L340 150",
+              "f": "none",
+              "s": "#5C6BC0",
+              "w": 10
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Fold a long strip of paper into three, like the letter S: fold one third back, and the other third forward.",
+        "pt": "Dobra uma tira comprida de papel em três, como a letra S: um terço para trás e o outro terço para a frente.",
+        "he": "קפלו רצועת נייר ארוכה לשלושה, כמו האות S: שליש אחד אחורה והשליש השני קדימה."
+      },
+      "hint": {
+        "en": "Look at the strip from above: it should make an S shape.",
+        "pt": "Olha para a tira de cima: deve fazer a forma de um S.",
+        "he": "הסתכלו על הרצועה מלמעלה: היא צריכה ליצור צורה של S."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "📎",
+              "x": 170,
+              "y": 95,
+              "s": 50,
+              "r": 90
+            },
+            {
+              "e": "📎",
+              "x": 230,
+              "y": 125,
+              "s": 50,
+              "r": 90
+            }
+          ],
+          "shapes": [
+            {
+              "k": "path",
+              "d": "M60 90 L300 90 L300 120 L100 120 L100 150 L340 150",
+              "f": "none",
+              "s": "#5C6BC0",
+              "w": 10
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put one paper clip over the first fold, holding two layers together. Put the second clip over the second fold, holding the other two layers.",
+        "pt": "Põe um clipe na primeira dobra, a prender duas camadas. Põe o segundo clipe na segunda dobra, a prender as outras duas camadas.",
+        "he": "שימו אטב אחד על הקיפול הראשון, כך שהוא מחזיק שתי שכבות. שימו את האטב השני על הקיפול השני, כך שהוא מחזיק את שתי השכבות האחרות."
+      },
+      "hint": {
+        "en": "Each clip holds only two layers, not all three.",
+        "pt": "Cada clipe prende só duas camadas, não as três.",
+        "he": "כל אטב מחזיק רק שתי שכבות, לא את שלושתן."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "📎",
+              "x": 200,
+              "y": 70,
+              "s": 50,
+              "a": "drop"
+            },
+            {
+              "e": "📎",
+              "x": 214,
+              "y": 80,
+              "s": 50,
+              "a": "drop",
+              "d": 0.2
+            }
+          ],
+          "shapes": [
+            {
+              "k": "arrow",
+              "x1": 150,
+              "y1": 170,
+              "x2": 40,
+              "y2": 170,
+              "s": "#5C6BC0",
+              "w": 6
+            },
+            {
+              "k": "arrow",
+              "x1": 250,
+              "y1": 170,
+              "x2": 360,
+              "y2": 170,
+              "s": "#5C6BC0",
+              "w": 6
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Hold the two ends of the strip and pull them apart quickly, with a snap! What happens to the paper clips?",
+        "pt": "Segura as duas pontas da tira e puxa-as para fora depressa, de uma vez! O que acontece aos clipes?",
+        "he": "החזיקו את שני הקצוות של הרצועה ומשכו אותם לצדדים מהר, בבת אחת! מה קורה לאטבים?"
+      },
+      "hint": {
+        "en": "Pull hard and fast, over a table, so the clips land safely.",
+        "pt": "Puxa com força e depressa, por cima de uma mesa, para os clipes caírem em segurança.",
+        "he": "משכו חזק ומהר, מעל שולחן, כדי שהאטבים ינחתו בבטחה."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "📎",
+          "x": 185,
+          "y": 130,
+          "s": 90,
+          "r": 20
+        },
+        {
+          "e": "📎",
+          "x": 225,
+          "y": 135,
+          "s": 90,
+          "r": -30
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "📎",
+            "x": 185,
+            "y": 130,
+            "s": 90,
+            "r": 20
+          },
+          {
+            "e": "📎",
+            "x": 225,
+            "y": 135,
+            "s": 90,
+            "r": -30
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "The clips jumped off and came down linked together! As the strip straightens, the two folds slide towards each other, and each clip is pushed through the other one at the very last moment. The paper does the work, not you. Mathematicians have even studied this trick to understand how folded shapes untangle.",
+      "pt": "Os clipes saltaram e caíram ligados um ao outro! Quando a tira se estica, as duas dobras deslizam uma para a outra, e cada clipe é empurrado para dentro do outro no último instante. É o papel que faz o trabalho, não és tu. Há matemáticos que estudaram este truque para perceber como as formas dobradas se desembaraçam.",
+      "he": "האטבים קפצו ונחתו מחוברים זה לזה! כשהרצועה נמתחת, שני הקיפולים מחליקים זה לכיוון זה, וכל אטב נדחף לתוך השני ברגע האחרון. הנייר עושה את העבודה, לא אתם. יש מתמטיקאים שחקרו את הקסם הזה כדי להבין איך צורות מקופלות מתפרקות."
+    }
+  },
+  "share": {
+    "en": "Show someone two separate clips, then make them link without touching them.",
+    "pt": "Mostra a alguém dois clipes separados e depois faz com que se liguem sem lhes tocares.",
+    "he": "תראו למישהו שני אטבים נפרדים, ואז תגרמו להם להתחבר בלי לגעת בהם."
+  },
+  "related": [
+    "jumping-band",
+    "mobius-strip"
+  ],
+  "source": {
+    "title": "KiwiCo: The Jumping Paper Clip Trick",
+    "url": "https://www.kiwico.com/diy/play-learn/fun-games/the-jumping-paper-clip-trick",
+    "note": "Clip a strip folded in an S shape with two paper clips; pulling the ends apart makes the clips link together."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

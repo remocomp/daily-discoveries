@@ -1,0 +1,337 @@
+{
+  "id": "handshakes",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "mathematics"
+  ],
+  "formats": [
+    "puzzle"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#F4511E",
+  "priority": 4,
+  "label": "puzzle",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧑",
+          "x": 120,
+          "y": 70,
+          "s": 50
+        },
+        {
+          "e": "👩",
+          "x": 280,
+          "y": 70,
+          "s": 50
+        },
+        {
+          "e": "👧",
+          "x": 120,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "👦",
+          "x": 280,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "🤝",
+          "x": 200,
+          "y": 135,
+          "s": 60,
+          "a": "pulse"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The handshake puzzle",
+    "pt": "O enigma dos apertos de mão",
+    "he": "חידת לחיצות הידיים"
+  },
+  "hook": {
+    "en": "Four people meet, and everyone shakes hands with everyone else once. How many handshakes?",
+    "pt": "Quatro pessoas encontram-se e todas dão um aperto de mão a todas as outras uma vez. Quantos apertos de mão?",
+    "he": "ארבעה אנשים נפגשים, וכל אחד לוחץ יד לכל אחד אחר פעם אחת. כמה לחיצות ידיים יש?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "",
+              "label": {
+                "en": "Four",
+                "pt": "Quatro",
+                "he": "ארבע"
+              },
+              "txt": "4"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Six",
+                "pt": "Seis",
+                "he": "שש"
+              },
+              "txt": "6"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Eight",
+                "pt": "Oito",
+                "he": "שמונה"
+              },
+              "txt": "8"
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "Four people in a family meet, and each person shakes hands with each other person once. How many handshakes are there: 4, 6 or 8?",
+        "pt": "Quatro pessoas de uma família encontram-se, e cada uma dá um aperto de mão a cada outra uma vez. Quantos apertos de mão há: 4, 6 ou 8?",
+        "he": "ארבעה אנשים במשפחה נפגשים, וכל אחד לוחץ יד לכל אחד אחר פעם אחת. כמה לחיצות ידיים יש: 4, 6 או 8?"
+      },
+      "hint": {
+        "en": "Try it for real with your family and count!",
+        "pt": "Experimenta a sério com a tua família e conta!",
+        "he": "נסו את זה באמת עם המשפחה וספרו!"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧑",
+          "x": 120,
+          "y": 70,
+          "s": 50
+        },
+        {
+          "e": "👩",
+          "x": 280,
+          "y": 70,
+          "s": 50
+        },
+        {
+          "e": "👧",
+          "x": 120,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "👦",
+          "x": 280,
+          "y": 200,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "line",
+          "x1": 150,
+          "y1": 70,
+          "x2": 250,
+          "y2": 70,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear"
+        },
+        {
+          "k": "line",
+          "x1": 120,
+          "y1": 100,
+          "x2": 120,
+          "y2": 170,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear",
+          "d": 0.3
+        },
+        {
+          "k": "line",
+          "x1": 145,
+          "y1": 90,
+          "x2": 255,
+          "y2": 180,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear",
+          "d": 0.6
+        },
+        {
+          "k": "line",
+          "x1": 280,
+          "y1": 100,
+          "x2": 280,
+          "y2": 170,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear",
+          "d": 0.9
+        },
+        {
+          "k": "line",
+          "x1": 255,
+          "y1": 90,
+          "x2": 145,
+          "y2": 180,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear",
+          "d": 1.2
+        },
+        {
+          "k": "line",
+          "x1": 150,
+          "y1": 200,
+          "x2": 250,
+          "y2": 200,
+          "s": "#F4511E",
+          "w": 4,
+          "a": "appear",
+          "d": 1.5
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🧑",
+            "x": 120,
+            "y": 70,
+            "s": 50
+          },
+          {
+            "e": "👩",
+            "x": 280,
+            "y": 70,
+            "s": 50
+          },
+          {
+            "e": "👧",
+            "x": 120,
+            "y": 200,
+            "s": 50
+          },
+          {
+            "e": "👦",
+            "x": 280,
+            "y": 200,
+            "s": 50
+          }
+        ],
+        "shapes": [
+          {
+            "k": "line",
+            "x1": 150,
+            "y1": 70,
+            "x2": 250,
+            "y2": 70,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear"
+          },
+          {
+            "k": "line",
+            "x1": 120,
+            "y1": 100,
+            "x2": 120,
+            "y2": 170,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear",
+            "d": 0.3
+          },
+          {
+            "k": "line",
+            "x1": 145,
+            "y1": 90,
+            "x2": 255,
+            "y2": 180,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear",
+            "d": 0.6
+          },
+          {
+            "k": "line",
+            "x1": 280,
+            "y1": 100,
+            "x2": 280,
+            "y2": 170,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear",
+            "d": 0.9
+          },
+          {
+            "k": "line",
+            "x1": 255,
+            "y1": 90,
+            "x2": 145,
+            "y2": 180,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear",
+            "d": 1.2
+          },
+          {
+            "k": "line",
+            "x1": 150,
+            "y1": 200,
+            "x2": 250,
+            "y2": 200,
+            "s": "#F4511E",
+            "w": 4,
+            "a": "appear",
+            "d": 1.5
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Six handshakes! The first person shakes 3 hands. The second has already shaken the first, so only 2 new ones. The third has only 1 new one left, and the last person has already shaken everyone. 3 plus 2 plus 1 makes 6. Draw four dots and join every pair with a line: you'll count 6 lines.",
+      "pt": "Seis apertos de mão! A primeira pessoa dá 3 apertos. A segunda já cumprimentou a primeira, por isso só dá mais 2. A terceira só tem mais 1, e a última já cumprimentou toda a gente. 3 mais 2 mais 1 dá 6. Desenha quatro pontos e liga cada par com uma linha: vais contar 6 linhas.",
+      "he": "שש לחיצות ידיים! האדם הראשון לוחץ 3 ידיים. השני כבר לחץ יד לראשון, אז רק 2 חדשות. לשלישי נשארה רק אחת חדשה, והאחרון כבר לחץ יד לכולם. 3 ועוד 2 ועוד 1 זה 6. ציירו ארבע נקודות וחברו כל זוג בקו: תספרו 6 קווים."
+    }
+  },
+  "share": {
+    "en": "Ask someone: how many handshakes would there be with 5 people? (Hint: 4 + 3 + 2 + 1.)",
+    "pt": "Pergunta a alguém: quantos apertos de mão haveria com 5 pessoas? (Dica: 4 + 3 + 2 + 1.)",
+    "he": "שאלו מישהו: כמה לחיצות ידיים יהיו עם 5 אנשים? (רמז: 4 + 3 + 2 + 1.)"
+  },
+  "related": [
+    "magic-square",
+    "pizza-cuts"
+  ],
+  "source": {
+    "title": "Wikipedia: Triangular number",
+    "url": "https://en.wikipedia.org/wiki/Triangular_number",
+    "note": "The number of handshakes when every pair in a group shakes hands once is a triangular number: 1 + 2 + ... + (n−1)."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

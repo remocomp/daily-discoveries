@@ -1,0 +1,280 @@
+{
+  "id": "pupil-change",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "human-body"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#3949AB",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👁️",
+          "x": 200,
+          "y": 130,
+          "s": 140,
+          "a": "grow"
+        },
+        {
+          "e": "💡",
+          "x": 330,
+          "y": 60,
+          "s": 50,
+          "a": "blink"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Your eyes change size",
+    "pt": "Os teus olhos mudam de tamanho",
+    "he": "העיניים משנות גודל"
+  },
+  "hook": {
+    "en": "The black circle in your eye can grow and shrink. Want to watch it happen?",
+    "pt": "O círculo preto no teu olho pode crescer e encolher. Queres ver isso a acontecer?",
+    "he": "העיגול השחור בעין יכול לגדול ולהתכווץ. רוצים לראות את זה קורה?"
+  },
+  "materials": [
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A mirror",
+        "pt": "Um espelho",
+        "he": "מראה"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪞",
+              "x": 200,
+              "y": 130,
+              "s": 140
+            },
+            {
+              "e": "👁️",
+              "x": 200,
+              "y": 120,
+              "s": 60
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Stand in front of a mirror in a bright room. Look closely at the black circle in the middle of your eye. It's called the pupil.",
+        "pt": "Põe-te à frente de um espelho, num sítio com muita luz. Olha bem para o círculo preto no meio do olho. Chama-se pupila.",
+        "he": "עמדו מול מראה בחדר מואר. הסתכלו מקרוב על העיגול השחור באמצע העין. הוא נקרא אישון."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🤚",
+              "x": 200,
+              "y": 130,
+              "s": 130
+            }
+          ],
+          "shapes": [
+            {
+              "k": "text",
+              "x": 320,
+              "y": 60,
+              "t": "10",
+              "size": 44,
+              "f": "#1D1B2F"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Cover one eye with your hand and slowly count to ten.",
+        "pt": "Tapa um olho com a mão e conta devagar até dez.",
+        "he": "כסו עין אחת ביד וספרו לאט עד עשר."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "👁️",
+              "x": 200,
+              "y": 130,
+              "s": 140,
+              "a": "grow"
+            },
+            {
+              "e": "👀",
+              "x": 330,
+              "y": 60,
+              "s": 50
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Take your hand away and watch that eye in the mirror straight away. What does the pupil do?",
+        "pt": "Tira a mão e olha logo para esse olho no espelho. O que faz a pupila?",
+        "he": "הורידו את היד והסתכלו מיד על העין הזאת במראה. מה האישון עושה?"
+      },
+      "hint": {
+        "en": "Watch closely in the first second after you uncover it.",
+        "pt": "Repara bem no primeiro segundo depois de destapares.",
+        "he": "שימו לב טוב לשנייה הראשונה אחרי שאתם מורידים את היד."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "circle",
+          "x": 130,
+          "y": 130,
+          "r": 60,
+          "f": "#6D8FD1"
+        },
+        {
+          "k": "circle",
+          "x": 130,
+          "y": 130,
+          "r": 34,
+          "f": "#111111"
+        },
+        {
+          "k": "circle",
+          "x": 290,
+          "y": 130,
+          "r": 60,
+          "f": "#6D8FD1"
+        },
+        {
+          "k": "circle",
+          "x": 290,
+          "y": 130,
+          "r": 14,
+          "f": "#111111"
+        },
+        {
+          "k": "text",
+          "x": 130,
+          "y": 225,
+          "t": "🌙",
+          "size": 34,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 290,
+          "y": 225,
+          "t": "☀️",
+          "size": 34,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "circle",
+            "x": 130,
+            "y": 130,
+            "r": 60,
+            "f": "#6D8FD1"
+          },
+          {
+            "k": "circle",
+            "x": 130,
+            "y": 130,
+            "r": 34,
+            "f": "#111111"
+          },
+          {
+            "k": "circle",
+            "x": 290,
+            "y": 130,
+            "r": 60,
+            "f": "#6D8FD1"
+          },
+          {
+            "k": "circle",
+            "x": 290,
+            "y": 130,
+            "r": 14,
+            "f": "#111111"
+          },
+          {
+            "k": "text",
+            "x": 130,
+            "y": 225,
+            "t": "🌙",
+            "size": 34,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 225,
+            "t": "☀️",
+            "size": 34,
+            "f": "#1D1B2F"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The pupil was big, then quickly shrank! The pupil is a hole that lets light into your eye. In the dark, it opens wide to catch as much light as possible. In bright light, a ring of muscle squeezes it small, so too much light doesn't dazzle you. It happens all by itself, without you deciding.",
+      "pt": "A pupila estava grande e depois encolheu depressa! A pupila é um buraco que deixa entrar a luz no olho. No escuro, abre muito para apanhar o máximo de luz. Com muita luz, um anel de músculo aperta-a e ela fica pequena, para a luz não te encandear. Acontece sozinho, sem tu decidires.",
+      "he": "האישון היה גדול ואז התכווץ מהר! האישון הוא חור שמכניס אור לעין. בחושך הוא נפתח רחב כדי לתפוס כמה שיותר אור. באור חזק, טבעת של שריר מכווצת אותו, כדי שהאור לא יסנוור אתכם. זה קורה לבד, בלי שאתם מחליטים."
+    }
+  },
+  "share": {
+    "en": "Look into the eyes of someone in your family while they cover and uncover one eye.",
+    "pt": "Olha para os olhos de alguém da família enquanto tapa e destapa um olho.",
+    "he": "הסתכלו בעיניים של מישהו מהמשפחה בזמן שהוא מכסה ומגלה עין אחת."
+  },
+  "related": [
+    "boss-eye",
+    "vanishing-dot"
+  ],
+  "source": {
+    "title": "Wikipedia: Pupillary light reflex",
+    "url": "https://en.wikipedia.org/wiki/Pupillary_light_reflex",
+    "note": "The pupil narrows in bright light and widens in the dark, automatically."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

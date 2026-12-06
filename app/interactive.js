@@ -333,6 +333,40 @@ I['i-orbit'] = (el, p) => {
   requestAnimationFrame(frame);
 };
 
+
+// ---------- motion aftereffect: stare at a spinning spiral, then look at a still picture ----------
+I['i-spiral'] = (el) => {
+  const arm = (off) => {
+    let d = '';
+    for (let a = 0; a < 5.5 * Math.PI; a += 0.12) {
+      const r = 3 + a * 7.2;
+      d += (d ? 'L' : 'M') + (200 + r * Math.cos(a + off)).toFixed(1) + ',' + (150 + r * Math.sin(a + off)).toFixed(1) + ' ';
+    }
+    return `<path d="${d}" fill="none" stroke="#1D1B2F" stroke-width="11" stroke-linecap="round"/>`;
+  };
+  const spiral = `<g class="spiral">${arm(0)}${arm(Math.PI)}</g><circle cx="200" cy="150" r="7" fill="#E5484D"/>`;
+  const still = `<rect x="40" y="20" width="320" height="260" rx="20" fill="#EAF6FF"/><text x="200" y="150" text-anchor="middle" dominant-baseline="central" font-size="150">🙂</text>`;
+  el.innerHTML = `<svg viewBox="0 0 400 300"></svg><div class="ibar"><button class="ibtn primary go">▶</button><span class="ibtn left">30</span></div>`;
+  const svg = el.querySelector('svg'), left = el.querySelector('.left');
+  let timer = null;
+  const show = (what) => { svg.innerHTML = what === 'still' ? still : spiral; };
+  show('spiral');
+  el.querySelector('.go').addEventListener('click', () => {
+    clearInterval(timer);
+    let n = 30;
+    show('spiral');
+    svg.querySelector('.spiral').classList.add('spinning');
+    left.textContent = n;
+    timer = setInterval(() => {
+      if (!alive(el)) { clearInterval(timer); return; }
+      n--;
+      if (n > 0) left.textContent = n;
+      else if (n === 0) { show('still'); left.textContent = '👀'; beep(); }
+      else if (n < -15) { clearInterval(timer); left.textContent = '30'; show('spiral'); }
+    }, 1000);
+  });
+};
+
 export const INTERACTIVES = I;
 
 export function mountAll(root, ctx) {

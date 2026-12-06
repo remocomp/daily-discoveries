@@ -280,3 +280,4 @@ html[lang="he"] .instr, html[lang="he"] .lead, html[lang="he"] .hintbox p, html[
 .chip { flex: none; }
 .spk.loading { animation: spkload 1s ease-in-out infinite; }
 @keyframes spkload { 50% { opacity: .45; transform: scale(.94); } }
+.spinning { animation: spin 1.4s linear infinite; transform-box: fill-box; transform-origin: center; }

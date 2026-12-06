@@ -1,0 +1,863 @@
+{
+  "id": "magic-square",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "mathematics",
+    "magic"
+  ],
+  "formats": [
+    "puzzle"
+  ],
+  "ages": [
+    7,
+    9
+  ],
+  "accent": "#00897B",
+  "priority": 5,
+  "label": "puzzle",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 50,
+          "t": "2",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 50,
+          "t": "7",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 50,
+          "t": "6",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 102,
+          "t": "9",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 102,
+          "t": "5",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 102,
+          "t": "1",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 154,
+          "t": "4",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 154,
+          "t": "?",
+          "size": 30,
+          "f": "#00897B"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 154,
+          "t": "8",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 320,
+          "y": 215,
+          "t": "= 15",
+          "size": 30,
+          "f": "#00897B"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The magic square",
+    "pt": "O quadrado mágico",
+    "he": "הריבוע הקסום"
+  },
+  "hook": {
+    "en": "In this square, every line adds up to the same number. Can you find the missing one?",
+    "pt": "Neste quadrado, todas as linhas somam o mesmo número. Consegues descobrir o que falta?",
+    "he": "בריבוע הזה, כל שורה מסתכמת באותו מספר. אתם מוצאים את המספר שחסר?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 101,
+              "y": 26,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 125,
+              "y": 50,
+              "t": "2",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 153,
+              "y": 26,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 177,
+              "y": 50,
+              "t": "7",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 205,
+              "y": 26,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 229,
+              "y": 50,
+              "t": "6",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 101,
+              "y": 78,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 125,
+              "y": 102,
+              "t": "9",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 153,
+              "y": 78,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 177,
+              "y": 102,
+              "t": "5",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 205,
+              "y": 78,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 229,
+              "y": 102,
+              "t": "1",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 101,
+              "y": 130,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 125,
+              "y": 154,
+              "t": "4",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "rect",
+              "x": 153,
+              "y": 130,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 177,
+              "y": 154,
+              "t": "?",
+              "size": 30,
+              "f": "#00897B"
+            },
+            {
+              "k": "rect",
+              "x": 205,
+              "y": 130,
+              "w": 48,
+              "h": 48,
+              "f": "#FFFFFF",
+              "rx": 8,
+              "s": "#00897B",
+              "sw": 3
+            },
+            {
+              "k": "text",
+              "x": 229,
+              "y": 154,
+              "t": "8",
+              "size": 30,
+              "f": "#1D1B2F"
+            },
+            {
+              "k": "text",
+              "x": 320,
+              "y": 215,
+              "t": "= 15",
+              "size": 30,
+              "f": "#00897B"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Add up the top row: 2, 7 and 6. Now add the middle row, and the first column. What do you notice?",
+        "pt": "Soma a fila de cima: 2, 7 e 6. Agora soma a fila do meio e a primeira coluna. O que reparas?",
+        "he": "חברו את השורה העליונה: 2, 7 ו-6. עכשיו חברו את השורה האמצעית ואת העמודה הראשונה. במה אתם מבחינים?"
+      },
+      "hint": {
+        "en": "Use your fingers or a piece of paper.",
+        "pt": "Usa os dedos ou um papel.",
+        "he": "השתמשו באצבעות או בדף."
+      }
+    },
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "",
+              "label": {
+                "en": "Three",
+                "pt": "Três",
+                "he": "שלוש"
+              },
+              "txt": "3"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Five",
+                "pt": "Cinco",
+                "he": "חמש"
+              },
+              "txt": "5"
+            },
+            {
+              "e": "",
+              "label": {
+                "en": "Seven",
+                "pt": "Sete",
+                "he": "שבע"
+              },
+              "txt": "7"
+            }
+          ],
+          "answer": 0
+        }
+      },
+      "say": {
+        "en": "Every row, column and diagonal adds up to 15. Which number is missing at the bottom: 3, 5 or 7?",
+        "pt": "Cada fila, coluna e diagonal soma 15. Que número falta em baixo: 3, 5 ou 7?",
+        "he": "כל שורה, עמודה ואלכסון מסתכמים ב-15. איזה מספר חסר למטה: 3, 5 או 7?"
+      },
+      "hint": {
+        "en": "Look at the bottom row: 4, something, and 8.",
+        "pt": "Olha para a fila de baixo: 4, um número, e 8.",
+        "he": "הסתכלו על השורה התחתונה: 4, משהו, ו-8."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 50,
+          "t": "2",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 50,
+          "t": "7",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 26,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 50,
+          "t": "6",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 102,
+          "t": "9",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 102,
+          "t": "5",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 78,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 102,
+          "t": "1",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 101,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 125,
+          "y": 154,
+          "t": "4",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "rect",
+          "x": 153,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 177,
+          "y": 154,
+          "t": "3",
+          "size": 30,
+          "f": "#00897B"
+        },
+        {
+          "k": "rect",
+          "x": 205,
+          "y": 130,
+          "w": 48,
+          "h": 48,
+          "f": "#FFFFFF",
+          "rx": 8,
+          "s": "#00897B",
+          "sw": 3
+        },
+        {
+          "k": "text",
+          "x": 229,
+          "y": 154,
+          "t": "8",
+          "size": 30,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 320,
+          "y": 215,
+          "t": "= 15",
+          "size": 30,
+          "f": "#00897B"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 101,
+            "y": 26,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 50,
+            "t": "2",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 153,
+            "y": 26,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 177,
+            "y": 50,
+            "t": "7",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 205,
+            "y": 26,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 229,
+            "y": 50,
+            "t": "6",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 101,
+            "y": 78,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 102,
+            "t": "9",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 153,
+            "y": 78,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 177,
+            "y": 102,
+            "t": "5",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 205,
+            "y": 78,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 229,
+            "y": 102,
+            "t": "1",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 101,
+            "y": 130,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 154,
+            "t": "4",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "rect",
+            "x": 153,
+            "y": 130,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 177,
+            "y": 154,
+            "t": "3",
+            "size": 30,
+            "f": "#00897B"
+          },
+          {
+            "k": "rect",
+            "x": 205,
+            "y": 130,
+            "w": 48,
+            "h": 48,
+            "f": "#FFFFFF",
+            "rx": 8,
+            "s": "#00897B",
+            "sw": 3
+          },
+          {
+            "k": "text",
+            "x": 229,
+            "y": 154,
+            "t": "8",
+            "size": 30,
+            "f": "#1D1B2F"
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 215,
+            "t": "= 15",
+            "size": 30,
+            "f": "#00897B"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "The missing number is 3! 4 and 3 and 8 make 15, and the middle column, 7 and 5 and 3, also makes 15. This is a magic square: the numbers 1 to 9, each used once, arranged so every row, column and diagonal adds up to 15. There's an old Chinese story of one found on the back of a turtle, thousands of years ago.",
+      "pt": "O número que falta é o 3! 4, 3 e 8 dão 15, e a coluna do meio, 7, 5 e 3, também dá 15. É um quadrado mágico: os números de 1 a 9, cada um usado uma vez, arrumados para todas as filas, colunas e diagonais somarem 15. Há uma história chinesa muito antiga sobre um quadrado destes encontrado nas costas de uma tartaruga, há milhares de anos.",
+      "he": "המספר החסר הוא 3! 4 ועוד 3 ועוד 8 זה 15, וגם העמודה האמצעית, 7 ועוד 5 ועוד 3, זה 15. זה ריבוע קסם: המספרים מ-1 עד 9, כל אחד פעם אחת, מסודרים כך שכל שורה, עמודה ואלכסון מסתכמים ב-15. יש סיפור סיני עתיק על ריבוע כזה שנמצא על גב של צב, לפני אלפי שנים."
+    }
+  },
+  "share": {
+    "en": "Draw an empty 3 by 3 square and challenge someone to fill it with 1 to 9 so every line makes 15. Tip: 5 goes in the middle!",
+    "pt": "Desenha um quadrado vazio de 3 por 3 e desafia alguém a preenchê-lo com os números de 1 a 9 para todas as linhas darem 15. Dica: o 5 vai no meio!",
+    "he": "ציירו ריבוע ריק של 3 על 3 ואתגרו מישהו למלא אותו במספרים 1 עד 9 כך שכל שורה תהיה 15. רמז: ה-5 הולך באמצע!"
+  },
+  "related": [
+    "nine-finger-trick",
+    "handshakes"
+  ],
+  "source": {
+    "title": "Wikipedia: Lo Shu Square",
+    "url": "https://en.wikipedia.org/wiki/Lo_Shu_Square",
+    "note": "The Lo Shu Square is a 3 by 3 magic square using 1 to 9, with every row, column and diagonal summing to 15; legend says it appeared on a turtle's shell."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

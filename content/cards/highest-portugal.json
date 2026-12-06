@@ -1,0 +1,198 @@
+{
+  "id": "highest-portugal",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "world"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#6D4C41",
+  "priority": 4,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🏔️",
+          "x": 130,
+          "y": 140,
+          "s": 100
+        },
+        {
+          "e": "🌋",
+          "x": 280,
+          "y": 130,
+          "s": 110
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 200,
+          "y": 40,
+          "t": "?",
+          "size": 50,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Portugal's highest mountain",
+    "pt": "A montanha mais alta de Portugal",
+    "he": "ההר הכי גבוה בפורטוגל"
+  },
+  "hook": {
+    "en": "Where is the highest mountain in Portugal?",
+    "pt": "Onde fica a montanha mais alta de Portugal?",
+    "he": "איפה נמצא ההר הכי גבוה בפורטוגל?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🏔️",
+              "label": {
+                "en": "Serra da Estrela",
+                "pt": "Serra da Estrela",
+                "he": "סרה דה אשטרלה"
+              }
+            },
+            {
+              "e": "🌋",
+              "label": {
+                "en": "Pico, in the Azores",
+                "pt": "Pico, nos Açores",
+                "he": "פיקו, באיים האזוריים"
+              }
+            },
+            {
+              "e": "⛰️",
+              "label": {
+                "en": "Sintra",
+                "pt": "Sintra",
+                "he": "סינטרה"
+              }
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "Which is the highest mountain in Portugal: Serra da Estrela, Pico in the Azores islands, or Sintra?",
+        "pt": "Qual é a montanha mais alta de Portugal: a Serra da Estrela, o Pico nos Açores, ou Sintra?",
+        "he": "מה ההר הכי גבוה בפורטוגל: סרה דה אשטרלה, פיקו באיים האזוריים, או סינטרה?"
+      },
+      "hint": {
+        "en": "Portugal has islands far out in the Atlantic Ocean.",
+        "pt": "Portugal tem ilhas muito longe, no meio do oceano Atlântico.",
+        "he": "לפורטוגל יש איים רחוקים באמצע האוקיינוס האטלנטי."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌋",
+          "x": 290,
+          "y": 120,
+          "s": 120
+        },
+        {
+          "e": "🏔️",
+          "x": 110,
+          "y": 160,
+          "s": 70
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 290,
+          "y": 235,
+          "t": "2351 m",
+          "size": 28,
+          "f": "#1D1B2F"
+        },
+        {
+          "k": "text",
+          "x": 110,
+          "y": 235,
+          "t": "1993 m",
+          "size": 24,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🏔️",
+            "label": {
+              "en": "Serra da Estrela",
+              "pt": "Serra da Estrela",
+              "he": "סרה דה אשטרלה"
+            }
+          },
+          {
+            "e": "🌋",
+            "label": {
+              "en": "Pico, in the Azores",
+              "pt": "Pico, nos Açores",
+              "he": "פיקו, באיים האזוריים"
+            }
+          },
+          {
+            "e": "⛰️",
+            "label": {
+              "en": "Sintra",
+              "pt": "Sintra",
+              "he": "סינטרה"
+            }
+          }
+        ],
+        "answer": 1,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Pico, on an island in the Azores, is the highest: about 2,350 metres. It's a volcano rising straight out of the ocean! The highest point on the mainland is in Serra da Estrela, a little under 2,000 metres, where it sometimes snows in winter.",
+      "pt": "O Pico, numa ilha dos Açores, é a mais alta: cerca de 2350 metros. É um vulcão que sai diretamente do oceano! O ponto mais alto no continente fica na Serra da Estrela, com um pouco menos de 2000 metros, onde às vezes neva no inverno.",
+      "he": "פיקו, על אי באיים האזוריים, הוא הכי גבוה: בערך 2,350 מטר. זה הר געש שעולה ישר מתוך האוקיינוס! הנקודה הכי גבוהה ביבשה נמצאת בסרה דה אשטרלה, קצת פחות מ-2,000 מטר, ושם לפעמים יורד שלג בחורף."
+    }
+  },
+  "share": {
+    "en": "Find the Azores on a map with someone in your family. How far are they from Lisbon?",
+    "pt": "Procura os Açores num mapa com alguém da família. A que distância ficam de Lisboa?",
+    "he": "מצאו את האיים האזוריים על מפה עם מישהו מהמשפחה. כמה רחוק הם מליסבון?"
+  },
+  "related": [
+    "one-neighbour",
+    "cabo-da-roca"
+  ],
+  "source": {
+    "title": "Wikipedia: Mount Pico",
+    "url": "https://en.wikipedia.org/wiki/Mount_Pico",
+    "note": "Mount Pico, a volcano on Pico Island in the Azores, is the highest mountain in Portugal at 2,351 metres."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

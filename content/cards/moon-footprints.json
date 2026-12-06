@@ -1,0 +1,174 @@
+{
+  "id": "moon-footprints",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "space"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#78909C",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👣",
+          "x": 200,
+          "y": 150,
+          "s": 100
+        },
+        {
+          "e": "🌕",
+          "x": 330,
+          "y": 60,
+          "s": 60
+        }
+      ],
+      "shapes": [],
+      "bg": "#37474F"
+    }
+  },
+  "title": {
+    "en": "Footprints on the Moon",
+    "pt": "Pegadas na Lua",
+    "he": "עקבות על הירח"
+  },
+  "hook": {
+    "en": "Astronauts left footprints on the Moon more than 50 years ago. How long will they last?",
+    "pt": "Os astronautas deixaram pegadas na Lua há mais de 50 anos. Quanto tempo vão durar?",
+    "he": "אסטרונאוטים השאירו עקבות על הירח לפני יותר מ-50 שנה. כמה זמן הן יישארו?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "⏱️",
+              "label": {
+                "en": "A few days",
+                "pt": "Alguns dias",
+                "he": "כמה ימים"
+              }
+            },
+            {
+              "e": "📅",
+              "label": {
+                "en": "About 100 years",
+                "pt": "Cerca de 100 anos",
+                "he": "בערך 100 שנה"
+              }
+            },
+            {
+              "e": "♾️",
+              "label": {
+                "en": "Millions of years",
+                "pt": "Milhões de anos",
+                "he": "מיליוני שנים"
+              }
+            }
+          ],
+          "answer": 2
+        }
+      },
+      "say": {
+        "en": "How long will the astronauts' footprints stay on the Moon: a few days, about 100 years, or millions of years?",
+        "pt": "Quanto tempo vão ficar as pegadas dos astronautas na Lua: alguns dias, cerca de 100 anos, ou milhões de anos?",
+        "he": "כמה זמן יישארו העקבות של האסטרונאוטים על הירח: כמה ימים, בערך 100 שנה, או מיליוני שנים?"
+      },
+      "hint": {
+        "en": "Think about what wipes out footprints on a beach.",
+        "pt": "Pensa no que apaga as pegadas na praia.",
+        "he": "תחשבו מה מוחק עקבות בחוף הים."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "👣",
+          "x": 200,
+          "y": 150,
+          "s": 100
+        },
+        {
+          "e": "🧑‍🚀",
+          "x": 320,
+          "y": 120,
+          "s": 70
+        }
+      ],
+      "shapes": [],
+      "bg": "#37474F"
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "⏱️",
+            "label": {
+              "en": "A few days",
+              "pt": "Alguns dias",
+              "he": "כמה ימים"
+            }
+          },
+          {
+            "e": "📅",
+            "label": {
+              "en": "About 100 years",
+              "pt": "Cerca de 100 anos",
+              "he": "בערך 100 שנה"
+            }
+          },
+          {
+            "e": "♾️",
+            "label": {
+              "en": "Millions of years",
+              "pt": "Milhões de anos",
+              "he": "מיליוני שנים"
+            }
+          }
+        ],
+        "answer": 2,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "They will probably last for millions of years! On Earth, wind, rain and waves wipe footprints away quickly. The Moon has no air, so there's no wind and no rain at all. Only tiny space rocks and dust slowly change its surface, so the footprints stay almost untouched.",
+      "pt": "Devem durar milhões de anos! Na Terra, o vento, a chuva e as ondas apagam as pegadas depressa. A Lua não tem ar, por isso não há vento nem chuva nenhuma. Só pedrinhas do espaço e poeira mudam devagarinho a superfície, por isso as pegadas ficam quase intactas.",
+      "he": "הן כנראה יישארו מיליוני שנים! על כדור הארץ, רוח, גשם וגלים מוחקים עקבות מהר. על הירח אין אוויר, אז אין בכלל רוח וגשם. רק אבנים קטנטנות מהחלל ואבק משנים לאט את פני השטח, ולכן העקבות נשארות כמעט כמו שהן."
+    }
+  },
+  "share": {
+    "en": "Make footprints in sand or mud, then come back the next day. Are they still there?",
+    "pt": "Faz pegadas na areia ou na lama e volta no dia seguinte. Ainda lá estão?",
+    "he": "עשו עקבות בחול או בבוץ, ותחזרו למחרת. הן עדיין שם?"
+  },
+  "related": [
+    "silent-space",
+    "moon-phases"
+  ],
+  "source": {
+    "title": "Space.com: How Long Do Footprints Last on the Moon?",
+    "url": "https://www.space.com/14740-footprints-moon.html",
+    "note": "With no atmosphere, the Moon has no wind or water erosion, so footprints there can last a very long time."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}
