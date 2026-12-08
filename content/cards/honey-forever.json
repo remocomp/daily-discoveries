@@ -1,0 +1,175 @@
+{
+  "id": "honey-forever",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FFB300",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍯",
+          "x": 200,
+          "y": 140,
+          "s": 130
+        },
+        {
+          "e": "🏺",
+          "x": 80,
+          "y": 160,
+          "s": 80
+        },
+        {
+          "e": "⏳",
+          "x": 320,
+          "y": 70,
+          "s": 50,
+          "a": "flip"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The food that lasts forever",
+    "pt": "O alimento que dura para sempre",
+    "he": "האוכל שלא מתקלקל לעולם"
+  },
+  "hook": {
+    "en": "Which food could you still eat after thousands of years?",
+    "pt": "Que alimento ainda se podia comer depois de milhares de anos?",
+    "he": "איזה אוכל אפשר לאכול גם אחרי אלפי שנים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🍞",
+              "label": {
+                "en": "Bread",
+                "pt": "Pão",
+                "he": "לחם"
+              }
+            },
+            {
+              "e": "🍎",
+              "label": {
+                "en": "Apples",
+                "pt": "Maçãs",
+                "he": "תפוחים"
+              }
+            },
+            {
+              "e": "🍯",
+              "label": {
+                "en": "Honey",
+                "pt": "Mel",
+                "he": "דבש"
+              }
+            }
+          ],
+          "answer": 2
+        }
+      },
+      "say": {
+        "en": "Scientists exploring ancient Egyptian tombs found a food that was still good after thousands of years. Which one: bread, apples, or honey?",
+        "pt": "Os cientistas que exploraram túmulos do antigo Egito encontraram um alimento que ainda estava bom depois de milhares de anos. Qual: pão, maçãs ou mel?",
+        "he": "מדענים שחקרו קברים במצרים העתיקה מצאו אוכל שעדיין היה טוב אחרי אלפי שנים. איזה: לחם, תפוחים או דבש?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍯",
+          "x": 200,
+          "y": 140,
+          "s": 130
+        },
+        {
+          "e": "🐝",
+          "x": 300,
+          "y": 70,
+          "s": 60,
+          "a": "bob"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🍞",
+            "label": {
+              "en": "Bread",
+              "pt": "Pão",
+              "he": "לחם"
+            }
+          },
+          {
+            "e": "🍎",
+            "label": {
+              "en": "Apples",
+              "pt": "Maçãs",
+              "he": "תפוחים"
+            }
+          },
+          {
+            "e": "🍯",
+            "label": {
+              "en": "Honey",
+              "pt": "Mel",
+              "he": "דבש"
+            }
+          }
+        ],
+        "answer": 2,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Honey! Pots of honey thousands of years old were found in ancient Egyptian tombs, still unspoiled. Germs need water to grow, and honey has very little. It's also a little sour, which germs don't like. Bees help too, by fanning the nectar with their wings to dry it out. Just keep the jar closed!",
+      "pt": "O mel! Encontraram-se potes de mel com milhares de anos em túmulos do antigo Egito, ainda sem se estragarem. Os micróbios precisam de água para crescer, e o mel tem muito pouca. Também é um bocadinho ácido, e os micróbios não gostam disso. As abelhas também ajudam, a abanar o néctar com as asas para o secar. Basta manter o frasco fechado!",
+      "he": "דבש! בקברים במצרים העתיקה נמצאו כדי דבש בני אלפי שנים, שעדיין לא התקלקלו. חיידקים צריכים מים כדי לגדול, ובדבש יש מעט מאוד מים. הוא גם קצת חמוץ, וחיידקים לא אוהבים את זה. גם הדבורות עוזרות: הן מנפנפות בכנפיים על הצוף כדי לייבש אותו. רק צריך לשמור את הצנצנת סגורה!"
+    }
+  },
+  "share": {
+    "en": "Ask someone in your family: which food can last thousands of years?",
+    "pt": "Pergunta a alguém da família: que alimento pode durar milhares de anos?",
+    "he": "שאלו מישהו מהמשפחה: איזה אוכל יכול להחזיק אלפי שנים?"
+  },
+  "related": [
+    "banana-berry",
+    "butterfly-feet"
+  ],
+  "source": {
+    "title": "Smithsonian Magazine: The Science Behind Honey's Eternal Shelf Life",
+    "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/",
+    "note": "Pots of honey thousands of years old found in Egyptian tombs were unspoiled; honey's low water, acidity and the bees' work keep germs out."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

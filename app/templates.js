@@ -321,7 +321,7 @@ T['band-movie'] = () => svg(['start', 'pull', 'curl', 'back', 'jump']
 
 // ---------- Generic scene: shapes and emoji placed by validated parameters ----------
 // items: [{e, x, y, s, a, d, r}]  shapes: [{k:'rect'|'circle'|'line'|'arrow'|'text'|'path', ...}]
-const ANIMS = new Set(['bob', 'pulse', 'spin', 'blink', 'wiggle', 'drop', 'grow', 'slideL', 'slideR', 'slideU', 'slideD', 'flip', 'appear', 'fadeout', 'swing']);
+const ANIMS = new Set(['bob', 'pulse', 'spin', 'blink', 'wiggle', 'drop', 'grow', 'slideL', 'slideR', 'slideU', 'slideD', 'flip', 'appear', 'fadeout', 'swing', 'shadow']);
 const num = (v, d = 0) => (Number.isFinite(+v) ? +v : d);
 const col = (v, d) => (typeof v === 'string' && /^(#[0-9a-fA-F]{3,8}|none|white|black|transparent)$/.test(v) ? v : d);
 function animAttr(o) {

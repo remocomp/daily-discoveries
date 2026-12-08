@@ -1,0 +1,222 @@
+{
+  "id": "octopus-hearts",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#7E57C2",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐙",
+          "x": 200,
+          "y": 140,
+          "s": 150,
+          "a": "bob"
+        },
+        {
+          "e": "❤️",
+          "x": 330,
+          "y": 60,
+          "s": 40,
+          "a": "pulse"
+        },
+        {
+          "e": "❤️",
+          "x": 70,
+          "y": 70,
+          "s": 40,
+          "a": "pulse",
+          "d": 0.3
+        },
+        {
+          "e": "❤️",
+          "x": 330,
+          "y": 210,
+          "s": 40,
+          "a": "pulse",
+          "d": 0.6
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "How many hearts does an octopus have?",
+    "pt": "Quantos corações tem um polvo?",
+    "he": "כמה לבבות יש לתמנון?"
+  },
+  "hook": {
+    "en": "You have one heart. What about an octopus?",
+    "pt": "Tu tens um coração. E um polvo?",
+    "he": "לכם יש לב אחד. ולתמנון?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "❤️",
+              "label": {
+                "en": "One",
+                "pt": "Um",
+                "he": "אחד"
+              },
+              "txt": "1"
+            },
+            {
+              "e": "❤️",
+              "label": {
+                "en": "Two",
+                "pt": "Dois",
+                "he": "שניים"
+              },
+              "txt": "2"
+            },
+            {
+              "e": "❤️",
+              "label": {
+                "en": "Three",
+                "pt": "Três",
+                "he": "שלושה"
+              },
+              "txt": "3"
+            }
+          ],
+          "answer": 2
+        }
+      },
+      "say": {
+        "en": "How many hearts does an octopus have: one, two, or three?",
+        "pt": "Quantos corações tem um polvo: um, dois ou três?",
+        "he": "כמה לבבות יש לתמנון: אחד, שניים או שלושה?"
+      },
+      "hint": {
+        "en": "It has more than you'd think!",
+        "pt": "Tem mais do que pensas!",
+        "he": "יש לו יותר ממה שחשבתם!"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐙",
+          "x": 200,
+          "y": 150,
+          "s": 140
+        },
+        {
+          "e": "❤️",
+          "x": 150,
+          "y": 60,
+          "s": 44,
+          "a": "pulse"
+        },
+        {
+          "e": "❤️",
+          "x": 200,
+          "y": 45,
+          "s": 44,
+          "a": "pulse",
+          "d": 0.3
+        },
+        {
+          "e": "❤️",
+          "x": 250,
+          "y": 60,
+          "s": 44,
+          "a": "pulse",
+          "d": 0.6
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 330,
+          "y": 120,
+          "t": "💙",
+          "size": 50,
+          "f": "#1D1B2F"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "❤️",
+            "label": {
+              "en": "One",
+              "pt": "Um",
+              "he": "אחד"
+            },
+            "txt": "1"
+          },
+          {
+            "e": "❤️",
+            "label": {
+              "en": "Two",
+              "pt": "Dois",
+              "he": "שניים"
+            },
+            "txt": "2"
+          },
+          {
+            "e": "❤️",
+            "label": {
+              "en": "Three",
+              "pt": "Três",
+              "he": "שלושה"
+            },
+            "txt": "3"
+          }
+        ],
+        "answer": 2,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Three hearts! Two small hearts pump blood through the gills, where the octopus breathes, and one big heart pumps it to the rest of the body. And there's another surprise: octopus blood is blue! It carries oxygen with copper, while our blood uses iron, which makes it red.",
+      "pt": "Três corações! Dois corações pequenos bombeiam o sangue pelas guelras, por onde o polvo respira, e um coração grande bombeia-o para o resto do corpo. E há outra surpresa: o sangue do polvo é azul! Leva o oxigénio com cobre, e o nosso sangue usa ferro, que o deixa vermelho.",
+      "he": "שלושה לבבות! שני לבבות קטנים שולחים דם לזימים, שדרכם התמנון נושם, ולב אחד גדול שולח אותו לשאר הגוף. ויש עוד הפתעה: הדם של התמנון כחול! הוא נושא חמצן בעזרת נחושת, והדם שלנו משתמש בברזל, שצובע אותו באדום."
+    }
+  },
+  "share": {
+    "en": "Ask someone in your family: what color is octopus blood? Then tell them the answer.",
+    "pt": "Pergunta a alguém da família: de que cor é o sangue do polvo? Depois diz-lhe a resposta.",
+    "he": "שאלו מישהו מהמשפחה: באיזה צבע הדם של תמנון? ואז תגלו לו."
+  },
+  "related": [
+    "dolphin-half-sleep",
+    "butterfly-feet"
+  ],
+  "source": {
+    "title": "Wikipedia: Octopus",
+    "url": "https://en.wikipedia.org/wiki/Octopus",
+    "note": "Octopuses have three hearts: two pump blood through the gills and one through the body; their blood is blue because it uses copper-based haemocyanin."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

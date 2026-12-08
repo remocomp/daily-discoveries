@@ -1,0 +1,195 @@
+{
+  "id": "otters-hands",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#6D4C41",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🦦",
+          "x": 140,
+          "y": 140,
+          "s": 110,
+          "a": "bob"
+        },
+        {
+          "e": "🦦",
+          "x": 270,
+          "y": 140,
+          "s": 110,
+          "a": "bob",
+          "d": 0.4
+        },
+        {
+          "e": "🌊",
+          "x": 200,
+          "y": 230,
+          "s": 60
+        },
+        {
+          "e": "💤",
+          "x": 200,
+          "y": 50,
+          "s": 50,
+          "a": "blink"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "How do sea otters sleep?",
+    "pt": "Como dormem as lontras-marinhas?",
+    "he": "איך לוטרות ים ישנות?"
+  },
+  "hook": {
+    "en": "Sea otters sleep floating on their backs in the sea. How do they keep from drifting apart?",
+    "pt": "As lontras-marinhas dormem a boiar de costas no mar. Como é que não se afastam umas das outras?",
+    "he": "לוטרות ים ישנות כשהן צפות על הגב בים. איך הן לא נסחפות אחת מהשנייה?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🤝",
+              "label": {
+                "en": "Hold hands",
+                "pt": "Dão as mãos",
+                "he": "מחזיקות ידיים"
+              }
+            },
+            {
+              "e": "🪢",
+              "label": {
+                "en": "Tie their tails",
+                "pt": "Atam as caudas",
+                "he": "קושרות זנבות"
+              }
+            },
+            {
+              "e": "🎶",
+              "label": {
+                "en": "Sing all night",
+                "pt": "Cantam a noite toda",
+                "he": "שרות כל הלילה"
+              }
+            }
+          ],
+          "answer": 0
+        }
+      },
+      "say": {
+        "en": "Sea otters sleep floating in the sea. What do they do so the waves don't carry them away from each other: hold hands, tie their tails together, or sing all night?",
+        "pt": "As lontras-marinhas dormem a boiar no mar. O que fazem para as ondas não as afastarem: dão as mãos, atam as caudas, ou cantam a noite toda?",
+        "he": "לוטרות ים ישנות כשהן צפות בים. מה הן עושות כדי שהגלים לא ירחיקו אותן זו מזו: מחזיקות ידיים, קושרות את הזנבות, או שרות כל הלילה?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🦦",
+          "x": 140,
+          "y": 140,
+          "s": 110
+        },
+        {
+          "e": "🤝",
+          "x": 205,
+          "y": 130,
+          "s": 50
+        },
+        {
+          "e": "🦦",
+          "x": 270,
+          "y": 140,
+          "s": 110
+        },
+        {
+          "e": "🌿",
+          "x": 330,
+          "y": 220,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🤝",
+            "label": {
+              "en": "Hold hands",
+              "pt": "Dão as mãos",
+              "he": "מחזיקות ידיים"
+            }
+          },
+          {
+            "e": "🪢",
+            "label": {
+              "en": "Tie their tails",
+              "pt": "Atam as caudas",
+              "he": "קושרות זנבות"
+            }
+          },
+          {
+            "e": "🎶",
+            "label": {
+              "en": "Sing all night",
+              "pt": "Cantam a noite toda",
+              "he": "שרות כל הלילה"
+            }
+          }
+        ],
+        "answer": 0,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "They hold hands! Sea otters sometimes hold each other's paws while they float and sleep, so the sea doesn't pull them apart. Mothers often hold their babies close too. Otters also wrap themselves in long seaweed, called kelp, like a blanket that keeps them in place.",
+      "pt": "Dão as mãos! Às vezes as lontras-marinhas seguram as patas umas das outras enquanto boiam e dormem, para o mar não as separar. As mães também seguram muitas vezes as crias perto delas. As lontras também se enrolam em algas compridas, chamadas kelp, como um cobertor que as segura no sítio.",
+      "he": "הן מחזיקות ידיים! לפעמים לוטרות ים מחזיקות זו לזו את הכפות בזמן שהן צפות וישנות, כדי שהים לא יפריד ביניהן. גם אמהות מחזיקות הרבה פעמים את הגורים קרוב אליהן. הלוטרות גם מתעטפות באצות ארוכות, כמו שמיכה שמחזיקה אותן במקום."
+    }
+  },
+  "share": {
+    "en": "Tonight, hold hands with someone in your family like a sea otter for one minute.",
+    "pt": "Hoje à noite, dá a mão a alguém da família durante um minuto, como uma lontra-marinha.",
+    "he": "הערב, תחזיקו ידיים עם מישהו מהמשפחה דקה אחת, כמו לוטרות ים."
+  },
+  "related": [
+    "dolphin-half-sleep",
+    "wombat-cubes"
+  ],
+  "source": {
+    "title": "Discover Magazine: Sea Otters Hold Hands While Sleeping",
+    "url": "https://discovermagazine.com/planet-earth/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle",
+    "note": "Sea otters sometimes hold paws while floating and sleeping; the habit is relatively rare but well documented."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

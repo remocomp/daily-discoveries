@@ -1,0 +1,183 @@
+{
+  "id": "dolphin-half-sleep",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#0288D1",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐬",
+          "x": 200,
+          "y": 130,
+          "s": 140,
+          "a": "bob"
+        },
+        {
+          "e": "👁️",
+          "x": 300,
+          "y": 60,
+          "s": 40
+        },
+        {
+          "e": "💤",
+          "x": 100,
+          "y": 60,
+          "s": 40,
+          "a": "blink"
+        }
+      ],
+      "shapes": [],
+      "bg": "#E1F5FE"
+    }
+  },
+  "title": {
+    "en": "How does a dolphin sleep?",
+    "pt": "Como dorme um golfinho?",
+    "he": "איך דולפין ישן?"
+  },
+  "hook": {
+    "en": "Dolphins live in the sea, but they have to come up to breathe air. So how can they sleep?",
+    "pt": "Os golfinhos vivem no mar, mas têm de vir à superfície respirar ar. Então como conseguem dormir?",
+    "he": "דולפינים חיים בים, אבל הם צריכים לעלות למעלה כדי לנשום אוויר. אז איך הם יכולים לישון?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🚫",
+              "label": {
+                "en": "It never sleeps",
+                "pt": "Nunca dorme",
+                "he": "בכלל לא ישן"
+              }
+            },
+            {
+              "e": "🧠",
+              "label": {
+                "en": "Half its brain sleeps",
+                "pt": "Metade do cérebro dorme",
+                "he": "חצי מוח ישן"
+              }
+            },
+            {
+              "e": "🏖️",
+              "label": {
+                "en": "On the beach",
+                "pt": "Na praia",
+                "he": "על החוף"
+              }
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "How does a dolphin sleep: it doesn't sleep at all, it sleeps with half of its brain at a time, or it sleeps on the beach?",
+        "pt": "Como dorme um golfinho: não dorme nada, dorme com metade do cérebro de cada vez, ou dorme na praia?",
+        "he": "איך דולפין ישן: הוא בכלל לא ישן, הוא ישן עם חצי מוח בכל פעם, או שהוא ישן על החוף?"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐬",
+          "x": 200,
+          "y": 140,
+          "s": 140
+        },
+        {
+          "e": "😴",
+          "x": 120,
+          "y": 50,
+          "s": 50
+        },
+        {
+          "e": "👀",
+          "x": 280,
+          "y": 50,
+          "s": 50
+        }
+      ],
+      "shapes": [],
+      "bg": "#E1F5FE"
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🚫",
+            "label": {
+              "en": "It never sleeps",
+              "pt": "Nunca dorme",
+              "he": "בכלל לא ישן"
+            }
+          },
+          {
+            "e": "🧠",
+            "label": {
+              "en": "Half its brain sleeps",
+              "pt": "Metade do cérebro dorme",
+              "he": "חצי מוח ישן"
+            }
+          },
+          {
+            "e": "🏖️",
+            "label": {
+              "en": "On the beach",
+              "pt": "Na praia",
+              "he": "על החוף"
+            }
+          }
+        ],
+        "answer": 1,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Half its brain sleeps! One half of a dolphin's brain rests while the other half stays awake, to remember to come up for air and to watch out for danger. Then they swap. The dolphin even keeps one eye open, the one connected to the awake half! Some birds can sleep like this too, even while flying.",
+      "pt": "Metade do cérebro dorme! Uma metade do cérebro do golfinho descansa enquanto a outra fica acordada, para se lembrar de vir respirar e para estar atenta aos perigos. Depois trocam. O golfinho até mantém um olho aberto, o que está ligado à metade acordada! Algumas aves também conseguem dormir assim, até enquanto voam.",
+      "he": "חצי מוח ישן! חצי אחד מהמוח של הדולפין נח, והחצי השני נשאר ער, כדי לזכור לעלות לנשום ולשמור מסכנות. אחר כך הם מתחלפים. הדולפין אפילו משאיר עין אחת פתוחה, זאת שמחוברת לחצי הער! יש גם ציפורים שיכולות לישון ככה, אפילו בזמן שהן עפות."
+    }
+  },
+  "share": {
+    "en": "Tonight, try to fall asleep with one eye open. Is it possible for you?",
+    "pt": "Hoje à noite, tenta adormecer com um olho aberto. Consegues?",
+    "he": "הלילה, נסו להירדם עם עין אחת פתוחה. זה אפשרי בשבילכם?"
+  },
+  "related": [
+    "otters-hands",
+    "octopus-hearts"
+  ],
+  "source": {
+    "title": "Wikipedia: Unihemispheric slow-wave sleep",
+    "url": "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep",
+    "note": "Dolphins and some birds sleep with one half of the brain at a time, keeping the eye linked to the awake half open."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

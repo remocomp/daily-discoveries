@@ -1,0 +1,271 @@
+{
+  "id": "grass-whistle",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#43A047",
+  "priority": 6,
+  "label": "craft",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌱",
+          "x": 120,
+          "y": 160,
+          "s": 90
+        },
+        {
+          "e": "👍",
+          "x": 250,
+          "y": 130,
+          "s": 80
+        },
+        {
+          "e": "🎺",
+          "x": 330,
+          "y": 60,
+          "s": 50,
+          "a": "wiggle"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "The grass trumpet",
+    "pt": "A trompete de relva",
+    "he": "חצוצרת דשא"
+  },
+  "hook": {
+    "en": "Can a single blade of grass make a really loud noise?",
+    "pt": "Será que uma folha de relva consegue fazer um barulho mesmo alto?",
+    "he": "האם עלה דשא אחד יכול לעשות רעש ממש חזק?"
+  },
+  "materials": [
+    {
+      "icon": "grass",
+      "name": {
+        "en": "A long, wide blade of grass",
+        "pt": "Uma folha de relva comprida e larga",
+        "he": "עלה דשא ארוך ורחב"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🌱",
+              "x": 200,
+              "y": 140,
+              "s": 120
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Outside, find a long, wide, flat blade of grass, as long as your thumb or longer.",
+        "pt": "Lá fora, procura uma folha de relva comprida, larga e lisa, do tamanho do teu polegar ou maior.",
+        "he": "בחוץ, מצאו עלה דשא ארוך, רחב ושטוח, באורך של האגודל או יותר."
+      },
+      "hint": {
+        "en": "The wider the blade, the louder the sound.",
+        "pt": "Quanto mais larga a folha, mais alto o som.",
+        "he": "ככל שהעלה רחב יותר, הקול חזק יותר."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 150,
+              "y": 60,
+              "w": 40,
+              "h": 150,
+              "f": "#F2C29B",
+              "rx": 20,
+              "s": "#D99E73",
+              "sw": 3
+            },
+            {
+              "k": "rect",
+              "x": 210,
+              "y": 60,
+              "w": 40,
+              "h": 150,
+              "f": "#F2C29B",
+              "rx": 20,
+              "s": "#D99E73",
+              "sw": 3
+            },
+            {
+              "k": "line",
+              "x1": 200,
+              "y1": 50,
+              "x2": 200,
+              "y2": 220,
+              "s": "#43A047",
+              "w": 5
+            },
+            {
+              "k": "circle",
+              "x": 200,
+              "y": 140,
+              "r": 14,
+              "f": "#FFFFFF",
+              "s": "#43A047",
+              "sw": 3
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Put your thumbs side by side, nails facing you. Hold the blade of grass stretched tight between them, top and bottom. There should be a small gap in the middle where you see the grass.",
+        "pt": "Põe os polegares lado a lado, com as unhas viradas para ti. Segura a folha de relva bem esticada entre eles, em cima e em baixo. Deve ficar um buraquinho no meio, onde vês a relva.",
+        "he": "שימו את האגודלים אחד ליד השני, עם הציפורניים אליכם. החזיקו את עלה הדשא מתוח חזק ביניהם, למעלה ולמטה. צריך להיות רווח קטן באמצע, שבו רואים את הדשא."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "😮",
+              "x": 120,
+              "y": 120,
+              "s": 80
+            },
+            {
+              "e": "👍",
+              "x": 220,
+              "y": 130,
+              "s": 70
+            },
+            {
+              "e": "📣",
+              "x": 320,
+              "y": 110,
+              "s": 60,
+              "a": "pulse"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Put your lips on the gap between your thumbs and blow hard. Did it squeak?",
+        "pt": "Encosta os lábios ao buraquinho entre os polegares e sopra com força. Guinchou?",
+        "he": "הצמידו את השפתיים לרווח בין האגודלים ונשפו חזק. זה צפצף?"
+      },
+      "hint": {
+        "en": "Keep trying: stretch the grass tighter, or move your thumbs a little.",
+        "pt": "Continua a tentar: estica mais a relva, ou mexe um pouco os polegares.",
+        "he": "תמשיכו לנסות: מתחו את הדשא חזק יותר, או הזיזו קצת את האגודלים."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🌱",
+          "x": 200,
+          "y": 130,
+          "s": 100,
+          "a": "wiggle"
+        },
+        {
+          "e": "🎵",
+          "x": 300,
+          "y": 60,
+          "s": 50,
+          "a": "bob"
+        },
+        {
+          "e": "🎵",
+          "x": 100,
+          "y": 60,
+          "s": 40,
+          "a": "bob",
+          "d": 0.5
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🌱",
+            "x": 200,
+            "y": 130,
+            "s": 100,
+            "a": "wiggle"
+          },
+          {
+            "e": "🎵",
+            "x": 300,
+            "y": 60,
+            "s": 50,
+            "a": "bob"
+          },
+          {
+            "e": "🎵",
+            "x": 100,
+            "y": 60,
+            "s": 40,
+            "a": "bob",
+            "d": 0.5
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "A real trumpet sound from grass! When you blow, the thin edge of the grass shakes back and forth very fast, hundreds of times every second. That fast shaking pushes the air and makes a loud sound, just like the reed in a clarinet. Stretch the grass tighter and the sound gets higher.",
+      "pt": "Um som de trompete a sério com relva! Quando sopras, a borda fina da relva treme para a frente e para trás muito depressa, centenas de vezes por segundo. Esse tremor rápido empurra o ar e faz um som alto, tal como a palheta de um clarinete. Estica mais a relva e o som fica mais agudo.",
+      "he": "צליל חצוצרה אמיתי מדשא! כשנושפים, הקצה הדק של הדשא רועד קדימה ואחורה ממש מהר, מאות פעמים בכל שנייה. הרעד המהיר הזה דוחף את האוויר ועושה קול חזק, בדיוק כמו העלה בקלרינט. מתחו את הדשא חזק יותר והקול נהיה גבוה יותר."
+    }
+  },
+  "share": {
+    "en": "Teach someone in your family to play the grass trumpet. Who can make the loudest sound?",
+    "pt": "Ensina alguém da família a tocar a trompete de relva. Quem faz o som mais alto?",
+    "he": "למדו מישהו מהמשפחה לנגן בחצוצרת דשא. מי עושה את הקול הכי חזק?"
+  },
+  "related": [
+    "bottle-music",
+    "tickle-yourself"
+  ],
+  "source": {
+    "title": "Ranger Rick: Whistle With a Blade of Grass",
+    "url": "https://rangerrick.org/crafts_activities/whistle-with-a-blade-of-grass/",
+    "note": "Hold a wide blade of grass tight between your thumbs, leaving a gap, and blow into the gap to make a loud sound."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

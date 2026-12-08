@@ -1,0 +1,240 @@
+{
+  "id": "wombat-cubes",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#795548",
+  "priority": 7,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐾",
+          "x": 80,
+          "y": 80,
+          "s": 60
+        },
+        {
+          "e": "❓",
+          "x": 320,
+          "y": 70,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 150,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        },
+        {
+          "k": "rect",
+          "x": 195,
+          "y": 175,
+          "w": 30,
+          "h": 30,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        },
+        {
+          "k": "rect",
+          "x": 234,
+          "y": 168,
+          "w": 36,
+          "h": 36,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "The animal with square poo",
+    "pt": "O animal que faz cocó aos quadrados",
+    "he": "החיה שעושה קקי מרובע"
+  },
+  "hook": {
+    "en": "In Australia there's an animal called a wombat. Its poo has a very strange shape!",
+    "pt": "Na Austrália há um animal chamado vombate. O cocó dele tem uma forma muito estranha!",
+    "he": "באוסטרליה יש חיה שנקראת וומבט. לקקי שלה יש צורה מאוד מוזרה!"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "⚽",
+              "label": {
+                "en": "Round like a ball",
+                "pt": "Redondo como uma bola",
+                "he": "עגול כמו כדור"
+              }
+            },
+            {
+              "e": "🎲",
+              "label": {
+                "en": "A cube",
+                "pt": "Um cubo",
+                "he": "קובייה"
+              }
+            },
+            {
+              "e": "⭐",
+              "label": {
+                "en": "A star",
+                "pt": "Uma estrela",
+                "he": "כוכב"
+              }
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "What shape is a wombat's poo: round like a ball, shaped like a cube, or shaped like a star?",
+        "pt": "Que forma tem o cocó do vombate: redondo como uma bola, em forma de cubo, ou em forma de estrela?",
+        "he": "איזו צורה יש לקקי של וומבט: עגול כמו כדור, בצורת קובייה, או בצורת כוכב?"
+      },
+      "hint": {
+        "en": "Yes, this is a real question!",
+        "pt": "Sim, esta pergunta é a sério!",
+        "he": "כן, זאת שאלה אמיתית!"
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🎲",
+          "x": 320,
+          "y": 70,
+          "s": 60
+        },
+        {
+          "e": "😲",
+          "x": 80,
+          "y": 70,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 150,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        },
+        {
+          "k": "rect",
+          "x": 195,
+          "y": 175,
+          "w": 30,
+          "h": 30,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        },
+        {
+          "k": "rect",
+          "x": 234,
+          "y": 168,
+          "w": 36,
+          "h": 36,
+          "f": "#795548",
+          "rx": 6,
+          "s": "#4E342E",
+          "sw": 3
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "⚽",
+            "label": {
+              "en": "Round like a ball",
+              "pt": "Redondo como uma bola",
+              "he": "עגול כמו כדור"
+            }
+          },
+          {
+            "e": "🎲",
+            "label": {
+              "en": "A cube",
+              "pt": "Um cubo",
+              "he": "קובייה"
+            }
+          },
+          {
+            "e": "⭐",
+            "label": {
+              "en": "A star",
+              "pt": "Uma estrela",
+              "he": "כוכב"
+            }
+          }
+        ],
+        "answer": 1,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "Cubes! Wombats are the only animals known to make cube-shaped poo. Scientists studied it and found the secret is in the wombat's intestines: some parts are stiff and some are stretchy, so the poo gets squeezed into flat sides and corners. Wombats leave their cubes on rocks and logs, like messages for other wombats. And because they're cubes, they don't roll away!",
+      "pt": "Cubos! Os vombates são os únicos animais conhecidos que fazem cocó em forma de cubo. Os cientistas estudaram isto e descobriram que o segredo está nos intestinos do vombate: umas partes são rijas e outras esticam, por isso o cocó fica apertado com lados planos e cantos. Os vombates deixam os cubos em cima de pedras e troncos, como mensagens para outros vombates. E como são cubos, não rebolam!",
+      "he": "קוביות! וומבטים הם החיות היחידות שידוע שהן עושות קקי בצורת קובייה. מדענים חקרו את זה וגילו שהסוד נמצא במעיים של הוומבט: חלקים בהם נוקשים וחלקים נמתחים, אז הקקי נלחץ לצדדים שטוחים ופינות. וומבטים משאירים את הקוביות על סלעים וגזעי עצים, כמו הודעות לוומבטים אחרים. ובגלל שהן קוביות, הן לא מתגלגלות!"
+    }
+  },
+  "share": {
+    "en": "Ask someone in your family to guess the shape of wombat poo. Nobody ever gets it right!",
+    "pt": "Pede a alguém da família para adivinhar a forma do cocó do vombate. Ninguém acerta!",
+    "he": "בקשו ממישהו מהמשפחה לנחש את הצורה של קקי של וומבט. אף אחד לא מנחש נכון!"
+  },
+  "related": [
+    "octopus-hearts",
+    "otters-hands"
+  ],
+  "source": {
+    "title": "Wikipedia: Wombat",
+    "url": "https://en.wikipedia.org/wiki/Wombat",
+    "note": "Wombats produce cube-shaped faeces, formed by varying stiffness of the intestine walls; they use them to mark territory."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

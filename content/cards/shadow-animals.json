@@ -1,0 +1,265 @@
+{
+  "id": "shadow-animals",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#37474F",
+  "priority": 6,
+  "label": "craft",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🐕",
+          "x": 220,
+          "y": 130,
+          "s": 120,
+          "a": "shadow"
+        },
+        {
+          "e": "🔦",
+          "x": 60,
+          "y": 210,
+          "s": 60
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 260,
+          "f": "#FFF8E1",
+          "rx": 0,
+          "o": 0.0
+        }
+      ],
+      "bg": "#FFE082"
+    }
+  },
+  "title": {
+    "en": "Animal shadows",
+    "pt": "Sombras de animais",
+    "he": "צללי חיות"
+  },
+  "hook": {
+    "en": "Can your two hands turn into a dog, a bird, and a rabbit on the wall?",
+    "pt": "Será que as tuas duas mãos se transformam num cão, num pássaro e num coelho na parede?",
+    "he": "האם שתי הידיים שלכם יכולות להפוך לכלב, לציפור ולארנב על הקיר?"
+  },
+  "materials": [
+    {
+      "icon": "lamp",
+      "name": {
+        "en": "A torch or a lamp, in a dark room",
+        "pt": "Uma lanterna ou um candeeiro, num quarto escuro",
+        "he": "פנס או מנורה, בחדר חשוך"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🔦",
+              "x": 80,
+              "y": 180,
+              "s": 70
+            },
+            {
+              "e": "✋",
+              "x": 200,
+              "y": 140,
+              "s": 70
+            }
+          ],
+          "shapes": [],
+          "bg": "#FFE082"
+        }
+      },
+      "say": {
+        "en": "In a dark room, shine a torch or a lamp at a light-colored wall. Put your hand between the light and the wall.",
+        "pt": "Num quarto escuro, aponta uma lanterna ou um candeeiro para uma parede clara. Põe a mão entre a luz e a parede.",
+        "he": "בחדר חשוך, כוונו פנס או מנורה לקיר בהיר. שימו את היד בין האור לבין הקיר."
+      },
+      "hint": {
+        "en": "Ask someone to hold the light for you, so both your hands are free.",
+        "pt": "Pede a alguém para segurar a luz, para teres as duas mãos livres.",
+        "he": "בקשו ממישהו להחזיק את האור, כדי ששתי הידיים שלכם יהיו פנויות."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🕊️",
+              "x": 200,
+              "y": 120,
+              "s": 130,
+              "a": "shadow"
+            }
+          ],
+          "shapes": [],
+          "bg": "#FFE082"
+        }
+      },
+      "say": {
+        "en": "Bird: cross your hands at the wrists, palms facing you, and hook your thumbs together. Spread your fingers and flap them like wings!",
+        "pt": "Pássaro: cruza as mãos pelos pulsos, com as palmas viradas para ti, e engancha os polegares. Abre os dedos e mexe-os como asas!",
+        "he": "ציפור: הצליבו את הידיים בפרקים, כפות הידיים אליכם, ושלבו את האגודלים. פתחו את האצבעות ונפנפו בהן כמו כנפיים!"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🐕",
+              "x": 200,
+              "y": 130,
+              "s": 130,
+              "a": "shadow"
+            }
+          ],
+          "shapes": [],
+          "bg": "#FFE082"
+        }
+      },
+      "say": {
+        "en": "Dog: put your hand flat, sideways. Your thumb up makes the ear, and move your little finger down and up to open the mouth. Can you make it bark?",
+        "pt": "Cão: põe a mão direita, de lado. O polegar para cima faz a orelha, e mexe o mindinho para baixo e para cima para abrir a boca. Consegues pô-lo a ladrar?",
+        "he": "כלב: שימו את היד ישרה, על הצד. האגודל למעלה הוא האוזן, והזיזו את הזרת למטה ולמעלה כדי לפתוח את הפה. אתם יכולים לגרום לו לנבוח?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🐇",
+              "x": 200,
+              "y": 130,
+              "s": 130,
+              "a": "shadow"
+            }
+          ],
+          "shapes": [],
+          "bg": "#FFE082"
+        }
+      },
+      "say": {
+        "en": "Rabbit: make a fist and lift two fingers up for the ears. Now move the light closer to your hand and farther away. What happens to the shadow?",
+        "pt": "Coelho: fecha a mão e levanta dois dedos para fazer as orelhas. Agora aproxima e afasta a luz da mão. O que acontece à sombra?",
+        "he": "ארנב: סגרו אגרוף והרימו שתי אצבעות בשביל האוזניים. עכשיו קרבו את האור ליד והרחיקו אותו. מה קורה לצל?"
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🔦",
+          "x": 60,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "✋",
+          "x": 160,
+          "y": 150,
+          "s": 50
+        }
+      ],
+      "shapes": [
+        {
+          "k": "path",
+          "d": "M80 190 L300 40 L300 240 Z",
+          "f": "#FFF59D",
+          "s": "none",
+          "w": 0,
+          "o": 0.6
+        },
+        {
+          "k": "rect",
+          "x": 300,
+          "y": 30,
+          "w": 20,
+          "h": 220,
+          "f": "#8D6E63",
+          "rx": 0
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🔦",
+            "x": 60,
+            "y": 200,
+            "s": 50
+          },
+          {
+            "e": "✋",
+            "x": 170,
+            "y": 140,
+            "s": 50
+          },
+          {
+            "e": "🐕",
+            "x": 290,
+            "y": 130,
+            "s": 100,
+            "a": "shadow"
+          }
+        ],
+        "shapes": [],
+        "bg": "#FFE082"
+      }
+    },
+    "say": {
+      "en": "Your hands blocked the light! Light travels in straight lines, so where your hand is in the way, the light can't reach the wall, and you see a dark shape. When the light comes closer to your hand, the shadow grows huge. Long ago, before television, families made whole shows with hand shadows on the wall.",
+      "pt": "As tuas mãos taparam a luz! A luz anda em linha reta, por isso onde a tua mão está no caminho, a luz não chega à parede e vês uma forma escura. Quando a luz se aproxima da mão, a sombra fica enorme. Há muito tempo, antes da televisão, as famílias faziam espetáculos inteiros com sombras de mãos na parede.",
+      "he": "הידיים שלכם חסמו את האור! אור נע בקווים ישרים, אז איפה שהיד מפריעה בדרך, האור לא מגיע לקיר ורואים צורה כהה. כשהאור מתקרב ליד, הצל נהיה ענק. לפני הרבה שנים, לפני שהייתה טלוויזיה, משפחות עשו הצגות שלמות עם צללי ידיים על הקיר."
+    }
+  },
+  "share": {
+    "en": "Put on a shadow show for your family before bed. Can you invent a new animal?",
+    "pt": "Faz um espetáculo de sombras para a família antes de dormir. Consegues inventar um animal novo?",
+    "he": "תעשו הצגת צללים למשפחה לפני השינה. אתם יכולים להמציא חיה חדשה?"
+  },
+  "related": [
+    "lemon-ink",
+    "bottle-music"
+  ],
+  "source": {
+    "title": "Wikipedia: Shadowgraphy (performing art)",
+    "url": "https://en.wikipedia.org/wiki/Shadowgraphy_(performing_art)",
+    "note": "Shadowgraphy is the art of making figures such as birds, dogs and rabbits with hand shadows; it was popular before electric light and cinema."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

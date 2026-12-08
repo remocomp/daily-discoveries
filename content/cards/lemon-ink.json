@@ -1,0 +1,305 @@
+{
+  "id": "lemon-ink",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FBC02D",
+  "priority": 7,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍋",
+          "x": 100,
+          "y": 130,
+          "s": 90
+        },
+        {
+          "e": "📜",
+          "x": 260,
+          "y": 130,
+          "s": 130
+        },
+        {
+          "e": "🕵️",
+          "x": 330,
+          "y": 50,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Secret lemon ink",
+    "pt": "Tinta secreta de limão",
+    "he": "דיו סודי מלימון"
+  },
+  "hook": {
+    "en": "Can you write a secret message that nobody can see, until you warm it up?",
+    "pt": "Consegues escrever uma mensagem secreta que ninguém vê, até a aqueceres?",
+    "he": "אפשר לכתוב הודעה סודית שאף אחד לא רואה, עד שמחממים אותה?"
+  },
+  "materials": [
+    {
+      "icon": "lemon",
+      "name": {
+        "en": "Half a lemon",
+        "pt": "Meio limão",
+        "he": "חצי לימון"
+      }
+    },
+    {
+      "icon": "glass",
+      "name": {
+        "en": "A small cup",
+        "pt": "Um copo pequeno",
+        "he": "כוס קטנה"
+      }
+    },
+    {
+      "icon": "stick",
+      "name": {
+        "en": "A cotton bud",
+        "pt": "Um cotonete",
+        "he": "מקלון אוזניים"
+      }
+    },
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🍋",
+              "x": 140,
+              "y": 120,
+              "s": 90
+            },
+            {
+              "e": "🥛",
+              "x": 260,
+              "y": 150,
+              "s": 90
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Squeeze the lemon juice into a small cup. Add a few drops of water and stir.",
+        "pt": "Espreme o sumo do limão para um copo pequeno. Junta umas gotas de água e mexe.",
+        "he": "סחטו את מיץ הלימון לכוס קטנה. הוסיפו כמה טיפות מים וערבבו."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🖌️",
+              "x": 300,
+              "y": 80,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 100,
+              "y": 50,
+              "w": 180,
+              "h": 180,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "text",
+              "x": 190,
+              "y": 140,
+              "t": "★ 🙂",
+              "size": 40,
+              "f": "#FFF9C4"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Dip the cotton bud in the juice and write a short secret message or draw a picture on the paper. Let it dry completely. It disappears!",
+        "pt": "Molha o cotonete no sumo e escreve uma mensagem secreta curta ou faz um desenho no papel. Deixa secar bem. Desaparece!",
+        "he": "טבלו את המקלון במיץ וכתבו הודעה סודית קצרה או ציירו ציור על הדף. חכו שיתייבש לגמרי. זה נעלם!"
+      },
+      "hint": {
+        "en": "Use plenty of juice, and wait about ten minutes for it to dry.",
+        "pt": "Usa bastante sumo e espera uns dez minutos para secar.",
+        "he": "השתמשו בהרבה מיץ, וחכו בערך עשר דקות שיתייבש."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧑",
+              "x": 310,
+              "y": 120,
+              "s": 90
+            },
+            {
+              "e": "💨",
+              "x": 230,
+              "y": 120,
+              "s": 60
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 60,
+              "y": 50,
+              "w": 140,
+              "h": 160,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "text",
+              "x": 130,
+              "y": 130,
+              "t": "★ 🙂",
+              "size": 34,
+              "f": "#A1887F",
+              "a": "appear"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Ask a grown-up to warm the paper with a hair dryer on hot, or with an iron. Watch your secret message appear!",
+        "pt": "Pede a um adulto para aquecer o papel com o secador no quente, ou com o ferro de engomar. Vê a tua mensagem secreta aparecer!",
+        "he": "בקשו ממבוגר לחמם את הדף עם מייבש שיער על חם, או עם מגהץ. תראו איך ההודעה הסודית מופיעה!"
+      },
+      "hint": {
+        "en": "Only a grown-up uses the heat. Never put paper near a flame.",
+        "pt": "Só um adulto usa o calor. Nunca ponhas papel perto de uma chama.",
+        "he": "רק מבוגר משתמש בחום. אף פעם לא שמים נייר ליד אש."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 100,
+          "y": 40,
+          "w": 200,
+          "h": 180,
+          "f": "#FFFFFF",
+          "rx": 6,
+          "s": "#BDB2A0"
+        },
+        {
+          "k": "text",
+          "x": 200,
+          "y": 135,
+          "t": "★ 🙂",
+          "size": 50,
+          "f": "#8D6E63"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🍋",
+            "x": 80,
+            "y": 200,
+            "s": 60
+          },
+          {
+            "e": "🔥",
+            "x": 330,
+            "y": 200,
+            "s": 50
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 100,
+            "y": 40,
+            "w": 200,
+            "h": 160,
+            "f": "#FFFFFF",
+            "rx": 6,
+            "s": "#BDB2A0"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 125,
+            "t": "★ 🙂",
+            "size": 50,
+            "f": "#8D6E63"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "Your message appeared! Lemon juice is clear when it dries, so you can't see it. But it has sugars and other stuff inside that burn and turn brown with heat much faster than the paper does. So the writing turns brown first. Spies used invisible inks like this to send secret messages long ago.",
+      "pt": "A tua mensagem apareceu! O sumo de limão fica transparente quando seca, por isso não se vê. Mas tem açúcares e outras coisas lá dentro que queimam e ficam castanhas com o calor muito mais depressa do que o papel. Por isso a escrita fica castanha primeiro. Há muito tempo, os espiões usavam tintas invisíveis assim para mandar mensagens secretas.",
+      "he": "ההודעה שלכם הופיעה! מיץ לימון שקוף כשהוא מתייבש, ולכן לא רואים אותו. אבל יש בו סוכרים וחומרים אחרים שנשרפים ומשחימים מחום הרבה יותר מהר מהנייר. אז הכתב נהיה חום קודם. לפני הרבה שנים, מרגלים השתמשו בדיו נעלם כזה כדי לשלוח הודעות סודיות."
+    }
+  },
+  "share": {
+    "en": "Write a secret note for someone in your family, and tell them it can only be read with a grown-up and some heat.",
+    "pt": "Escreve uma mensagem secreta para alguém da família e diz-lhe que só se lê com um adulto e um pouco de calor.",
+    "he": "כתבו פתק סודי למישהו מהמשפחה, ותגידו לו שאפשר לקרוא אותו רק עם מבוגר וקצת חום."
+  },
+  "related": [
+    "mirror-writing",
+    "shadow-animals"
+  ],
+  "source": {
+    "title": "Wikipedia: Invisible ink",
+    "url": "https://en.wikipedia.org/wiki/Invisible_ink",
+    "note": "Lemon juice writing is invisible when dry and turns brown when the paper is heated, because it chars before the paper does."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

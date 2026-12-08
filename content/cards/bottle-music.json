@@ -1,0 +1,733 @@
+{
+  "id": "bottle-music",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "experiment",
+    "hands-on"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#1E88E5",
+  "priority": 6,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🎶",
+          "x": 330,
+          "y": 40,
+          "s": 50,
+          "a": "bob"
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 70,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 145,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 220,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 295,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 73,
+          "y": 190,
+          "w": 44,
+          "h": 37,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 148,
+          "y": 150,
+          "w": 44,
+          "h": 77,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 223,
+          "y": 110,
+          "w": 44,
+          "h": 117,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 298,
+          "y": 80,
+          "w": 44,
+          "h": 147,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Bottle music",
+    "pt": "Música com garrafas",
+    "he": "מוזיקה של בקבוקים"
+  },
+  "hook": {
+    "en": "Can a few bottles of water play a tune? And why do they sound backwards?",
+    "pt": "Será que umas garrafas com água conseguem tocar uma música? E porque é que soam ao contrário?",
+    "he": "האם כמה בקבוקים עם מים יכולים לנגן מנגינה? ולמה הם נשמעים הפוך?"
+  },
+  "materials": [
+    {
+      "icon": "bottle",
+      "name": {
+        "en": "Four glass bottles, the same size",
+        "pt": "Quatro garrafas de vidro iguais",
+        "he": "ארבעה בקבוקי זכוכית באותו גודל"
+      }
+    },
+    {
+      "icon": "water",
+      "name": {
+        "en": "Water",
+        "pt": "Água",
+        "he": "מים"
+      }
+    },
+    {
+      "icon": "spoon",
+      "name": {
+        "en": "A metal spoon",
+        "pt": "Uma colher de metal",
+        "he": "כפית מתכת"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 70,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 145,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 220,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 295,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 73,
+              "y": 190,
+              "w": 44,
+              "h": 37,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 148,
+              "y": 150,
+              "w": 44,
+              "h": 77,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 223,
+              "y": 110,
+              "w": 44,
+              "h": 117,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 298,
+              "y": 80,
+              "w": 44,
+              "h": 147,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Fill four bottles with different amounts of water: a little, more, more, and almost full. Line them up.",
+        "pt": "Enche quatro garrafas com quantidades diferentes de água: pouca, mais, mais, e quase cheia. Põe-nas em fila.",
+        "he": "מלאו ארבעה בקבוקים בכמויות שונות של מים: קצת, יותר, יותר, וכמעט מלא. סדרו אותם בשורה."
+      },
+      "hint": {
+        "en": "Do it over a sink or a towel, and stand the bottles on a table so they don't fall.",
+        "pt": "Faz isto por cima do lava-loiça ou de uma toalha, e põe as garrafas numa mesa para não caírem.",
+        "he": "עשו את זה מעל כיור או מגבת, והעמידו את הבקבוקים על שולחן כדי שלא ייפלו."
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🥄",
+              "x": 120,
+              "y": 40,
+              "s": 50,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 70,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 145,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 220,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 295,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 73,
+              "y": 190,
+              "w": 44,
+              "h": 37,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 148,
+              "y": 150,
+              "w": 44,
+              "h": 77,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 223,
+              "y": 110,
+              "w": 44,
+              "h": 117,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 298,
+              "y": 80,
+              "w": 44,
+              "h": 147,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Tap each bottle gently with the spoon, from left to right. Which one sounds highest?",
+        "pt": "Bate devagar em cada garrafa com a colher, da esquerda para a direita. Qual soa mais agudo?",
+        "he": "הקישו בעדינות על כל בקבוק עם הכפית, משמאל לימין. איזה נשמע הכי גבוה?"
+      },
+      "hint": {
+        "en": "Tap gently, it's glass!",
+        "pt": "Bate devagarinho, é vidro!",
+        "he": "בעדינות, זו זכוכית!"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "😗",
+              "x": 95,
+              "y": 30,
+              "s": 50
+            },
+            {
+              "e": "💨",
+              "x": 140,
+              "y": 40,
+              "s": 30
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 70,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 145,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 220,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 295,
+              "y": 60,
+              "w": 50,
+              "h": 170,
+              "f": "#E3F2FD",
+              "rx": 14,
+              "s": "#64B5F6",
+              "sw": 4
+            },
+            {
+              "k": "rect",
+              "x": 73,
+              "y": 190,
+              "w": 44,
+              "h": 37,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 148,
+              "y": 150,
+              "w": 44,
+              "h": 77,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 223,
+              "y": 110,
+              "w": 44,
+              "h": 117,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            },
+            {
+              "k": "rect",
+              "x": 298,
+              "y": 80,
+              "w": 44,
+              "h": 147,
+              "f": "#42A5F5",
+              "rx": 10,
+              "o": 0.8
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now blow across the top of each bottle, like blowing over a straw, to make a hooting sound. Which one sounds highest now?",
+        "pt": "Agora sopra por cima da boca de cada garrafa, para fazer um som de mocho. Qual soa mais agudo agora?",
+        "he": "עכשיו נשפו מעל הפתח של כל בקבוק, כדי לעשות קול של ינשוף. איזה נשמע הכי גבוה עכשיו?"
+      },
+      "hint": {
+        "en": "Put your bottom lip against the edge and blow softly across the opening.",
+        "pt": "Encosta o lábio de baixo à borda e sopra devagar por cima da abertura.",
+        "he": "הצמידו את השפה התחתונה לשפת הבקבוק ונשפו בעדינות מעל הפתח."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🥄",
+          "x": 90,
+          "y": 40,
+          "s": 40
+        },
+        {
+          "e": "💨",
+          "x": 320,
+          "y": 40,
+          "s": 40
+        }
+      ],
+      "shapes": [
+        {
+          "k": "rect",
+          "x": 70,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 145,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 220,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 295,
+          "y": 60,
+          "w": 50,
+          "h": 170,
+          "f": "#E3F2FD",
+          "rx": 14,
+          "s": "#64B5F6",
+          "sw": 4
+        },
+        {
+          "k": "rect",
+          "x": 73,
+          "y": 190,
+          "w": 44,
+          "h": 37,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 148,
+          "y": 150,
+          "w": 44,
+          "h": 77,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 223,
+          "y": 110,
+          "w": 44,
+          "h": 117,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "rect",
+          "x": 298,
+          "y": 80,
+          "w": 44,
+          "h": 147,
+          "f": "#42A5F5",
+          "rx": 10,
+          "o": 0.8
+        },
+        {
+          "k": "arrow",
+          "x1": 110,
+          "y1": 250,
+          "x2": 330,
+          "y2": 250,
+          "s": "#1E88E5",
+          "w": 4
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🥄",
+            "x": 90,
+            "y": 40,
+            "s": 40
+          },
+          {
+            "e": "💨",
+            "x": 320,
+            "y": 40,
+            "s": 40
+          }
+        ],
+        "shapes": [
+          {
+            "k": "rect",
+            "x": 70,
+            "y": 60,
+            "w": 50,
+            "h": 170,
+            "f": "#E3F2FD",
+            "rx": 14,
+            "s": "#64B5F6",
+            "sw": 4
+          },
+          {
+            "k": "rect",
+            "x": 145,
+            "y": 60,
+            "w": 50,
+            "h": 170,
+            "f": "#E3F2FD",
+            "rx": 14,
+            "s": "#64B5F6",
+            "sw": 4
+          },
+          {
+            "k": "rect",
+            "x": 220,
+            "y": 60,
+            "w": 50,
+            "h": 170,
+            "f": "#E3F2FD",
+            "rx": 14,
+            "s": "#64B5F6",
+            "sw": 4
+          },
+          {
+            "k": "rect",
+            "x": 295,
+            "y": 60,
+            "w": 50,
+            "h": 170,
+            "f": "#E3F2FD",
+            "rx": 14,
+            "s": "#64B5F6",
+            "sw": 4
+          },
+          {
+            "k": "rect",
+            "x": 73,
+            "y": 190,
+            "w": 44,
+            "h": 37,
+            "f": "#42A5F5",
+            "rx": 10,
+            "o": 0.8
+          },
+          {
+            "k": "rect",
+            "x": 148,
+            "y": 150,
+            "w": 44,
+            "h": 77,
+            "f": "#42A5F5",
+            "rx": 10,
+            "o": 0.8
+          },
+          {
+            "k": "rect",
+            "x": 223,
+            "y": 110,
+            "w": 44,
+            "h": 117,
+            "f": "#42A5F5",
+            "rx": 10,
+            "o": 0.8
+          },
+          {
+            "k": "rect",
+            "x": 298,
+            "y": 80,
+            "w": 44,
+            "h": 147,
+            "f": "#42A5F5",
+            "rx": 10,
+            "o": 0.8
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "They swap! When you tap, the glass and water shake together. More water is heavier and shakes slower, so the fullest bottle sounds lowest. When you blow, it's the air inside that shakes. The fullest bottle has the least air, and a small amount of air shakes faster, so now it sounds highest!",
+      "pt": "Trocam! Quando bates, o vidro e a água tremem juntos. Mais água é mais pesada e treme mais devagar, por isso a garrafa mais cheia soa mais grave. Quando sopras, é o ar lá dentro que treme. A garrafa mais cheia tem menos ar, e pouco ar treme mais depressa, por isso agora soa mais agudo!",
+      "he": "זה מתחלף! כשמקישים, הזכוכית והמים רועדים ביחד. יותר מים זה יותר כבד ורועד לאט יותר, אז הבקבוק הכי מלא נשמע הכי נמוך. כשנושפים, האוויר בפנים הוא שרועד. בבקבוק הכי מלא יש הכי מעט אוויר, ומעט אוויר רועד מהר יותר, אז עכשיו הוא נשמע הכי גבוה!"
+    }
+  },
+  "share": {
+    "en": "Add or pour out water until you can play a short tune, then give your family a concert.",
+    "pt": "Põe ou tira água até conseguires tocar uma musiquinha e depois faz um concerto para a família.",
+    "he": "הוסיפו או שפכו מים עד שתוכלו לנגן מנגינה קצרה, ואז תנו למשפחה הופעה."
+  },
+  "related": [
+    "grass-whistle",
+    "shadow-animals"
+  ],
+  "source": {
+    "title": "Wikipedia: Helmholtz resonance",
+    "url": "https://en.wikipedia.org/wiki/Helmholtz_resonance",
+    "note": "Blowing across a bottle makes the air inside resonate; less air volume gives a higher note."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

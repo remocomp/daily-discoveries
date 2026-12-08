@@ -15,11 +15,12 @@ const VOICE_LANG = { he: ['he', 'iw'], pt: ['pt-PT', 'pt'], en: ['en-GB', 'en'] 
 const MATERIAL_ICON = {
   paper: '📄', marker: '🖊️', books: '📚', coins: '🪙', tube: '🧻', tape: '🩹', glass: '🥛', water: '💧', plate: '🍽️',
   salt: '🧂', soap: '🧴', pencil: '✏️', scissors: '✂️', dice: '🎲', chair: '🪑', door: '🚪', cream: '🥛', jar: '🍯',
-  egg: '🥚', spoon: '🥄', milk: '🥛', colors: '🎨', stick: '🥢', fruit: '🍎', ball: '⚽', shoes: '👟', bread: '🍞'
+  egg: '🥚', spoon: '🥄', milk: '🥛', colors: '🎨', stick: '🥢', fruit: '🍎', ball: '⚽', shoes: '👟', bread: '🍞',
+  lemon: '🍋', lamp: '💡', mirror: '🪞', grass: '🌱', bottle: '🍾', friend: '🧑‍🤝‍🧑'
 };
 const TOPIC_ICON = {
   'human-body': '🫀', world: '🌍', space: '🚀', football: '⚽', origami: '📄', gymnastics: '🤸',
-  mathematics: '🔢', judo: '🥋', cooking: '🧁', magic: '🎩'
+  mathematics: '🔢', judo: '🥋', cooking: '🧁', magic: '🎩', surprise: '🎁'
 };
 
 const ICON = {
@@ -346,10 +347,10 @@ function finishView(card) {
     </div></section>`;
 }
 
-const TOPIC_ORDER = ['magic', 'human-body', 'world', 'space', 'football', 'origami', 'gymnastics', 'judo', 'cooking', 'mathematics'];
+const TOPIC_ORDER = ['surprise', 'magic', 'human-body', 'world', 'space', 'football', 'origami', 'gymnastics', 'judo', 'cooking', 'mathematics'];
 const TOPIC_COLOR = {
   magic: '#7B4DFF', 'human-body': '#E53935', world: '#1E88E5', space: '#3949AB', football: '#2E7D32',
-  origami: '#FF8A65', gymnastics: '#EC407A', judo: '#1565C0', cooking: '#F9A825', mathematics: '#00897B'
+  origami: '#FF8A65', gymnastics: '#EC407A', judo: '#1565C0', cooking: '#F9A825', mathematics: '#00897B', surprise: '#FF4081'
 };
 
 // done, started, new (can start today), locked (new but today's 3 are used)

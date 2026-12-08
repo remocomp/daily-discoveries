@@ -1,0 +1,199 @@
+{
+  "id": "tickle-yourself",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "experiment"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FF7043",
+  "priority": 7,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🤭",
+          "x": 140,
+          "y": 130,
+          "s": 110,
+          "a": "wiggle"
+        },
+        {
+          "e": "🪶",
+          "x": 270,
+          "y": 110,
+          "s": 80,
+          "a": "swing"
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Can you tickle yourself?",
+    "pt": "Consegues fazer cócegas a ti próprio?",
+    "he": "אפשר לדגדג את עצמכם?"
+  },
+  "hook": {
+    "en": "Someone else can make you giggle with one finger. Can you do it to yourself?",
+    "pt": "Outra pessoa consegue pôr-te a rir com um dedo. E tu consegues fazer isso a ti próprio?",
+    "he": "מישהו אחר יכול להצחיק אתכם עם אצבע אחת. אתם יכולים לעשות את זה לעצמכם?"
+  },
+  "materials": [
+    {
+      "icon": "friend",
+      "name": {
+        "en": "Someone in your family",
+        "pt": "Alguém da família",
+        "he": "מישהו מהמשפחה"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧒",
+              "x": 200,
+              "y": 130,
+              "s": 110
+            },
+            {
+              "e": "☝️",
+              "x": 290,
+              "y": 160,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Try to tickle yourself: under your arm, on your tummy, or the bottom of your foot. Does it tickle?",
+        "pt": "Tenta fazer cócegas a ti próprio: debaixo do braço, na barriga ou na planta do pé. Faz cócegas?",
+        "he": "נסו לדגדג את עצמכם: מתחת לזרוע, בבטן או בכף הרגל. זה מדגדג?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🧒",
+              "x": 140,
+              "y": 130,
+              "s": 110
+            },
+            {
+              "e": "🧑",
+              "x": 280,
+              "y": 130,
+              "s": 110
+            },
+            {
+              "e": "☝️",
+              "x": 210,
+              "y": 160,
+              "s": 50,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": []
+        }
+      },
+      "say": {
+        "en": "Now ask someone in your family to tickle you in exactly the same place, gently. What's the difference?",
+        "pt": "Agora pede a alguém da família para te fazer cócegas exatamente no mesmo sítio, com cuidado. Qual é a diferença?",
+        "he": "עכשיו בקשו ממישהו מהמשפחה לדגדג אתכם בדיוק באותו מקום, בעדינות. מה ההבדל?"
+      },
+      "hint": {
+        "en": "Say stop whenever you want, and they stop.",
+        "pt": "Diz pára quando quiseres, e a pessoa pára.",
+        "he": "תגידו די מתי שאתם רוצים, והוא מפסיק."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🧠",
+          "x": 200,
+          "y": 100,
+          "s": 100
+        },
+        {
+          "e": "🔮",
+          "x": 320,
+          "y": 70,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🧠",
+            "x": 200,
+            "y": 100,
+            "s": 100
+          },
+          {
+            "e": "🔮",
+            "x": 320,
+            "y": 70,
+            "s": 50
+          },
+          {
+            "e": "🤭",
+            "x": 90,
+            "y": 190,
+            "s": 60
+          }
+        ],
+        "shapes": []
+      }
+    },
+    "say": {
+      "en": "You can't really tickle yourself! Your brain always knows what your own hand is about to do, so it guesses exactly how the touch will feel, and the surprise is gone. Tickling needs surprise. When someone else does it, your brain can't predict it, so it tickles!",
+      "pt": "Não consegues mesmo fazer cócegas a ti próprio! O teu cérebro sabe sempre o que a tua mão vai fazer, por isso adivinha exatamente como vai ser o toque, e a surpresa desaparece. As cócegas precisam de surpresa. Quando é outra pessoa a fazer, o cérebro não consegue adivinhar, e faz cócegas!",
+      "he": "אי אפשר באמת לדגדג את עצמכם! המוח שלכם תמיד יודע מה היד שלכם עומדת לעשות, אז הוא מנחש בדיוק איך המגע ירגיש, וההפתעה נעלמת. דגדוג צריך הפתעה. כשמישהו אחר עושה את זה, המוח לא יכול לנחש מראש, ולכן זה מדגדג!"
+    }
+  },
+  "share": {
+    "en": "Challenge everyone in your family to tickle themselves. Can anyone do it?",
+    "pt": "Desafia toda a família a fazer cócegas a si própria. Alguém consegue?",
+    "he": "אתגרו את כל המשפחה לדגדג את עצמם. מישהו מצליח?"
+  },
+  "related": [
+    "mirror-writing",
+    "grass-whistle"
+  ],
+  "source": {
+    "title": "Wikipedia: Tickling",
+    "url": "https://en.wikipedia.org/wiki/Tickling",
+    "note": "People generally cannot tickle themselves because the brain predicts the sensation of its own movements and dampens it."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

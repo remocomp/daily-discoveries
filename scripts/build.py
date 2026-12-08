@@ -32,11 +32,12 @@ REQUIRED_AUDIO = ["he"]  # missing Hebrew blocks a card; pt/en fall back to the 
 VOICES = {"he": "he-IL-HilaNeural", "pt": "pt-PT-RaquelNeural", "en": "en-GB-SoniaNeural"}
 RATE = "-8%"
 TOPICS = {"human-body", "world", "space", "football", "origami", "gymnastics",
-          "mathematics", "judo", "cooking", "magic"}
+          "mathematics", "judo", "cooking", "magic", "surprise"}
 LABELS = {"illusion", "science", "stage-trick", "fiction", "craft", "puzzle"}
 MATERIAL_ICONS = {"paper", "marker", "books", "coins", "tube", "tape", "glass", "water", "plate", "salt", "soap",
                   "pencil", "scissors", "dice", "chair", "door", "cream", "jar", "egg", "spoon", "milk", "colors",
-                  "stick", "fruit", "ball", "shoes", "bread"}
+                  "stick", "fruit", "ball", "shoes", "bread",
+                  "lemon", "lamp", "mirror", "grass", "bottle", "friend"}
 ALTERNATIVES = {None, "screen"}
 
 

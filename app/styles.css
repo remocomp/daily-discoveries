@@ -286,3 +286,4 @@ html[lang="he"] .instr, html[lang="he"] .lead, html[lang="he"] .hintbox p, html[
 .movie .movie-f { opacity: 0; animation: movief 12s linear infinite; }
 .movie .movie-f:first-child { opacity: 1; }
 @keyframes movief { 0%, 19% { opacity: 1; } 20%, 100% { opacity: 0; } }
+.a-shadow { filter: brightness(0); opacity: .82; }

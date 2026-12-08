@@ -1,0 +1,185 @@
+{
+  "id": "banana-berry",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#FDD835",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍌",
+          "x": 120,
+          "y": 130,
+          "s": 110,
+          "a": "wiggle"
+        },
+        {
+          "e": "🍓",
+          "x": 280,
+          "y": 130,
+          "s": 100
+        },
+        {
+          "e": "❓",
+          "x": 200,
+          "y": 40,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "Is a banana a berry?",
+    "pt": "A banana é uma baga?",
+    "he": "האם בננה היא פרי יער?"
+  },
+  "hook": {
+    "en": "Scientists have a surprising rule for which fruits count as berries.",
+    "pt": "Os cientistas têm uma regra surpreendente para saber que frutos são bagas.",
+    "he": "למדענים יש כלל מפתיע שקובע אילו פירות נחשבים פירות יער."
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🍓",
+              "label": {
+                "en": "Strawberry",
+                "pt": "Morango",
+                "he": "תות שדה"
+              }
+            },
+            {
+              "e": "🍌",
+              "label": {
+                "en": "Banana",
+                "pt": "Banana",
+                "he": "בננה"
+              }
+            },
+            {
+              "e": "🍒",
+              "label": {
+                "en": "Cherry",
+                "pt": "Cereja",
+                "he": "דובדבן"
+              }
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "For scientists, only one of these is a real berry. Which one: the strawberry, the banana, or the cherry?",
+        "pt": "Para os cientistas, só um destes é uma baga verdadeira. Qual: o morango, a banana ou a cereja?",
+        "he": "לפי המדענים, רק אחד מאלה הוא פרי יער אמיתי, שנקרא ענבה. איזה: תות שדה, בננה או דובדבן?"
+      },
+      "hint": {
+        "en": "Real berries have their seeds inside, hidden in soft flesh.",
+        "pt": "As bagas verdadeiras têm as sementes lá dentro, escondidas na polpa.",
+        "he": "בפירות יער אמיתיים, הגרעינים נמצאים בפנים, מוסתרים בתוך הציפה."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🍌",
+          "x": 140,
+          "y": 130,
+          "s": 120
+        },
+        {
+          "e": "🍇",
+          "x": 270,
+          "y": 100,
+          "s": 60
+        },
+        {
+          "e": "🍅",
+          "x": 330,
+          "y": 180,
+          "s": 60
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🍓",
+            "label": {
+              "en": "Strawberry",
+              "pt": "Morango",
+              "he": "תות שדה"
+            }
+          },
+          {
+            "e": "🍌",
+            "label": {
+              "en": "Banana",
+              "pt": "Banana",
+              "he": "בננה"
+            }
+          },
+          {
+            "e": "🍒",
+            "label": {
+              "en": "Cherry",
+              "pt": "Cereja",
+              "he": "דובדבן"
+            }
+          }
+        ],
+        "answer": 1,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "The banana! For scientists, a berry is a fruit that grows from one flower, with seeds inside soft flesh. Bananas, grapes, tomatoes and even kiwis count. A strawberry wears its seeds on the outside, and a cherry hides one hard stone instead of seeds, so they're not real berries at all.",
+      "pt": "A banana! Para os cientistas, uma baga é um fruto que nasce de uma só flor, com as sementes dentro da polpa. As bananas, as uvas, os tomates e até os kiwis contam. O morango tem as sementes por fora, e a cereja esconde um caroço duro em vez de sementes, por isso não são bagas verdadeiras.",
+      "he": "הבננה! לפי המדענים, ענבה היא פרי שצומח מפרח אחד, עם גרעינים בתוך ציפה רכה. בננות, ענבים, עגבניות ואפילו קיווי נחשבים. לתות שדה יש גרעינים מבחוץ, ובדובדבן יש גלעין קשה אחד במקום גרעינים, אז הם בכלל לא פירות יער אמיתיים."
+    }
+  },
+  "share": {
+    "en": "At the next meal, check the fruit and vegetables on the table. Which ones have seeds inside?",
+    "pt": "Na próxima refeição, vê a fruta e os legumes na mesa. Quais têm sementes lá dentro?",
+    "he": "בארוחה הבאה, בדקו את הפירות והירקות על השולחן. לאילו יש גרעינים בפנים?"
+  },
+  "related": [
+    "honey-forever",
+    "flamingo-pink"
+  ],
+  "source": {
+    "title": "Wikipedia: Berry (botany)",
+    "url": "https://en.wikipedia.org/wiki/Berry_(botany)",
+    "note": "In botany, bananas, grapes and tomatoes are berries, while strawberries and raspberries are not."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

@@ -1,0 +1,259 @@
+{
+  "id": "mirror-writing",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "hands-on"
+  ],
+  "ages": [
+    7,
+    9
+  ],
+  "accent": "#5C6BC0",
+  "priority": 6,
+  "label": "craft",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🪞",
+          "x": 290,
+          "y": 130,
+          "s": 120
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 110,
+          "y": 130,
+          "t": "ƎM",
+          "size": 50,
+          "f": "#5C6BC0"
+        },
+        {
+          "k": "text",
+          "x": 290,
+          "y": 130,
+          "t": "ME",
+          "size": 30,
+          "f": "#5C6BC0"
+        }
+      ]
+    }
+  },
+  "title": {
+    "en": "Mirror writing",
+    "pt": "A escrita ao espelho",
+    "he": "כתב ראי"
+  },
+  "hook": {
+    "en": "Leonardo da Vinci wrote his notes backwards. Can you write a message only a mirror can read?",
+    "pt": "O Leonardo da Vinci escrevia as notas ao contrário. Consegues escrever uma mensagem que só um espelho consegue ler?",
+    "he": "לאונרדו דה וינצ'י כתב את הרשימות שלו הפוך. אתם יכולים לכתוב הודעה שרק מראה יכולה לקרוא?"
+  },
+  "materials": [
+    {
+      "icon": "paper",
+      "name": {
+        "en": "A sheet of paper",
+        "pt": "Uma folha de papel",
+        "he": "דף נייר"
+      }
+    },
+    {
+      "icon": "marker",
+      "name": {
+        "en": "A dark pen",
+        "pt": "Uma caneta escura",
+        "he": "עט או טוש כהה"
+      }
+    },
+    {
+      "icon": "mirror",
+      "name": {
+        "en": "A mirror",
+        "pt": "Um espelho",
+        "he": "מראה"
+      }
+    }
+  ],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "🪞",
+              "x": 300,
+              "y": 130,
+              "s": 110
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 60,
+              "y": 60,
+              "w": 160,
+              "h": 140,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "text",
+              "x": 140,
+              "y": 130,
+              "t": "ABC",
+              "size": 40,
+              "f": "#1D1B2F"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Write your name in big letters on the paper. Then hold it up facing a mirror. What happens to the letters?",
+        "pt": "Escreve o teu nome com letras grandes no papel. Depois mostra-o a um espelho. O que acontece às letras?",
+        "he": "כתבו את השם שלכם באותיות גדולות על הדף. אחר כך החזיקו אותו מול מראה. מה קורה לאותיות?"
+      }
+    },
+    {
+      "visual": {
+        "t": "scene",
+        "params": {
+          "items": [
+            {
+              "e": "✏️",
+              "x": 300,
+              "y": 80,
+              "s": 60,
+              "a": "wiggle"
+            }
+          ],
+          "shapes": [
+            {
+              "k": "rect",
+              "x": 80,
+              "y": 60,
+              "w": 180,
+              "h": 140,
+              "f": "#FFFFFF",
+              "rx": 6,
+              "s": "#BDB2A0"
+            },
+            {
+              "k": "text",
+              "x": 170,
+              "y": 130,
+              "t": "OMA",
+              "size": 40,
+              "f": "#5C6BC0"
+            }
+          ]
+        }
+      },
+      "say": {
+        "en": "Now try the opposite: write a word backwards, so the last letter comes first and each letter is flipped. Look at it in the mirror. Can you read it now?",
+        "pt": "Agora experimenta o contrário: escreve uma palavra ao contrário, com a última letra primeiro e cada letra virada. Olha para ela no espelho. Já consegues ler?",
+        "he": "עכשיו נסו את ההפך: כתבו מילה הפוכה, כך שהאות האחרונה באה ראשונה וכל אות הפוכה. הסתכלו עליה במראה. עכשיו אפשר לקרוא אותה?"
+      },
+      "hint": {
+        "en": "Tip: write on thin paper, then turn it over and trace the letters you see through the back.",
+        "pt": "Dica: escreve num papel fino, vira-o e passa por cima das letras que vês por trás.",
+        "he": "טיפ: כתבו על דף דק, הפכו אותו ועברו עם העט על האותיות שרואים מהצד השני."
+      },
+      "try": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🪞",
+          "x": 200,
+          "y": 130,
+          "s": 140
+        }
+      ],
+      "shapes": [
+        {
+          "k": "text",
+          "x": 90,
+          "y": 130,
+          "t": "ƎM",
+          "size": 40,
+          "f": "#5C6BC0"
+        },
+        {
+          "k": "text",
+          "x": 310,
+          "y": 130,
+          "t": "ME",
+          "size": 40,
+          "f": "#5C6BC0"
+        }
+      ]
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "scene",
+      "params": {
+        "items": [
+          {
+            "e": "🪞",
+            "x": 200,
+            "y": 130,
+            "s": 140
+          }
+        ],
+        "shapes": [
+          {
+            "k": "text",
+            "x": 90,
+            "y": 130,
+            "t": "ƎM",
+            "size": 40,
+            "f": "#5C6BC0"
+          },
+          {
+            "k": "text",
+            "x": 310,
+            "y": 130,
+            "t": "ME",
+            "size": 40,
+            "f": "#5C6BC0"
+          }
+        ]
+      }
+    },
+    "say": {
+      "en": "A mirror flips everything from side to side, so backwards writing turns the right way round! Leonardo da Vinci, a famous painter and inventor, filled thousands of pages with mirror writing. Nobody knows for sure why. Maybe because he was left-handed, and writing from right to left didn't smudge the ink.",
+      "pt": "Um espelho troca tudo da esquerda para a direita, por isso a escrita ao contrário fica direita! O Leonardo da Vinci, um pintor e inventor famoso, encheu milhares de páginas com escrita ao espelho. Ninguém sabe ao certo porquê. Talvez por ser canhoto, e escrever da direita para a esquerda não borrava a tinta.",
+      "he": "מראה הופכת הכל מצד לצד, אז כתב הפוך נהיה ישר! לאונרדו דה וינצ'י, צייר וממציא מפורסם, מילא אלפי דפים בכתב ראי. אף אחד לא יודע בדיוק למה. אולי כי הוא היה שמאלי, וכשכתב מימין לשמאל הדיו לא נמרח. ושימו לב: עברית כבר נכתבת מימין לשמאל, אז בעברית צריך להפוך גם את כיוון הכתיבה!"
+    }
+  },
+  "share": {
+    "en": "Write a mirror message for someone in your family and give them a mirror to read it.",
+    "pt": "Escreve uma mensagem ao espelho para alguém da família e dá-lhe um espelho para a ler.",
+    "he": "כתבו הודעת ראי למישהו מהמשפחה ותנו לו מראה כדי לקרוא אותה."
+  },
+  "related": [
+    "lemon-ink",
+    "tickle-yourself"
+  ],
+  "source": {
+    "title": "Wikipedia: Mirror writing",
+    "url": "https://en.wikipedia.org/wiki/Mirror_writing",
+    "note": "Leonardo da Vinci wrote most of his notes in mirror script; one theory is that, being left-handed, it avoided smudging."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}

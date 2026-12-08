@@ -1,0 +1,185 @@
+{
+  "id": "butterfly-feet",
+  "schema": 1,
+  "status": "verified",
+  "topics": [
+    "surprise"
+  ],
+  "formats": [
+    "quiz"
+  ],
+  "ages": [
+    6,
+    9
+  ],
+  "accent": "#AB47BC",
+  "priority": 5,
+  "label": "science",
+  "hero": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🦋",
+          "x": 200,
+          "y": 110,
+          "s": 120,
+          "a": "bob"
+        },
+        {
+          "e": "🌸",
+          "x": 200,
+          "y": 220,
+          "s": 60
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "title": {
+    "en": "How does a butterfly taste?",
+    "pt": "Como é que uma borboleta sente o sabor?",
+    "he": "איך פרפר טועם?"
+  },
+  "hook": {
+    "en": "Butterflies don't have a tongue like ours. So how do they taste things?",
+    "pt": "As borboletas não têm uma língua como a nossa. Então como sentem o sabor das coisas?",
+    "he": "לפרפרים אין לשון כמו שלנו. אז איך הם טועמים דברים?"
+  },
+  "materials": [],
+  "alternative": null,
+  "steps": [
+    {
+      "visual": {
+        "t": "i-choice",
+        "params": {
+          "options": [
+            {
+              "e": "🪽",
+              "label": {
+                "en": "Its wings",
+                "pt": "As asas",
+                "he": "הכנפיים"
+              }
+            },
+            {
+              "e": "🦶",
+              "label": {
+                "en": "Its feet",
+                "pt": "Os pés",
+                "he": "הרגליים"
+              }
+            },
+            {
+              "e": "👀",
+              "label": {
+                "en": "Its eyes",
+                "pt": "Os olhos",
+                "he": "העיניים"
+              }
+            }
+          ],
+          "answer": 1
+        }
+      },
+      "say": {
+        "en": "Which part of its body does a butterfly use to taste: its wings, its feet, or its eyes?",
+        "pt": "Com que parte do corpo é que a borboleta sente o sabor: com as asas, com os pés ou com os olhos?",
+        "he": "עם איזה חלק בגוף פרפר טועם: עם הכנפיים, עם הרגליים או עם העיניים?"
+      },
+      "hint": {
+        "en": "Think about what a butterfly does first when it lands on a flower.",
+        "pt": "Pensa no que a borboleta faz primeiro quando pousa numa flor.",
+        "he": "תחשבו מה פרפר עושה קודם כשהוא נוחת על פרח."
+      },
+      "predict": true
+    }
+  ],
+  "demo": {
+    "t": "scene",
+    "params": {
+      "items": [
+        {
+          "e": "🦋",
+          "x": 200,
+          "y": 110,
+          "s": 120
+        },
+        {
+          "e": "🦶",
+          "x": 120,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "🦶",
+          "x": 280,
+          "y": 200,
+          "s": 50
+        },
+        {
+          "e": "🍃",
+          "x": 200,
+          "y": 230,
+          "s": 50
+        }
+      ],
+      "shapes": []
+    }
+  },
+  "reveal": {
+    "visual": {
+      "t": "i-choice",
+      "params": {
+        "options": [
+          {
+            "e": "🪽",
+            "label": {
+              "en": "Its wings",
+              "pt": "As asas",
+              "he": "הכנפיים"
+            }
+          },
+          {
+            "e": "🦶",
+            "label": {
+              "en": "Its feet",
+              "pt": "Os pés",
+              "he": "הרגליים"
+            }
+          },
+          {
+            "e": "👀",
+            "label": {
+              "en": "Its eyes",
+              "pt": "Os olhos",
+              "he": "העיניים"
+            }
+          }
+        ],
+        "answer": 1,
+        "show": true
+      }
+    },
+    "say": {
+      "en": "With its feet! Butterflies have tiny taste sensors on their feet. When one lands on a leaf, it already knows how the leaf tastes. A mother butterfly drums on leaves with her feet to find the right plant for her caterpillars to eat. Sometimes butterflies land on people to taste the salt on their skin!",
+      "pt": "Com os pés! As borboletas têm sensores de sabor minúsculos nos pés. Quando uma pousa numa folha, já sabe qual é o sabor da folha. A borboleta mãe bate nas folhas com os pés para encontrar a planta certa para as lagartas comerem. Às vezes as borboletas pousam nas pessoas para provar o sal da pele!",
+      "he": "עם הרגליים! לפרפרים יש חיישני טעם קטנטנים ברגליים. כשפרפר נוחת על עלה, הוא כבר יודע איזה טעם יש לעלה. אמא פרפרית מתופפת על עלים עם הרגליים כדי למצוא את הצמח הנכון שהזחלים שלה יאכלו. לפעמים פרפרים נוחתים על אנשים כדי לטעום את המלח שעל העור!"
+    }
+  },
+  "share": {
+    "en": "Imagine tasting your food with your feet. What would you never want to step on?",
+    "pt": "Imagina que sentias o sabor da comida com os pés. Em que é que nunca querias pisar?",
+    "he": "תדמיינו שהייתם טועמים אוכל עם הרגליים. על מה לעולם לא הייתם רוצים לדרוך?"
+  },
+  "related": [
+    "octopus-hearts",
+    "flamingo-pink"
+  ],
+  "source": {
+    "title": "Carleton University Biology: Do butterflies really taste through their feet?",
+    "url": "https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/",
+    "note": "Butterflies have contact chemoreceptors on their feet and taste plant chemicals with them; females drum leaves to release plant juices."
+  },
+  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+}
