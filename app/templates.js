@@ -254,6 +254,71 @@ T['hand-result'] = () => svg(`
   ${eye(130, 236, 0.8)}${eye(318, 236, 0.8)}`);
 
 
+
+// ---------- Jumping rubber band: a drawn hand, palm towards the performer ----------
+// Left hand, palm facing the viewer: thumb on the right, then index, middle, ring, pinky.
+const BAND = '#E53935';
+const FING = [ // x, top  (pinky, ring, middle, index)
+  [142, 78], [170, 52], [199, 42], [228, 56]];
+function bhFinger(x, top, bottom = 150) {
+  return `<rect x="${x}" y="${top}" width="26" height="${bottom - top}" rx="13" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2.5"/>`;
+}
+function bhPalm() {
+  return `<path d="M262 196 Q300 170 306 128" stroke="${C.skinShade}" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path d="M262 196 Q300 170 306 128" stroke="${C.skin}" stroke-width="25" stroke-linecap="round" fill="none"/>
+    <rect x="138" y="122" width="122" height="120" rx="34" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2.5"/>
+    <rect x="170" y="236" width="60" height="40" fill="${C.skin}"/>
+    <path d="M152 160 Q198 172 246 154 M156 190 Q196 198 236 184" fill="none" stroke="${C.skinShade}" stroke-width="2" stroke-linecap="round"/>`;
+}
+function bhOpen() { return bhPalm() + FING.map(([x, t]) => bhFinger(x, t)).join(''); }
+function bandAround(i, j, y = 124, cls = '') { // loop around the base of fingers i..j
+  const x1 = FING[i][0] - 3, x2 = FING[j][0] + 29;
+  return `<g class="${cls}"><path d="M${x1} ${y} Q${(x1 + x2) / 2} ${y - 14} ${x2} ${y}" stroke="${BAND}" stroke-width="5" fill="none" stroke-dasharray="6 5" opacity=".7"/>
+    <path d="M${x1} ${y} Q${(x1 + x2) / 2} ${y + 12} ${x2} ${y}" stroke="${BAND}" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+}
+function badge(n) {
+  return `<g transform="translate(36 36)"><circle r="24" fill="${C.ink}"/><text y="9" text-anchor="middle" font-size="26" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">${n}</text></g>`;
+}
+function puller(x, y) { // a finger of the other hand, coming from the lower right
+  return `<path d="M${x} ${y} L${x + 92} ${y + 70}" stroke="${C.skinShade}" stroke-width="27" stroke-linecap="round"/>
+    <path d="M${x} ${y} L${x + 92} ${y + 70}" stroke="#F7D2B0" stroke-width="22" stroke-linecap="round"/>`;
+}
+const bandFrames = {
+  start: () => `${bhOpen()}${bandAround(2, 3)}`,
+  pull: () => `${bhOpen()}
+    <path d="M196 124 Q226 110 258 124" stroke="${BAND}" stroke-width="5" fill="none" stroke-dasharray="6 5" opacity=".7"/>
+    <path d="M196 124 L226 206 L258 124" stroke="${BAND}" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    ${puller(232, 206)}`,
+  curl: () => `${bhPalm()}
+    ${FING.map(([x]) => `<rect x="${x}" y="104" width="26" height="70" rx="13" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2.5"/>
+      <ellipse cx="${x + 13}" cy="160" rx="8" ry="9" fill="#F9DCC4" stroke="${C.skinShade}" stroke-width="1.5"/>`).join('')}
+    <path d="M196 110 Q226 98 258 110" stroke="${BAND}" stroke-width="5" fill="none" stroke-dasharray="6 5" opacity=".7"/>
+    <path d="M196 110 Q132 112 134 168 Q140 190 200 190 Q262 190 264 166 Q264 124 258 110" stroke="${BAND}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    ${[155, 183, 212, 241].map((x) => `<text x="${x}" y="230" text-anchor="middle" font-size="22" font-weight="800" fill="${C.good}" font-family="system-ui,sans-serif">✓</text>`).join('')}`,
+  back: () => `<g>
+    <rect x="128" y="96" width="144" height="120" rx="40" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2.5"/>
+    ${[136, 168, 202, 236].map((x) => `<rect x="${x}" y="80" width="30" height="46" rx="15" fill="${C.skin}" stroke="${C.skinShade}" stroke-width="2.5"/>`).join('')}
+    <rect x="170" y="212" width="60" height="50" fill="${C.skin}"/>
+    <path d="M132 150 Q110 140 104 112" stroke="${C.skinShade}" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path d="M132 150 Q110 140 104 112" stroke="${C.skin}" stroke-width="25" stroke-linecap="round" fill="none"/>
+    <path d="M132 108 Q166 98 200 108" stroke="${BAND}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(330 70)"><ellipse rx="34" ry="22" fill="#fff" stroke="${C.ink}" stroke-width="4"/><circle cx="-8" r="11" fill="${C.ink}"/></g>
+    <path d="M296 84 L236 100" stroke="${C.ink}" stroke-width="3" stroke-dasharray="6 6"/>`,
+  jump: () => `${bhOpen()}${bandAround(0, 1, 128)}
+    <path d="M244 96 Q200 40 160 96" stroke="${C.good}" stroke-width="5" fill="none" stroke-dasharray="8 7" stroke-linecap="round"/>
+    <path d="M150 84 L158 100 L172 88" stroke="${C.good}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="320" y="80" font-size="44" text-anchor="middle">✨</text>`
+};
+T['band-start'] = () => svg(bandFrames.start());
+T['band-pull'] = () => svg(bandFrames.pull());
+T['band-curl'] = () => svg(bandFrames.curl());
+T['band-back'] = () => svg(bandFrames.back());
+T['band-jump'] = () => svg(bandFrames.jump());
+// The whole trick as a looping mini movie: five frames, 2.4 s each.
+T['band-movie'] = () => svg(['start', 'pull', 'curl', 'back', 'jump']
+  .map((k, i) => `<g class="movie-f" style="animation-delay:${i * 2.4}s">${bandFrames[k]()}${badge(i + 1)}</g>`).join(''), 'movie');
+
 // ---------- Generic scene: shapes and emoji placed by validated parameters ----------
 // items: [{e, x, y, s, a, d, r}]  shapes: [{k:'rect'|'circle'|'line'|'arrow'|'text'|'path', ...}]
 const ANIMS = new Set(['bob', 'pulse', 'spin', 'blink', 'wiggle', 'drop', 'grow', 'slideL', 'slideR', 'slideU', 'slideD', 'flip', 'appear', 'fadeout', 'swing']);

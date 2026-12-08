@@ -1,271 +1,159 @@
 {
-  "id": "jumping-band",
-  "schema": 1,
-  "status": "verified",
-  "topics": [
-    "magic"
-  ],
-  "formats": [
-    "trick",
-    "hands-on"
-  ],
-  "ages": [
-    7,
-    9
-  ],
-  "accent": "#E53935",
-  "priority": 7,
-  "label": "stage-trick",
-  "hero": {
-    "t": "scene",
-    "params": {
-      "items": [
-        {
-          "e": "✋",
-          "x": 200,
-          "y": 140,
-          "s": 150
-        }
-      ],
-      "shapes": [
-        {
-          "k": "path",
-          "d": "M150 80 Q177.5 62 205 80 Q177.5 98 150 80",
-          "f": "none",
-          "s": "#E53935",
-          "w": 6
-        },
-        {
-          "k": "text",
-          "x": 320,
-          "y": 60,
-          "t": "?",
-          "size": 50,
-          "f": "#1D1B2F"
-        }
-      ]
-    }
+ "id": "jumping-band",
+ "schema": 1,
+ "status": "verified",
+ "topics": [
+  "magic"
+ ],
+ "formats": [
+  "trick",
+  "hands-on"
+ ],
+ "ages": [
+  7,
+  9
+ ],
+ "accent": "#E53935",
+ "priority": 7,
+ "label": "stage-trick",
+ "hero": {
+  "t": "band-start"
+ },
+ "title": {
+  "en": "The jumping rubber band",
+  "pt": "O elástico que salta",
+  "he": "הגומייה הקופצת"
+ },
+ "hook": {
+  "en": "Can a rubber band jump from two fingers to the other two, all by itself?",
+  "pt": "Será que um elástico consegue saltar de dois dedos para os outros dois, sozinho?",
+  "he": "האם גומייה יכולה לקפוץ משתי אצבעות לשתיים האחרות, לבד?"
+ },
+ "materials": [
+  {
+   "icon": "tape",
+   "name": {
+    "en": "A small rubber band or hair tie",
+    "pt": "Um elástico pequeno ou de cabelo",
+    "he": "גומייה קטנה או גומיית שיער"
+   }
+  }
+ ],
+ "alternative": null,
+ "steps": [
+  {
+   "visual": {
+    "t": "band-movie"
+   },
+   "say": {
+    "en": "Watch the whole trick first, from one to five. Then we'll do it slowly, one picture at a time.",
+    "pt": "Vê primeiro o truque todo, do um ao cinco. Depois fazemos devagar, uma imagem de cada vez.",
+    "he": "קודם צפו בכל הטריק, מאחת עד חמש. אחר כך נעשה אותו לאט, תמונה אחרי תמונה."
+   },
+   "hint": {
+    "en": "The numbers in the corner show which part you're seeing.",
+    "pt": "Os números no canto mostram que parte estás a ver.",
+    "he": "המספרים בפינה מראים איזה חלק אתם רואים."
+   }
   },
-  "title": {
-    "en": "The jumping rubber band",
-    "pt": "O elástico que salta",
-    "he": "הגומייה הקופצת"
+  {
+   "visual": {
+    "t": "band-start"
+   },
+   "say": {
+    "en": "Hold one hand up with your palm facing you. Put the band around the bottom of your pointer finger and middle finger. The back of your hand faces your audience.",
+    "pt": "Levanta uma mão com a palma virada para ti. Põe o elástico à volta da base do dedo indicador e do dedo do meio. As costas da mão ficam viradas para o público.",
+    "he": "הרימו יד אחת כשכף היד פונה אליכם. שימו את הגומייה מסביב לבסיס של האצבע המורה והאמה. גב היד פונה לקהל."
+   },
+   "hint": {
+    "en": "Show your audience: the band is stuck on two fingers.",
+    "pt": "Mostra ao público: o elástico está preso em dois dedos.",
+    "he": "תראו לקהל: הגומייה תקועה על שתי אצבעות."
+   }
   },
-  "hook": {
-    "en": "Can a rubber band jump from two fingers to the other two, all by itself?",
-    "pt": "Será que um elástico consegue saltar de dois dedos para os outros dois, sozinho?",
-    "he": "האם גומייה יכולה לקפוץ משתי אצבעות לשתיים האחרות, לבד?"
+  {
+   "visual": {
+    "t": "band-pull"
+   },
+   "say": {
+    "en": "The secret starts now. With a finger of your other hand, pull the band towards you, down over your palm.",
+    "pt": "Agora começa o segredo. Com um dedo da outra mão, puxa o elástico na tua direção, para baixo, por cima da palma.",
+    "he": "עכשיו מתחיל הסוד. עם אצבע של היד השנייה, משכו את הגומייה לכיוונכם, למטה, מעל כף היד."
+   },
+   "hint": {
+    "en": "Only you see this part, because the back of your hand faces the audience.",
+    "pt": "Só tu vês esta parte, porque as costas da mão estão viradas para o público.",
+    "he": "רק אתם רואים את החלק הזה, כי גב היד פונה לקהל."
+   }
   },
-  "materials": [
-    {
-      "icon": "tape",
-      "name": {
-        "en": "A small rubber band or hair tie",
-        "pt": "Um elástico pequeno ou de cabelo",
-        "he": "גומייה קטנה או גומיית שיער"
-      }
-    }
-  ],
-  "alternative": null,
-  "steps": [
-    {
-      "visual": {
-        "t": "scene",
-        "params": {
-          "items": [
-            {
-              "e": "✋",
-              "x": 200,
-              "y": 140,
-              "s": 160
-            }
-          ],
-          "shapes": [
-            {
-              "k": "path",
-              "d": "M140 75 Q167.5 57 195 75 Q167.5 93 140 75",
-              "f": "none",
-              "s": "#E53935",
-              "w": 6
-            }
-          ]
-        }
-      },
-      "say": {
-        "en": "Put the rubber band around your pointing finger and middle finger, near the bottom. Show your audience: it's stuck on two fingers.",
-        "pt": "Põe o elástico à volta do indicador e do dedo do meio, perto da base. Mostra ao público: está preso em dois dedos.",
-        "he": "שימו את הגומייה על האצבע המורה והאמה, קרוב לבסיס. תראו לקהל: היא תקועה על שתי אצבעות."
-      },
-      "hint": {
-        "en": "A hair tie is easier than a thin band.",
-        "pt": "Um elástico de cabelo é mais fácil do que um fino.",
-        "he": "גומיית שיער קלה יותר מגומייה דקה."
-      }
-    },
-    {
-      "visual": {
-        "t": "scene",
-        "params": {
-          "items": [
-            {
-              "e": "✊",
-              "x": 200,
-              "y": 140,
-              "s": 160
-            }
-          ],
-          "shapes": [
-            {
-              "k": "path",
-              "d": "M150 120 Q200.0 102 250 120 Q200.0 138 150 120",
-              "f": "none",
-              "s": "#E53935",
-              "w": 6
-            },
-            {
-              "k": "text",
-              "x": 320,
-              "y": 60,
-              "t": "🤫",
-              "size": 50,
-              "f": "#1D1B2F"
-            }
-          ]
-        }
-      },
-      "say": {
-        "en": "The secret move: as you close your hand into a fist, pull the band with your other hand and slip all four fingertips inside it. From the front, it still looks like it's on two fingers.",
-        "pt": "O movimento secreto: enquanto fechas a mão, puxa o elástico com a outra mão e mete as pontas dos quatro dedos lá dentro. Visto da frente, parece que continua só em dois dedos.",
-        "he": "התנועה הסודית: בזמן שאתם סוגרים את היד לאגרוף, משכו את הגומייה ביד השנייה והכניסו לתוכה את קצות ארבע האצבעות. מלפנים זה עדיין נראה כאילו היא על שתי אצבעות."
-      },
-      "hint": {
-        "en": "Practise slowly, looking at your hand, before you show anyone.",
-        "pt": "Pratica devagar, a olhar para a mão, antes de mostrares a alguém.",
-        "he": "תתאמנו לאט, בזמן שאתם מסתכלים על היד, לפני שאתם מראים למישהו."
-      }
-    },
-    {
-      "visual": {
-        "t": "scene",
-        "params": {
-          "items": [
-            {
-              "e": "🖐️",
-              "x": 200,
-              "y": 140,
-              "s": 160
-            }
-          ],
-          "shapes": [
-            {
-              "k": "path",
-              "d": "M210 80 Q236.0 62 262 80 Q236.0 98 210 80",
-              "f": "none",
-              "s": "#E53935",
-              "w": 6
-            },
-            {
-              "k": "text",
-              "x": 110,
-              "y": 60,
-              "t": "✨",
-              "size": 50,
-              "f": "#1D1B2F",
-              "a": "blink"
-            }
-          ]
-        }
-      },
-      "say": {
-        "en": "Say a magic word and open your hand quickly. The band jumps to your ring finger and little finger!",
-        "pt": "Diz uma palavra mágica e abre a mão depressa. O elástico salta para o anelar e para o mindinho!",
-        "he": "תגידו מילת קסם ופתחו את היד מהר. הגומייה קופצת לקמיצה ולזרת!"
-      },
-      "hint": {
-        "en": "Open your fingers wide and fast. The band slides off by itself.",
-        "pt": "Abre os dedos bem e depressa. O elástico escorrega sozinho.",
-        "he": "פתחו את האצבעות רחב ומהר. הגומייה מחליקה לבד."
-      },
-      "try": true
-    }
-  ],
-  "demo": {
-    "t": "scene",
-    "params": {
-      "items": [
-        {
-          "e": "🖐️",
-          "x": 200,
-          "y": 140,
-          "s": 160
-        }
-      ],
-      "shapes": [
-        {
-          "k": "path",
-          "d": "M140 75 Q167.5 57 195 75 Q167.5 93 140 75",
-          "f": "none",
-          "s": "#E53935",
-          "w": 6
-        },
-        {
-          "k": "path",
-          "d": "M210 80 Q236.0 62 262 80 Q236.0 98 210 80",
-          "f": "none",
-          "s": "#1FAA59",
-          "w": 6
-        }
-      ]
-    }
+  {
+   "visual": {
+    "t": "band-curl"
+   },
+   "say": {
+    "en": "While the band is stretched, bend all four fingers into a fist, so all four fingertips go inside the band. Then let go of the band.",
+    "pt": "Com o elástico esticado, dobra os quatro dedos e fecha a mão, para as pontas dos quatro dedos entrarem no elástico. Depois larga o elástico.",
+    "he": "בזמן שהגומייה מתוחה, קפלו את כל ארבע האצבעות לאגרוף, כך שקצות כל הארבע נכנסים לתוך הגומייה. אחר כך שחררו את הגומייה."
+   },
+   "hint": {
+    "en": "Look at your fist: the band now goes around all four fingertips.",
+    "pt": "Olha para o punho: o elástico agora passa à volta das pontas dos quatro dedos.",
+    "he": "הסתכלו על האגרוף: הגומייה עוטפת עכשיו את קצות כל ארבע האצבעות."
+   }
   },
-  "reveal": {
-    "visual": {
-      "t": "scene",
-      "params": {
-        "items": [
-          {
-            "e": "✊",
-            "x": 200,
-            "y": 140,
-            "s": 150
-          },
-          {
-            "e": "🤫",
-            "x": 320,
-            "y": 60,
-            "s": 50
-          }
-        ],
-        "shapes": [
-          {
-            "k": "path",
-            "d": "M150 120 Q200.0 102 250 120 Q200.0 138 150 120",
-            "f": "none",
-            "s": "#E53935",
-            "w": 6
-          }
-        ]
-      }
-    },
-    "say": {
-      "en": "It jumped! The trick happens while your hand is closed: the band is already around all four fingers, but your audience only sees the front. When you open your hand, the band slides off the first two fingers and stays on the last two. Magicians call a hidden move like this a sleight of hand. Practice makes it invisible.",
-      "pt": "Saltou! O truque acontece enquanto a mão está fechada: o elástico já está à volta dos quatro dedos, mas o público só vê a frente. Quando abres a mão, o elástico escorrega dos dois primeiros dedos e fica nos outros dois. Os mágicos chamam a um movimento escondido como este um truque de mãos. Com treino, ninguém o vê.",
-      "he": "היא קפצה! הקסם קורה בזמן שהיד סגורה: הגומייה כבר מסביב לכל ארבע האצבעות, אבל הקהל רואה רק מלפנים. כשפותחים את היד, הגומייה מחליקה משתי האצבעות הראשונות ונשארת על השתיים האחרות. קוסמים קוראים לתנועה סודית כזאת להטוט ידיים. עם אימון אף אחד לא רואה אותה."
-    }
+  {
+   "visual": {
+    "t": "band-back"
+   },
+   "say": {
+    "en": "This is what your audience sees from the back of your hand: the band is still only on two fingers. Nobody knows the secret!",
+    "pt": "É isto que o público vê pelas costas da mão: o elástico continua só em dois dedos. Ninguém sabe o segredo!",
+    "he": "זה מה שהקהל רואה מגב היד: הגומייה עדיין רק על שתי אצבעות. אף אחד לא יודע את הסוד!"
+   }
   },
-  "share": {
-    "en": "Once it's smooth, make the band jump back again with the same move!",
-    "pt": "Quando já te sair bem, faz o elástico saltar de volta com o mesmo movimento!",
-    "he": "כשזה כבר יוצא חלק, תגרמו לגומייה לקפוץ בחזרה באותה תנועה!"
+  {
+   "visual": {
+    "t": "band-jump"
+   },
+   "say": {
+    "en": "Say a magic word and open your fingers quickly. The band jumps to your ring finger and little finger!",
+    "pt": "Diz uma palavra mágica e abre os dedos depressa. O elástico salta para o anelar e para o mindinho!",
+    "he": "תגידו מילת קסם ופתחו את האצבעות מהר. הגומייה קופצת לקמיצה ולזרת!"
+   },
+   "hint": {
+    "en": "If it doesn't jump, check that all four fingertips were inside the band.",
+    "pt": "Se não saltar, vê se as pontas dos quatro dedos estavam dentro do elástico.",
+    "he": "אם היא לא קופצת, בדקו שקצות כל ארבע האצבעות היו בתוך הגומייה."
+   },
+   "try": true
+  }
+ ],
+ "demo": {
+  "t": "band-movie"
+ },
+ "reveal": {
+  "visual": {
+   "t": "band-curl"
   },
-  "related": [
-    "linking-clips",
-    "dice-xray"
-  ],
-  "source": {
-    "title": "Goodtricks: The Jumping Rubber Band Magic Trick",
-    "url": "https://www.goodtricks.net/band.html",
-    "note": "A classic sleight of hand: all four fingertips are secretly slipped into the band as the hand closes, so it jumps to the other fingers when the hand opens."
-  },
-  "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
+  "say": {
+   "en": "It jumped! The trick happens while your hand is closed: the band is already around all four fingers, but your audience only sees the front. When you open your hand, the band slides off the first two fingers and stays on the last two. Magicians call a hidden move like this a sleight of hand. Practice makes it invisible.",
+   "pt": "Saltou! O truque acontece enquanto a mão está fechada: o elástico já está à volta dos quatro dedos, mas o público só vê a frente. Quando abres a mão, o elástico escorrega dos dois primeiros dedos e fica nos outros dois. Os mágicos chamam a um movimento escondido como este um truque de mãos. Com treino, ninguém o vê.",
+   "he": "היא קפצה! הקסם קורה בזמן שהיד סגורה: הגומייה כבר מסביב לכל ארבע האצבעות, אבל הקהל רואה רק מלפנים. כשפותחים את היד, הגומייה מחליקה משתי האצבעות הראשונות ונשארת על השתיים האחרות. קוסמים קוראים לתנועה סודית כזאת להטוט ידיים. עם אימון אף אחד לא רואה אותה."
+  }
+ },
+ "share": {
+  "en": "Once it's smooth, make the band jump back again with the same move!",
+  "pt": "Quando já te sair bem, faz o elástico saltar de volta com o mesmo movimento!",
+  "he": "כשזה כבר יוצא חלק, תגרמו לגומייה לקפוץ בחזרה באותה תנועה!"
+ },
+ "related": [
+  "linking-clips",
+  "dice-xray"
+ ],
+ "source": {
+  "title": "Goodtricks: The Jumping Rubber Band Magic Trick",
+  "url": "https://www.goodtricks.net/band.html",
+  "note": "A classic sleight of hand: all four fingertips are secretly slipped into the band as the hand closes, so it jumps to the other fingers when the hand opens."
+ },
+ "rights": "Original text and illustrations made for this app. Narration generated by text to speech for private family use."
 }

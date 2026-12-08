@@ -281,3 +281,8 @@ html[lang="he"] .instr, html[lang="he"] .lead, html[lang="he"] .hintbox p, html[
 .spk.loading { animation: spkload 1s ease-in-out infinite; }
 @keyframes spkload { 50% { opacity: .45; transform: scale(.94); } }
 .spinning { animation: spin 1.4s linear infinite; transform-box: fill-box; transform-origin: center; }
+
+/* Looping mini movie: frames take turns, 5 frames x 2.4 s */
+.movie .movie-f { opacity: 0; animation: movief 12s linear infinite; }
+.movie .movie-f:first-child { opacity: 1; }
+@keyframes movief { 0%, 19% { opacity: 1; } 20%, 100% { opacity: 0; } }
